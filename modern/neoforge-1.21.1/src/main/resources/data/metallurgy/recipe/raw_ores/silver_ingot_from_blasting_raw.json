@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:silver_raw"
+  },
+  "result": {
+    "id": "metallurgy:silver_ingot"
+  },
+  "experience": 1,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:silver_ingot"
+    }
+  ]
+}

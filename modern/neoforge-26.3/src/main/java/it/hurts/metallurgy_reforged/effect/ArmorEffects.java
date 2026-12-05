@@ -200,7 +200,7 @@ public final class ArmorEffects {
                 if(!level.hasChunkAt(pos)) continue;
                 String id=VersionBridge.blockId(level.getBlockState(pos));
                 if(!id.startsWith("metallurgy:") || !id.endsWith("_ore")) continue;
-                var material=Materials.BY_NAME.get(id.substring(11,id.length()-4));
+                var material=Materials.BY_NAME.get(Materials.oreMetal(id));
                 if(material!=null && material.oreLevel()>3 && (nearest==null || pos.distSqr(origin)<nearest.distSqr(origin))) nearest=pos.immutable();
             }
             if(nearest!=null) VersionBridge.privateSound(player,Vec3.atCenterOf(nearest),"block.note_block.bell",0.75F,1);

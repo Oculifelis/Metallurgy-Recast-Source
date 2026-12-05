@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/inolashite"
+  },
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/orichalcum/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/orichalcum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/orichalcum"
+  },
+  "result": {
+    "tag": "c:molten_orichalcum",
+    "amount": 810
+  },
+  "temperature": 1500,
+  "time": 136
+}

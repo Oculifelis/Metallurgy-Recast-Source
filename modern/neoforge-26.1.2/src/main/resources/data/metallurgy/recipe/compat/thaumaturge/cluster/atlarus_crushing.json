@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_atlarus"
+    "#thaumaturge:clusters/atlarus"
   ],
   "amounts": [
     1

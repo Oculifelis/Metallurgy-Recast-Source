@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/shadow_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/shadow_iron"
+  },
+  "material": "metallurgy:shadow_iron",
+  "needed": 1,
+  "value": 9
+}

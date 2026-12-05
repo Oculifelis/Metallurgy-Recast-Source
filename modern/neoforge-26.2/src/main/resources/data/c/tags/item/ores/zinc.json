@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:zinc_ore"
+    "metallurgy:zinc_ore",
+    "metallurgy:deepslate_zinc_ore"
   ]
 }

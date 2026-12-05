@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/angmallen/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/angmallen"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_angmallen",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/angmallen"
+  },
+  "cooling_time": 194
+}

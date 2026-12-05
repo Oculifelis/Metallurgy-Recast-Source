@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/manganese/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/manganese"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_manganese",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/manganese"
+  },
+  "cooling_time": 194
+}

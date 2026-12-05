@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/infuscolium/part_melting",
+  "input": "metallurgy:infuscolium",
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 90
+  },
+  "temperature": 1100
+}

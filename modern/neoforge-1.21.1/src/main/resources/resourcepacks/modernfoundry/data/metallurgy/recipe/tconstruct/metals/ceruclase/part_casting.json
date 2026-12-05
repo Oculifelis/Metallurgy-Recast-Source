@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/ceruclase/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/ceruclase",
+    "amount": 90
+  },
+  "output": "metallurgy:ceruclase",
+  "temperature": 1500
+}

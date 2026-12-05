@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_lutetium",
+  "description": {
+    "color": "#777221",
+    "translate": "trim_material.metallurgy.lutetium"
+  },
+  "ingredient": "metallurgy:lutetium_ingot",
+  "item_model_index": 0.05
+}

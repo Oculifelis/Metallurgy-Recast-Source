@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/meutoite"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_meutoite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/meutoite"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/single_use/ingot",
+  "cast_consumed": true
+}

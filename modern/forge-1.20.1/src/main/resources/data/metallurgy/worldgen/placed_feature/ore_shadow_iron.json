@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_shadow_iron",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 96
+        },
+        "max_inclusive": {
+          "absolute": 122
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/shadow_iron"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "shadow_iron"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

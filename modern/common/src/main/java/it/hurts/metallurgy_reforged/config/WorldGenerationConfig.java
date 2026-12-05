@@ -79,8 +79,8 @@ public class WorldGenerationConfig {
 	public static String[] tarLakeDimensionWhiteList = {"minecraft:overworld"};
 
 	@Config.Name("Retrogen")
-	@Config.Comment(value = "Enable/Disable Retrogen")
-	public static boolean retrogen = true;
+	@Config.Comment(value = "Adds Metallurgy ores and veins to chunks made before the mod was installed. Off by default.")
+	public static boolean retrogen = false;
 
 	@Config.Name("Verbose Retrogen")
 	@Config.Comment(value = "Enable/Disable verbose logging for retrogen")

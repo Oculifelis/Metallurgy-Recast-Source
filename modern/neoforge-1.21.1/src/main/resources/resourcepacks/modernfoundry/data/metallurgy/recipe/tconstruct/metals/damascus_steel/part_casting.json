@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/damascus_steel",
+    "amount": 90
+  },
+  "output": "metallurgy:damascus_steel",
+  "temperature": 900
+}

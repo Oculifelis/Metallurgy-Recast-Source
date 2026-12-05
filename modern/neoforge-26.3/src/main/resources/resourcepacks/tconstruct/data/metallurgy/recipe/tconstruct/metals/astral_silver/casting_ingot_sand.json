@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/astral_silver"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_astral_silver",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/astral_silver"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/single_use/ingot",
+  "cast_consumed": true
+}

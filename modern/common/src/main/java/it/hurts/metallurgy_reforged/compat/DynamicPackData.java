@@ -95,12 +95,13 @@ public final class DynamicPackData {
             else if(name.equals("needs_stone_tool")) {level=1;exact=true;}
             else if(name.equals("needs_iron_tool")) {level=2;exact=true;}
             else if(name.equals("needs_diamond_tool")) level=2;
+            else if(name.equals("needs_netherite_tool")) {level=4;exact=true;}
             else return bytes;
         }
-        var ores=Materials.ALL.stream().filter(m->m.oreLevel()>=0).toList();Set<String> own=new HashSet<>();for(var m:ores) own.add("metallurgy:"+m.name()+"_ore");
+        var ores=Materials.ALL.stream().filter(m->m.oreLevel()>=0).toList();Set<String> own=new HashSet<>();for(var m:ores) own.addAll(Materials.oreIds(m.name()));
         var data=JsonParser.parseString(new String(bytes,StandardCharsets.UTF_8)).getAsJsonObject();var values=new JsonArray();
         for(var value:data.getAsJsonArray("values")) if(!value.isJsonPrimitive() || !own.contains(value.getAsString())) values.add(value);
-        for(var m:ores) if(exact?m.oreLevel()==level:m.oreLevel()>level) values.add("metallurgy:"+m.name()+"_ore");
+        for(var m:ores) if(exact?m.oreLevel()==level:m.oreLevel()>level) for(String ore:Materials.oreIds(m.name())) values.add(ore);
         data.add("values",values);return data.toString().getBytes(StandardCharsets.UTF_8);
     }
     private DynamicPackData() {}

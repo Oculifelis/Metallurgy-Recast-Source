@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/orichalcum"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/orichalcum"
+  },
+  "material": "metallurgy:orichalcum",
+  "needed": 1,
+  "value": 1
+}

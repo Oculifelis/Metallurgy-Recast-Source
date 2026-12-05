@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#metallurgy:vein_biomes/tf_glacier",
+  "features": "#metallurgy:ores/veins_tf_glacier",
+  "step": "underground_ores"
+}

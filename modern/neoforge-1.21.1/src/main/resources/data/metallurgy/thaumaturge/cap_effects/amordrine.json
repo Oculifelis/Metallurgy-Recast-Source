@@ -1,0 +1,13 @@
+{
+  "effects": [
+    {
+      "type": "power_xp",
+      "max": 1.25,
+      "level": 30
+    },
+    {
+      "type": "experience",
+      "multiplier": 2
+    }
+  ]
+}

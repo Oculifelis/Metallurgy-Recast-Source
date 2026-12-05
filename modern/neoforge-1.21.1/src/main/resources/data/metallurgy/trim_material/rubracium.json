@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_rubracium",
+  "description": {
+    "color": "#BE3E52",
+    "translate": "trim_material.metallurgy.rubracium"
+  },
+  "ingredient": "metallurgy:rubracium_ingot",
+  "item_model_index": 0.05
+}

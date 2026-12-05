@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_lemurite",
+  "description": {
+    "color": "#D0D0D0",
+    "translate": "trim_material.metallurgy.lemurite"
+  },
+  "ingredient": "metallurgy:lemurite_ingot",
+  "item_model_index": 0.05
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/infuscolium"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_infuscolium",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/infuscolium"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/multi_use/ingot"
+}

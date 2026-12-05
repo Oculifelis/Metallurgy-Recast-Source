@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/alduorite/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/alduorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 810
+  },
+  "temperature": 1900,
+  "time": 136
+}

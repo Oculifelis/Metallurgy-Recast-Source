@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/kalendrite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/kalendrite",
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

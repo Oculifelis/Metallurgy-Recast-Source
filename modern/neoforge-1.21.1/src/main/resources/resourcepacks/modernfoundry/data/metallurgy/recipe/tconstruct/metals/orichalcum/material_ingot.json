@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/orichalcum/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/orichalcum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/orichalcum"
+  },
+  "material": "metallurgy:orichalcum",
+  "needed": 1,
+  "value": 1
+}

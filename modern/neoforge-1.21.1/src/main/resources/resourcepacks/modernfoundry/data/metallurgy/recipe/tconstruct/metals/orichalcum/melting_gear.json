@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/orichalcum/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/orichalcum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/orichalcum"
+  },
+  "result": {
+    "tag": "c:molten_orichalcum",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

@@ -32,7 +32,8 @@ import org.slf4j.Logger;
 
 /**
  * A hidden built-in resource pack holding the wand cap and rod textures {@link CapRecolour} makes from the installed
- * Thaumaturge jar. Nothing is made until the game first asks for one of them; then all 52 files are made once (a few
+ * Thaumaturge jar, plus the
+ * cap and rod item models, and the Caster's Gauntlet finger caps and circuit inlays when that mod is installed. Nothing is made until the game first asks for one of them; then all 52 files are made once (a few
  * milliseconds) and kept for the session. It sits at the bottom so resource packs can still replace them.
  */
 @EventBusSubscriber(modid = "metallurgy", value = Dist.CLIENT)
@@ -40,6 +41,13 @@ public final class CapArtPack extends AbstractPackResources {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String TEXTURES = "textures/";
     private static @Nullable Map<String, byte[]> files;
+    /** Caster's Gauntlet part item definitions and models, kept out of the main assets so they load only with that mod. */
+    private static final String GAUNTLET_ASSETS = "resourcepacks/casters_gauntlet/assets/metallurgy/";
+    private static @Nullable Map<String, byte[]> gauntletAssets;
+    /** Cap and rod item definitions and models, kept out of the main assets so packs without Thaumaturge never load them. */
+    private static final String THAUM_ASSETS = "resourcepacks/thaumaturge/assets/metallurgy/";
+    private static @Nullable Map<String, byte[]> thaumAssets;
+    private static final Map<String, Integer> TINTS = new java.util.HashMap<>();
 
     private CapArtPack(PackLocationInfo location) {
         super(location);
@@ -66,9 +74,14 @@ public final class CapArtPack extends AbstractPackResources {
             try {
                 JarContents thaumaturge = ModList.get().getModFileById("thaumaturge").getFile().getContents();
                 JarContents metallurgy = ModList.get().getModFileById("metallurgy").getFile().getContents();
-                files = CapRecolour.build(path -> read(thaumaturge, path), path -> read(metallurgy, path),
+                Map<String, byte[]> made = CapRecolour.build(path -> read(thaumaturge, path), path -> read(metallurgy, path),
                         thaumaturge.containsFile(CapRecolour.THAUM + "item/wand_cap_thaumium.png.mcmeta")
                                 ? thaumaturge.readFile(CapRecolour.THAUM + "item/wand_cap_thaumium.png.mcmeta") : null);
+                if (ModList.get().isLoaded("casters_gauntlet")) {
+                    JarContents gauntlet = ModList.get().getModFileById("casters_gauntlet").getFile().getContents();
+                    CapRecolour.buildGauntlet(path -> read(gauntlet, path), path -> read(metallurgy, path), made);
+                }
+                files = made;
                 LOGGER.info("Made {} Thaumaturge wand cap textures in {} ms", files.size(), (System.nanoTime() - start) / 1_000_000);
                 String dump = System.getProperty("metallurgy.capArtDump"); // test runs: write them out for comparison
                 if (dump != null) for (Map.Entry<String, byte[]> file : files.entrySet()) {
@@ -82,6 +95,71 @@ public final class CapArtPack extends AbstractPackResources {
             }
         }
         return files;
+    }
+
+    /** The finger cap and inlay item definitions and models (paths like "items/x.json"), or none without Caster's Gauntlet. */
+    private static synchronized Map<String, byte[]> gauntletAssets() {
+        if (gauntletAssets == null) {
+            Map<String, byte[]> found = new java.util.LinkedHashMap<>();
+            if (ModList.get().isLoaded("casters_gauntlet")) {
+                JarContents metallurgy = ModList.get().getModFileById("metallurgy").getFile().getContents();
+                List<String> ids = new java.util.ArrayList<>();
+                for (Map.Entry<String, ThaumaturgeCompat.CapSpec> entry : ThaumaturgeCompat.CAP_SPECS.entrySet()) {
+                    ids.add(CastersGauntletCompat.CAP_PREFIX + entry.getKey());
+                    if (entry.getValue().charged()) ids.add(CastersGauntletCompat.CAP_PREFIX + entry.getKey() + "_inert");
+                }
+                for (String rod : List.of("vulcanite", "eximite")) ids.add(CastersGauntletCompat.INLAY_PREFIX + rod);
+                readModels(metallurgy, GAUNTLET_ASSETS, ids, found);
+            }
+            gauntletAssets = found;
+        }
+        return gauntletAssets;
+    }
+
+    /** The wand cap and rod item definitions and models (paths like "items/x.json"). */
+    private static synchronized Map<String, byte[]> thaumAssets() {
+        if (thaumAssets == null) {
+            Map<String, byte[]> found = new java.util.LinkedHashMap<>();
+            List<String> ids = new java.util.ArrayList<>();
+            for (Map.Entry<String, ThaumaturgeCompat.CapSpec> entry : ThaumaturgeCompat.CAP_SPECS.entrySet()) {
+                ids.add("wand_cap_" + entry.getKey());
+                if (entry.getValue().charged()) ids.add("wand_cap_" + entry.getKey() + "_inert");
+            }
+            for (String rod : List.of("vulcanite", "eximite")) {
+                ids.add("wand_rod_" + rod);
+                ids.add("staff_rod_" + rod);
+            }
+            readModels(ModList.get().getModFileById("metallurgy").getFile().getContents(), THAUM_ASSETS, ids, found);
+            thaumAssets = found;
+        }
+        return thaumAssets;
+    }
+
+    private static void readModels(JarContents jar, String base, List<String> ids, Map<String, byte[]> found) {
+        for (String id : ids) for (String path : List.of("items/" + id + ".json", "models/item/" + id + ".json")) {
+            try {
+                if (jar.containsFile(base + path)) found.put(path, jar.readFile(base + path));
+            } catch (IOException e) {
+                LOGGER.warn("Could not read {}", path, e);
+            }
+        }
+    }
+
+    private static byte @Nullable [] asset(String path) {
+        byte[] bytes = thaumAssets().get(path);
+        return bytes != null ? bytes : gauntletAssets().get(path);
+    }
+
+    /** A metal's Caster's Gauntlet tint (see {@link CapRecolour#tint}), or 0 when its ingot texture is missing. */
+    static synchronized int tint(String metal) {
+        return TINTS.computeIfAbsent(metal, m -> {
+            try {
+                CapRecolour.Image ingot = read(ModList.get().getModFileById("metallurgy").getFile().getContents(), CapRecolour.OURS + "items/" + m + "_ingot.png");
+                return ingot == null ? 0 : CapRecolour.tint(ingot);
+            } catch (RuntimeException e) {
+                return 0;
+            }
+        });
     }
 
     private static CapRecolour.@Nullable Image read(JarContents jar, String path) {
@@ -107,14 +185,21 @@ public final class CapArtPack extends AbstractPackResources {
 
     @Override
     public @Nullable IoSupplier<InputStream> getResource(PackType type, Identifier id) {
-        String path = type == PackType.CLIENT_RESOURCES ? texture(id) : null;
-        byte[] bytes = path != null ? files().get(path) : null;
+        if (type != PackType.CLIENT_RESOURCES || !id.getNamespace().equals("metallurgy")) return null;
+        String path = texture(id);
+        byte[] bytes = path != null ? files().get(path) : asset(id.getPath());
         return bytes != null ? () -> new ByteArrayInputStream(bytes) : null;
     }
 
     @Override
     public void listResources(PackType type, String namespace, String directory, PackResources.ResourceOutput output) {
-        if (type != PackType.CLIENT_RESOURCES || !namespace.equals("metallurgy") || !(directory + "/").startsWith(TEXTURES)) return;
+        if (type != PackType.CLIENT_RESOURCES || !namespace.equals("metallurgy")) return;
+        if (!(directory + "/").startsWith(TEXTURES)) {
+            for (Map<String, byte[]> assets : List.of(thaumAssets(), gauntletAssets())) assets.forEach((path, bytes) -> {
+                if (path.startsWith(directory + "/")) output.accept(Identifier.fromNamespaceAndPath("metallurgy", path), () -> new ByteArrayInputStream(bytes));
+            });
+            return;
+        }
         String prefix = directory.length() > TEXTURES.length() ? directory.substring(TEXTURES.length()) + "/" : "";
         files().forEach((path, bytes) -> {
             if (path.startsWith(prefix)) output.accept(Identifier.fromNamespaceAndPath("metallurgy", TEXTURES + path), () -> new ByteArrayInputStream(bytes));

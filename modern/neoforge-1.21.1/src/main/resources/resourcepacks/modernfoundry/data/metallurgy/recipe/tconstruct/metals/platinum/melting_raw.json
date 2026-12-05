@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/platinum/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/platinum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/platinum"
+  },
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65,
+  "rate": "metal"
+}

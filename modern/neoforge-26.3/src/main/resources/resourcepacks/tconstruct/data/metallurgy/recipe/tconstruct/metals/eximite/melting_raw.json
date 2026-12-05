@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/eximite"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/eximite",
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65,
+  "rate": "metal"
+}

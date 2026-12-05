@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/tartarite/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/tartarite"
+  },
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

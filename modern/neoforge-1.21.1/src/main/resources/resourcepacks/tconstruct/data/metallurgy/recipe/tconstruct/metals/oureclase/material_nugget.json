@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/oureclase"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/oureclase"
+  },
+  "material": "metallurgy:oureclase",
+  "needed": 9,
+  "value": 1
+}

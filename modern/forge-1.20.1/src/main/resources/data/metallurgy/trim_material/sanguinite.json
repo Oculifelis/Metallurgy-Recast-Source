@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_sanguinite",
+  "description": {
+    "color": "#C34F4F",
+    "translate": "trim_material.metallurgy.sanguinite"
+  },
+  "ingredient": "metallurgy:sanguinite_ingot",
+  "item_model_index": 0.05
+}

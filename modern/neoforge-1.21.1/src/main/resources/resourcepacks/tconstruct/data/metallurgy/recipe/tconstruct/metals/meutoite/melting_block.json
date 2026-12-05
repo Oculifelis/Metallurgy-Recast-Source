@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/meutoite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/meutoite"
+  },
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 810
+  },
+  "temperature": 1700,
+  "time": 136
+}

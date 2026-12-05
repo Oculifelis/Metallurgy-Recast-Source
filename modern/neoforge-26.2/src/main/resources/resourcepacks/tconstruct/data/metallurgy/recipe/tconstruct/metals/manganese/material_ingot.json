@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/manganese"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/manganese",
+  "material": "metallurgy:manganese",
+  "needed": 1,
+  "value": 1
+}

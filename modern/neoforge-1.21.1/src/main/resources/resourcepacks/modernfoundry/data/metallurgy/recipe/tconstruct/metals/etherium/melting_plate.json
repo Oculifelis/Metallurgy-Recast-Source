@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/etherium/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/etherium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/etherium"
+  },
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,6 +1,6 @@
 plugins { id 'java-library'; id 'net.neoforged.moddev' version '2.0.148' }
 neoForge {
-    version = '26.3.0.101'
+    version = '26.3.0.103'
     runs {
         server { server(); programArgument '--nogui' }
         gameTestServer { type = 'gameTestServer'; systemProperty 'neoforge.enabledGameTestNamespaces', 'metallurgy' }
@@ -13,7 +13,7 @@ repositories {
     maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
 }
 
-version = '1.4.5'
+version = '1.4.13'
 group = 'it.hurts.metallurgy_reforged'
 base { archivesName = 'metallurgy-recast-26.3-neoforge' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -22,7 +22,7 @@ sourceSets.main.java.srcDir('../common/src/main/java')
 // Native 26 recipes use ItemStackTemplate; the older targets retain their ItemStack definition.
 def commonJavaRoot = file('../common/src/main/java').toPath().toAbsolutePath().normalize()
 sourceSets.main.java.exclude { entry ->
-    ['it/hurts/metallurgy_reforged/machine/ProcessingDefinition.java', 'it/hurts/metallurgy_reforged/effect/ArmorEffects.java', 'it/hurts/metallurgy_reforged/effect/ArmorPhasing.java', 'it/hurts/metallurgy_reforged/effect/WeaponLifecycle.java', 'it/hurts/metallurgy_reforged/gadget/ShieldLogic.java', 'it/hurts/metallurgy_reforged/world/TarLakeFeature.java', 'it/hurts/metallurgy_reforged/world/OreBatchFeature.java', 'it/hurts/metallurgy_reforged/world/OreBatchConfiguration.java', 'it/hurts/metallurgy_reforged/effect/ToolEffects.java', 'it/hurts/metallurgy_reforged/gadget/GadgetLogic.java', 'it/hurts/metallurgy_reforged/world/Retrogen.java'].contains(entry.path) &&
+    ['it/hurts/metallurgy_reforged/machine/ProcessingDefinition.java', 'it/hurts/metallurgy_reforged/effect/ArmorEffects.java', 'it/hurts/metallurgy_reforged/effect/ArmorPhasing.java', 'it/hurts/metallurgy_reforged/effect/WeaponLifecycle.java', 'it/hurts/metallurgy_reforged/gadget/ShieldLogic.java', 'it/hurts/metallurgy_reforged/world/TarLakeFeature.java', 'it/hurts/metallurgy_reforged/world/PlacementFilters.java', 'it/hurts/metallurgy_reforged/world/RibbonVeinFeature.java', 'it/hurts/metallurgy_reforged/world/RibbonVeinConfiguration.java', 'it/hurts/metallurgy_reforged/effect/ToolEffects.java', 'it/hurts/metallurgy_reforged/gadget/GadgetLogic.java', 'it/hurts/metallurgy_reforged/world/Retrogen.java'].contains(entry.path) &&
         entry.file.toPath().toAbsolutePath().normalize().startsWith(commonJavaRoot)
 }
 sourceSets.main.resources.srcDir('../common/src/main/resources')
@@ -55,3 +55,22 @@ neoForge.mods {
 }
 neoForge.runs.server.loadedMods = [neoForge.mods.metallurgy]
 neoForge.runs.gameTestServer.loadedMods = [neoForge.mods.metallurgy, neoForge.mods.metallurgy_checks]
+
+// Neo Tinkers' 26.3 is compile-only; Hey-Ender's 26.3 fork shares its HarvestTiers class and mod id.
+def neoTinkers = providers.gradleProperty('neoTinkersJar').orElse(providers.environmentVariable('NEOTINKERS_JAR_26_3'))
+    .orElse('libs/NeoTinkers-26.3-3.12.1-v1.32.jar')
+def neoMantle = providers.gradleProperty('neoMantleJar').orElse(providers.environmentVariable('NEOMANTLE_JAR_26_3'))
+    .orElse('libs/NeoMantle-26.3-1.21.0-v1.28.jar')
+dependencies { compileOnly files(neoTinkers.get(), neoMantle.get()) }
+
+// Spartan Weaponry (unofficial 26.3 port, API 12) is compile-only; the integration loads only when that mod is present.
+def spartanApi = providers.gradleProperty('spartanJar').orElse(providers.environmentVariable('SPARTAN_JAR_26_3'))
+    .orElse('libs/spartan_weaponry_unofficial-1.0.8-26.3.jar')
+dependencies { compileOnly files(spartanApi.get()) }
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("metallurgy-${project.minecraft_version}-${releaseVersion}.jar")
+}

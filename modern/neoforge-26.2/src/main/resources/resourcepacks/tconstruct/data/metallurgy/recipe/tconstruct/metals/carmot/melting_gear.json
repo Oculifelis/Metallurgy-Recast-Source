@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/carmot"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/carmot",
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

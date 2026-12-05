@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/lutetium/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/lutetium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/lutetium"
+  },
+  "result": {
+    "tag": "c:molten_lutetium",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

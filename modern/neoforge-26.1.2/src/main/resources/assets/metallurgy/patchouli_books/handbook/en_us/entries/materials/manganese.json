@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:manganese_ore",
       "title": "Finding Manganese",
-      "text": "Default deposits: Overworld, Y 16 to 128. Veins target up to 8 blocks, with 10 placement attempts per chunk. Mining requirement: level 2."
+      "text": "Default deposits: Overworld, Y 48 to 240, in clusters of up to 9 blocks. Mining requirement: level 2. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

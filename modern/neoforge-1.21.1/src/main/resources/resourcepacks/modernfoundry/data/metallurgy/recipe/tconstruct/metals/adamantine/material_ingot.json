@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/adamantine/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/adamantine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/adamantine"
+  },
+  "material": "metallurgy:adamantine",
+  "needed": 1,
+  "value": 1
+}

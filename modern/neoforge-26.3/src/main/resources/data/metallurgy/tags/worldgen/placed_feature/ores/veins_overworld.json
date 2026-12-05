@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:vein_stone",
+    "metallurgy:vein_deepslate",
+    "metallurgy:vein_silver",
+    "metallurgy:vein_starmetal",
+    "metallurgy:vein_deep_core"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/rubracium/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/rubracium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/rubracium"
+  },
+  "material": "metallurgy:rubracium",
+  "needed": 9,
+  "value": 1
+}

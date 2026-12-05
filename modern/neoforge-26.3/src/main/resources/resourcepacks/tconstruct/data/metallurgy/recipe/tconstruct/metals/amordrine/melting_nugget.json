@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/amordrine"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/amordrine",
+  "result": {
+    "tag": "c:molten_amordrine",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

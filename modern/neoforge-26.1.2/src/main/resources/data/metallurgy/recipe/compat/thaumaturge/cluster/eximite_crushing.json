@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_eximite"
+    "#thaumaturge:clusters/eximite"
   ],
   "amounts": [
     1

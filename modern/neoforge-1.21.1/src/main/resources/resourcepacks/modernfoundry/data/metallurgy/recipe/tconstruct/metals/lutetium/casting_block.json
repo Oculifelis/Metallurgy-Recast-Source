@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/lutetium/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/lutetium"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_lutetium",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/lutetium"
+  },
+  "cooling_time": 194
+}

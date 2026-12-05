@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/midasium/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/midasium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/midasium"
+  },
+  "result": {
+    "tag": "c:molten_midasium",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

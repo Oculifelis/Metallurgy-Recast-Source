@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_midasium"
+    "tag": "thaumaturge:clusters/midasium"
   },
   "result": {
     "id": "metallurgy:midasium_ingot",

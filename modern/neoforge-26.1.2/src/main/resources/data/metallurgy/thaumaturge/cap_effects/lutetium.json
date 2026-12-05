@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "store",
+      "max": 5,
+      "gap_ticks": 3
+    }
+  ]
+}

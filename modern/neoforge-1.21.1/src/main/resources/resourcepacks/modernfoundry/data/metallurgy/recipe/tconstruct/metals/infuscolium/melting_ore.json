@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/infuscolium/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/infuscolium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/infuscolium"
+  },
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 180
+  },
+  "temperature": 1100,
+  "time": 82,
+  "rate": "metal"
+}

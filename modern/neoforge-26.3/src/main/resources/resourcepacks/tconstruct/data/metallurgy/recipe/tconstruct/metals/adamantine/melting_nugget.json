@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/adamantine"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/adamantine",
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 10
+  },
+  "temperature": 1900,
+  "time": 32
+}

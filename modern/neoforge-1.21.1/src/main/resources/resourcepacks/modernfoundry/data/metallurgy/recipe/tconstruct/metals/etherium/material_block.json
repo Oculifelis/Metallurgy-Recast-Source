@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/etherium/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/etherium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/etherium"
+  },
+  "material": "metallurgy:etherium",
+  "needed": 1,
+  "value": 9
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/desichalkos"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/desichalkos",
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/vulcanite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/vulcanite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_vulcanite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/vulcanite"
+  },
+  "cooling_time": 194
+}

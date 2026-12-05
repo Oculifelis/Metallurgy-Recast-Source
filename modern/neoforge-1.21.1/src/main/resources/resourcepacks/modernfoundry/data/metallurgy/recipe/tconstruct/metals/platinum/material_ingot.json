@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/platinum/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/platinum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/platinum"
+  },
+  "material": "metallurgy:platinum",
+  "needed": 1,
+  "value": 1
+}

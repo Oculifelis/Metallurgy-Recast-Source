@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/ignatius"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/ignatius",
+  "result": {
+    "tag": "c:molten_ignatius",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

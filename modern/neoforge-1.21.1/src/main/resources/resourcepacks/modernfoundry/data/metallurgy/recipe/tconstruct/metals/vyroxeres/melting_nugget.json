@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/vyroxeres"
+  },
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

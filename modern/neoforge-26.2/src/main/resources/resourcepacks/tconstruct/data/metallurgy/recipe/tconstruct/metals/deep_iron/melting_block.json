@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/deep_iron"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:storage_blocks/deep_iron",
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 810
+  },
+  "temperature": 900,
+  "time": 136
+}

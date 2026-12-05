@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/amordrine",
+  "inputs": [
+    {
+      "tag": "c:molten_kalendrite",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_platinum",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_amordrine",
+    "amount": 180
+  },
+  "temperature": 1000
+}

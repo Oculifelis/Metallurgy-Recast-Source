@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:ignatius_ore",
       "title": "Finding Ignatius",
-      "text": "Default deposits: Nether, Y 32 to 96. Veins target up to 8 blocks, with 10 placement attempts per chunk. Mining requirement: level 3."
+      "text": "Default deposits: Nether, Y 10 to 40, in clusters of up to 8 blocks. Mining requirement: level 3. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

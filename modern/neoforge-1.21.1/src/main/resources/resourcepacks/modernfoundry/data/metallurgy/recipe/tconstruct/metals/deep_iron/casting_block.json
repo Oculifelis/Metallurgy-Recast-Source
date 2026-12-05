@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/deep_iron/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/deep_iron"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_deep_iron",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/deep_iron"
+  },
+  "cooling_time": 194
+}

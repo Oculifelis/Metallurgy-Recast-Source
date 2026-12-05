@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/haderoth"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_haderoth",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/haderoth"
+  },
+  "cooling_time": 194
+}

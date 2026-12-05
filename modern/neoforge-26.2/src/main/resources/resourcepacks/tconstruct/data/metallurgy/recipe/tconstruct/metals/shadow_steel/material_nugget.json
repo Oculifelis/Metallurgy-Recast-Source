@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/shadow_steel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/shadow_steel",
+  "material": "metallurgy:shadow_steel",
+  "needed": 9,
+  "value": 1
+}

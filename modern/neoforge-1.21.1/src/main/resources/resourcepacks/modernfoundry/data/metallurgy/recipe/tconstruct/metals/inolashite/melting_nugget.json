@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/inolashite"
+  },
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 10
+  },
+  "temperature": 1900,
+  "time": 32
+}

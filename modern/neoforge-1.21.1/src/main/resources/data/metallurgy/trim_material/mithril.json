@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_mithril",
+  "description": {
+    "color": "#69D3BE",
+    "translate": "trim_material.metallurgy.mithril"
+  },
+  "ingredient": "metallurgy:mithril_ingot",
+  "item_model_index": 0.05
+}

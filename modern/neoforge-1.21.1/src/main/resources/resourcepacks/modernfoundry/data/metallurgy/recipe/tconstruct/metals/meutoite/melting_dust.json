@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/meutoite/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/meutoite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/meutoite"
+  },
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

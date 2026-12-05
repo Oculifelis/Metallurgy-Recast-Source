@@ -1,0 +1,22 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "ores": [
+    "metallurgy:osmium_ore",
+    "metallurgy:platinum_ore"
+  ],
+  "deepslate_ores": [
+    "metallurgy:deepslate_osmium_ore",
+    "metallurgy:deepslate_platinum_ore"
+  ],
+  "filler": [
+    {
+      "block": "minecraft:deepslate",
+      "weight": 1
+    }
+  ],
+  "min_y": -60,
+  "max_y": -16,
+  "rarity": "common",
+  "replace": "metallurgy:vein_replaceables/overworld",
+  "dimension": "minecraft:overworld"
+}

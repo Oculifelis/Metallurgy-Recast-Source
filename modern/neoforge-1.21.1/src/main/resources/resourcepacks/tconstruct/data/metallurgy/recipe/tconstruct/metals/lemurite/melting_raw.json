@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/lemurite"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/lemurite"
+  },
+  "result": {
+    "tag": "c:molten_lemurite",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65,
+  "rate": "metal"
+}

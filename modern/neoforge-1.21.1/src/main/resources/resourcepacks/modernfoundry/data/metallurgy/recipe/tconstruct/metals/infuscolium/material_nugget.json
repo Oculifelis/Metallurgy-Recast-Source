@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/infuscolium/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/infuscolium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/infuscolium"
+  },
+  "material": "metallurgy:infuscolium",
+  "needed": 9,
+  "value": 1
+}

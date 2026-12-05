@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/lemurite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/lemurite"
+  },
+  "material": "metallurgy:lemurite",
+  "needed": 1,
+  "value": 1
+}

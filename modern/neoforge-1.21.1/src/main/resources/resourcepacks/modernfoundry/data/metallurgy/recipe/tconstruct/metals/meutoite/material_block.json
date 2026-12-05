@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/meutoite/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/meutoite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/meutoite"
+  },
+  "material": "metallurgy:meutoite",
+  "needed": 1,
+  "value": 9
+}

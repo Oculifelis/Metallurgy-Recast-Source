@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/mithril"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/mithril",
+  "result": {
+    "tag": "c:molten_mithril",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

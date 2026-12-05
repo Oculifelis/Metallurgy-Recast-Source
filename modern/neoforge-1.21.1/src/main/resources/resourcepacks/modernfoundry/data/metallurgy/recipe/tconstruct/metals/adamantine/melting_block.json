@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/adamantine/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/adamantine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/adamantine"
+  },
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 810
+  },
+  "temperature": 1900,
+  "time": 136
+}

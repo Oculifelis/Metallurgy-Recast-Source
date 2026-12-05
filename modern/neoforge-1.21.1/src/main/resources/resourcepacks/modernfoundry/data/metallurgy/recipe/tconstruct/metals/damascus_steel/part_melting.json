@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/part_melting",
+  "input": "metallurgy:damascus_steel",
+  "result": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 90
+  },
+  "temperature": 900
+}

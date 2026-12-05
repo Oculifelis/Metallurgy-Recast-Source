@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/eximite/part_melting",
+  "input": "metallurgy:eximite",
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 90
+  },
+  "temperature": 1500
+}

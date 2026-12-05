@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/brass"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/brass",
+  "material": "metallurgy:brass",
+  "needed": 9,
+  "value": 1
+}

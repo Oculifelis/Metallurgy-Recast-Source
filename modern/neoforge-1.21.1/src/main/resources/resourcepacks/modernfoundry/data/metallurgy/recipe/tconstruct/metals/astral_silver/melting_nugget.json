@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/astral_silver/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/astral_silver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/astral_silver"
+  },
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

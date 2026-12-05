@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/krik"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_krik",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/krik"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/multi_use/nugget"
+}

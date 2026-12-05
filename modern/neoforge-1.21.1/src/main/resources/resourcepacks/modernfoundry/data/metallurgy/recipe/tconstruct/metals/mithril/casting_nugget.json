@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/mithril/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/mithril"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_mithril",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/mithril"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

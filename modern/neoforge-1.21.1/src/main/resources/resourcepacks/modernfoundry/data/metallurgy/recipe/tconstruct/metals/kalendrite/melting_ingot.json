@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/kalendrite"
+  },
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

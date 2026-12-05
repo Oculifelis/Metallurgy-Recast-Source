@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "#metallurgy:ores/overworld_surface",
+  "step": "underground_ores"
+}

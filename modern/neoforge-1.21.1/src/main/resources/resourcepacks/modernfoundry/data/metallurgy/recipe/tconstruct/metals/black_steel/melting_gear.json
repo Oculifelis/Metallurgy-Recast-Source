@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/black_steel/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/black_steel"
+  },
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 360
+  },
+  "temperature": 1100,
+  "time": 104
+}

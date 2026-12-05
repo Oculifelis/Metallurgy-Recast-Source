@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/haderoth"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/haderoth",
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

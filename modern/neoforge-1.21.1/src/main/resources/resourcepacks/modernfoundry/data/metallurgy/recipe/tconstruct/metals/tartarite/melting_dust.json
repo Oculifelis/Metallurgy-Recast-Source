@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/tartarite/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/tartarite"
+  },
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

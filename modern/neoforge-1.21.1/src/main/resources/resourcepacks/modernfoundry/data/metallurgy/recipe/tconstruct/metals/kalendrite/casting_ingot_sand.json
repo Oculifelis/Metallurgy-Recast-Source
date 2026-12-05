@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/kalendrite/casting_ingot_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/kalendrite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_kalendrite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/kalendrite"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/ingot"
+  },
+  "cast_consumed": true
+}

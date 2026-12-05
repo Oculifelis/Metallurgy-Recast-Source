@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/amordrine/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/amordrine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/amordrine"
+  },
+  "material": "metallurgy:amordrine",
+  "needed": 1,
+  "value": 9
+}

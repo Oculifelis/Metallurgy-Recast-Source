@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/desichalkos/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/desichalkos"
+  },
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

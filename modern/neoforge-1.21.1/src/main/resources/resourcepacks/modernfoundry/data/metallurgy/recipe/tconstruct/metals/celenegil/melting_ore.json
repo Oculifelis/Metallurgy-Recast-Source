@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/celenegil/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 180
+  },
+  "temperature": 1500,
+  "time": 82,
+  "rate": "metal"
+}

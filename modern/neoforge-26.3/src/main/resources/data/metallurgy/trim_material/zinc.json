@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#CACE84",
+    "translate": "trim_material.metallurgy.zinc"
+  },
+  "palette_id": "metallurgy:trim/zinc"
+}

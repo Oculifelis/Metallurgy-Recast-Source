@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:platinum_ore",
       "title": "Finding Platinum",
-      "text": "Default deposits: Overworld, Y 0 to 80. Veins target up to 4 blocks, with 3 placement attempts per chunk. Mining requirement: level 4."
+      "text": "Default deposits: Overworld, Y -32 to 48, in clusters of up to 5 blocks. Mining requirement: level 4. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

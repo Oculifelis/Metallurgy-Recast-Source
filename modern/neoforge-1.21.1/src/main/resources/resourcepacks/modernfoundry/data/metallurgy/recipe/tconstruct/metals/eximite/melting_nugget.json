@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/eximite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/eximite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

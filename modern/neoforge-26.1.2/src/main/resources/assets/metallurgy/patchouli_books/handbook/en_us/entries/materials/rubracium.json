@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:rubracium_ore",
       "title": "Finding Rubracium",
-      "text": "Default deposits: Overworld, Y 0 to 30. Veins target up to 6 blocks, with 7 placement attempts per chunk. Mining requirement: level 3."
+      "text": "Default deposits: Overworld, Y -64 to -24, in clusters of up to 7 blocks. Mining requirement: level 3. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

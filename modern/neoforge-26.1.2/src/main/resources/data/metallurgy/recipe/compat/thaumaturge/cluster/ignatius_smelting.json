@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_ignatius",
+  "ingredient": "#thaumaturge:clusters/ignatius",
   "result": {
     "id": "metallurgy:ignatius_ingot",
     "count": 2

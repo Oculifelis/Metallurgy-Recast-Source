@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/brass"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_brass",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/brass"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/multi_use/nugget"
+}

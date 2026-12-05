@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/vyroxeres"
+  },
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 180
+  },
+  "temperature": 1700,
+  "time": 82,
+  "rate": "metal"
+}

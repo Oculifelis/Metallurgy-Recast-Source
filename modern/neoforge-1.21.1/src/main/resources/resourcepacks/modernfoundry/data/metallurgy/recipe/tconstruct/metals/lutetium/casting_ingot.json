@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/lutetium/casting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/lutetium"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_lutetium",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/lutetium"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/ingot"
+  }
+}

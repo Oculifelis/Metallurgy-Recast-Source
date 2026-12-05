@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/deep_iron/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/deep_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/deep_iron"
+  },
+  "material": "metallurgy:deep_iron",
+  "needed": 1,
+  "value": 1
+}

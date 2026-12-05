@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "blink",
+      "distance": 4
+    }
+  ]
+}

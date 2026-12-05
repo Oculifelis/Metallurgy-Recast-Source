@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/sanguinite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/sanguinite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_sanguinite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/sanguinite"
+  },
+  "cooling_time": 194
+}

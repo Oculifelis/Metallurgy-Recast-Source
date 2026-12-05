@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:zinc_raw"
+  },
+  "result": {
+    "id": "metallurgy:zinc_ingot"
+  },
+  "experience": 1,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:zinc_ingot"
+    }
+  ]
+}

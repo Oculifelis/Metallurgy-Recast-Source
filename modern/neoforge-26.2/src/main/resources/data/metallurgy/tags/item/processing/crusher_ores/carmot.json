@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "metallurgy:carmot_ore",
+    "metallurgy:deepslate_carmot_ore",
     {
       "id": "#forge:ores/carmot",
       "required": false

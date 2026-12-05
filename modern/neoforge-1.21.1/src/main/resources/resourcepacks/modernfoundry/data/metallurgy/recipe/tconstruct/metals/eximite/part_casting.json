@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/eximite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/eximite",
+    "amount": 90
+  },
+  "output": "metallurgy:eximite",
+  "temperature": 1500
+}

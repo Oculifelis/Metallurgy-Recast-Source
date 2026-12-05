@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/tartarite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/tartarite"
+  },
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 10
+  },
+  "temperature": 1900,
+  "time": 32
+}

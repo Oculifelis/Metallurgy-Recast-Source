@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_oureclase",
+  "ingredient": "#thaumaturge:clusters/oureclase",
   "result": {
     "id": "metallurgy:oureclase_ingot",
     "count": 2

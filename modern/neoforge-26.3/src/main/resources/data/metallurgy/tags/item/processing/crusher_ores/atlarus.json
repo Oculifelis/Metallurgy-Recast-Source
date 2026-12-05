@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "metallurgy:atlarus_ore",
+    "metallurgy:deepslate_atlarus_ore",
     {
       "id": "#forge:ores/atlarus",
       "required": false

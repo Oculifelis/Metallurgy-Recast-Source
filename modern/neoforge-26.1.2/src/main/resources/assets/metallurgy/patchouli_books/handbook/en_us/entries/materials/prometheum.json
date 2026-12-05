@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:prometheum_ore",
       "title": "Finding Prometheum",
-      "text": "Default deposits: Overworld, Y 0 to 64. Veins target up to 6 blocks, with 10 placement attempts per chunk. Mining requirement: level 1. Some deposits also have biome restrictions."
+      "text": "Default deposits: Overworld, Y 0 to 128, in clusters of up to 8 blocks. Mining requirement: level 1. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

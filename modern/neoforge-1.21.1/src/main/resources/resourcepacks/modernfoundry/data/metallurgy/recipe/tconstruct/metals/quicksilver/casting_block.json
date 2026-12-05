@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/quicksilver/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/quicksilver"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_quicksilver",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/quicksilver"
+  },
+  "cooling_time": 194
+}

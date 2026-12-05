@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_lutetium"
+    "#thaumaturge:clusters/lutetium"
   ],
   "amounts": [
     1

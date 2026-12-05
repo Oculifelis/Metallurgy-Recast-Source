@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/astral_silver"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/astral_silver",
+  "material": "metallurgy:astral_silver",
+  "needed": 1,
+  "value": 1
+}

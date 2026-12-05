@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/meutoite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/meutoite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/meutoite"
+  },
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

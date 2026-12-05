@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/sanguinite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/sanguinite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/sanguinite"
+  },
+  "material": "metallurgy:sanguinite",
+  "needed": 9,
+  "value": 1
+}

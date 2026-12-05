@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/angmallen/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/angmallen"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/angmallen"
+  },
+  "material": "metallurgy:angmallen",
+  "needed": 1,
+  "value": 9
+}

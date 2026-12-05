@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/alduorite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/alduorite",
+    "amount": 90
+  },
+  "output": "metallurgy:alduorite",
+  "temperature": 1900
+}

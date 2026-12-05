@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/vyroxeres"
+  },
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 810
+  },
+  "temperature": 1700,
+  "time": 136
+}

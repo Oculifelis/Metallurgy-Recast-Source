@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/vulcanite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/vulcanite",
+  "material": "metallurgy:vulcanite",
+  "needed": 1,
+  "value": 1
+}

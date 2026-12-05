@@ -182,6 +182,54 @@
         }
       ]
     },
+    "#c:raw_materials/tin": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_tin": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:zinc_ingot": {
       "neoforge:conditions": [
         {
@@ -280,6 +328,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/zinc": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_zinc": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 9
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -398,6 +494,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/deep_iron": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_deep_iron": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -524,6 +668,62 @@
         }
       ]
     },
+    "#c:raw_materials/prometheum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_prometheum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 9
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:infuscolium_ingot": {
       "neoforge:conditions": [
         {
@@ -646,6 +846,62 @@
         }
       ]
     },
+    "#c:raw_materials/infuscolium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_infuscolium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 9
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:manganese_ingot": {
       "neoforge:conditions": [
         {
@@ -733,6 +989,50 @@
         {
           "aspect": "thaumaturge:metallum",
           "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/manganese": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_manganese": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
         },
         {
           "aspect": "thaumaturge:ordo",
@@ -842,6 +1142,46 @@
         }
       ]
     },
+    "#c:raw_materials/osmium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_osmium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:silver_ingot": {
       "neoforge:conditions": [
         {
@@ -940,6 +1280,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/silver": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_silver": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -1066,6 +1454,62 @@
         }
       ]
     },
+    "#c:raw_materials/astral_silver": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:auram",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_astral_silver": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:auram",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:oureclase_ingot": {
       "neoforge:conditions": [
         {
@@ -1164,6 +1608,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/oureclase": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_oureclase": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -1290,6 +1782,62 @@
         }
       ]
     },
+    "#c:raw_materials/rubracium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_rubracium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 9
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:carmot_ingot": {
       "neoforge:conditions": [
         {
@@ -1412,6 +1960,62 @@
         }
       ]
     },
+    "#c:raw_materials/carmot": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_carmot": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:orichalcum_ingot": {
       "neoforge:conditions": [
         {
@@ -1510,6 +2114,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/orichalcum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_orichalcum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -1616,6 +2268,54 @@
         }
       ]
     },
+    "#c:raw_materials/platinum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_platinum": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:mithril_ingot": {
       "neoforge:conditions": [
         {
@@ -1714,6 +2414,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/mithril": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_mithril": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -1840,6 +2588,62 @@
         }
       ]
     },
+    "#c:raw_materials/adamantine": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 25
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_adamantine": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 75
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:atlarus_ingot": {
       "neoforge:conditions": [
         {
@@ -1958,6 +2762,62 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/atlarus": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 25
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_atlarus": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 75
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -2084,6 +2944,62 @@
         }
       ]
     },
+    "#c:raw_materials/lutetium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_lutetium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:ignatius_ingot": {
       "neoforge:conditions": [
         {
@@ -2182,6 +3098,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/ignatius": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_ignatius": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -2288,6 +3252,54 @@
         }
       ]
     },
+    "#c:raw_materials/shadow_iron": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_shadow_iron": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:ceruclase_ingot": {
       "neoforge:conditions": [
         {
@@ -2386,6 +3398,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/ceruclase": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_ceruclase": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -2512,6 +3572,62 @@
         }
       ]
     },
+    "#c:raw_materials/kalendrite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_kalendrite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:midasium_ingot": {
       "neoforge:conditions": [
         {
@@ -2614,6 +3730,54 @@
         }
       ]
     },
+    "#c:raw_materials/midasium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_midasium": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:vulcanite_ingot": {
       "neoforge:conditions": [
         {
@@ -2712,6 +3876,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/vulcanite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_vulcanite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -2838,6 +4050,62 @@
         }
       ]
     },
+    "#c:raw_materials/sanguinite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_sanguinite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:vyroxeres_ingot": {
       "neoforge:conditions": [
         {
@@ -2956,6 +4224,62 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/vyroxeres": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_vyroxeres": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -3082,6 +4406,62 @@
         }
       ]
     },
+    "#c:raw_materials/alduorite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_alduorite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 60
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:lemurite_ingot": {
       "neoforge:conditions": [
         {
@@ -3204,6 +4584,62 @@
         }
       ]
     },
+    "#c:raw_materials/lemurite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:motus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_lemurite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:motus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        }
+      ]
+    },
     "metallurgy:eximite_ingot": {
       "neoforge:conditions": [
         {
@@ -3302,6 +4738,54 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/eximite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_eximite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -3424,6 +4908,62 @@
         },
         {
           "aspect": "thaumaturge:terra",
+          "amount": 5
+        }
+      ]
+    },
+    "#c:raw_materials/meutoite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "#c:storage_blocks/raw_meutoite": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 45
+        },
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
           "amount": 5
         }
       ]
@@ -5433,6 +6973,1432 @@
         {
           "aspect": "thaumaturge:tenebrae",
           "amount": 3
+        }
+      ]
+    },
+    "metallurgy:copper_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:tin_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:zinc_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:deep_iron_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:prometheum_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:infuscolium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:manganese_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:osmium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:silver_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:astral_silver_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:auram",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:oureclase_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:rubracium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:carmot_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:orichalcum_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:platinum_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:mithril_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:adamantine_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        }
+      ]
+    },
+    "metallurgy:atlarus_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:lutetium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:ignatius_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        }
+      ]
+    },
+    "metallurgy:shadow_iron_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:ceruclase_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:kalendrite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:midasium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:vulcanite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 20
+        }
+      ]
+    },
+    "metallurgy:sanguinite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:vyroxeres_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:alduorite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:lemurite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:motus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:eximite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:meutoite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:angmallen_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:black_steel_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:brass_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:bronze_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:celenegil_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:damascus_steel_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:desichalkos_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:electrum_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:etherium_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:haderoth_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 28
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:hepatizon_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:inolashite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:krik_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:aer",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:motus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:quicksilver_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 18
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:shadow_steel_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:steel_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:tartarite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 33
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 10
+        }
+      ]
+    },
+    "metallurgy:amordrine_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 23
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:desiderium",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:molten_tar_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:tenebrae",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:vinculum",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:molten_thermite_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 10
         }
       ]
     }

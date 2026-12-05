@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/damascus_steel",
+  "inputs": [
+    {
+      "tag": "c:molten_iron",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_bronze",
+      "amount": 180
+    }
+  ],
+  "result": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 270
+  },
+  "temperature": 1000
+}

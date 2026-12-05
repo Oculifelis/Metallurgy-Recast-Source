@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/amordrine/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/amordrine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/amordrine"
+  },
+  "result": {
+    "tag": "c:molten_amordrine",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

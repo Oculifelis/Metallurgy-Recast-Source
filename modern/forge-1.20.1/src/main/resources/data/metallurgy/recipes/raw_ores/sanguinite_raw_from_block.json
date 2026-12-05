@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:sanguinite_raw_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:sanguinite_raw",
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:sanguinite_ore"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "feature": "metallurgy:ore_rubracium",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 7
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -64
+        },
+        "max_inclusive": {
+          "absolute": -24
+        }
+      }
+    },
+    {
+      "type": "metallurgy:near_lava",
+      "radius": 4,
+      "fallback_chance": 0.0
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/rubracium"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "rubracium"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

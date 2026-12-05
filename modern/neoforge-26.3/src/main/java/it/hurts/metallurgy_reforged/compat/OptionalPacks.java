@@ -10,11 +10,16 @@ import java.util.Optional;
 public final class OptionalPacks {
     public static void register(net.neoforged.bus.api.IEventBus bus) {bus.addListener(OptionalPacks::packs);}
     private static void packs(AddPackFindersEvent event) {
+        if(event.getPackType()==PackType.CLIENT_RESOURCES) {
+            if(GeneralConfig.spartanWeaponryIntegration && ModList.get().isLoaded(it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.SPARTAN)) clientPack(event,"spartan");
+            return;
+        }
         if(event.getPackType()!=PackType.SERVER_DATA) return;
         pack(event,"core_tiers");
         if(ModList.get().isLoaded("enderio")) pack(event,"enderio");
         if(GeneralConfig.silentGemsIntegration && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
         if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("hephaestus")) pack(event,"hephaestus");
+        if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("tconstruct")) pack(event,"tconstruct");
         // Above Thaumaturge, because it replaces some of Thaumaturge's own recipes.
         if(GeneralConfig.thaumaturgeIntegration && ModList.get().isLoaded("thaumaturge")) pack(event,"thaumaturge",Pack.Position.TOP);
 
@@ -31,6 +36,13 @@ public final class OptionalPacks {
         // unchanged KnownPack identity to skip synchronizing this server data.
         var pack=Pack.readMetaAndCreate(new PackLocationInfo("metallurgy/"+dependency,Component.literal("Metallurgy: "+dependency),PackSource.BUILT_IN,Optional.empty()),resources,PackType.SERVER_DATA,new PackSelectionConfig(true,position,false));
         if(pack==null) throw new IllegalStateException("Invalid bundled Metallurgy pack: "+dependency);
+        event.addRepositorySource(consumer->consumer.accept(pack));
+    }
+    private static void clientPack(AddPackFindersEvent event,String name) {
+        var info=ModList.get().getModContainerById("metallurgy").orElseThrow().getModInfo();
+        Pack.ResourcesSupplier resources=new net.neoforged.neoforge.resource.JarContentsPackResources.JarContentsResourcesSupplier(info.getOwningFile().getFile().getContents(),"resourcepacks/"+name);
+        var pack=Pack.readMetaAndCreate(new PackLocationInfo("metallurgy/"+name,Component.literal("Metallurgy: "+name),PackSource.BUILT_IN,Optional.empty()),resources,PackType.CLIENT_RESOURCES,new PackSelectionConfig(true,Pack.Position.TOP,false));
+        if(pack==null) throw new IllegalStateException("Invalid bundled Metallurgy pack: "+name);
         event.addRepositorySource(consumer->consumer.accept(pack));
     }
     private OptionalPacks() {}

@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_shadow_iron",
+  "ingredient": "#thaumaturge:clusters/shadow_iron",
   "result": {
     "id": "metallurgy:shadow_iron_ingot",
     "count": 2

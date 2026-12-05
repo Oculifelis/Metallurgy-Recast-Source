@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/ignatius/part_melting",
+  "input": "metallurgy:ignatius",
+  "result": {
+    "tag": "c:molten_ignatius",
+    "amount": 90
+  },
+  "temperature": 1300
+}

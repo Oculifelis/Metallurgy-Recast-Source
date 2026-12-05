@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/rubracium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/rubracium",
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

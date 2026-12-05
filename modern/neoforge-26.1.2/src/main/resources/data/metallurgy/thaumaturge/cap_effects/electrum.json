@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "chain",
+      "count": 1,
+      "fraction": 0.5,
+      "radius": 6
+    }
+  ]
+}

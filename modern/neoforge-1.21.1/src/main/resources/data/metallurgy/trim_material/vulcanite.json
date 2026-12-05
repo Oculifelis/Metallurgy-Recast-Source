@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_vulcanite",
+  "description": {
+    "color": "#E45930",
+    "translate": "trim_material.metallurgy.vulcanite"
+  },
+  "ingredient": "metallurgy:vulcanite_ingot",
+  "item_model_index": 0.05
+}

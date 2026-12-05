@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/inolashite"
+  },
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

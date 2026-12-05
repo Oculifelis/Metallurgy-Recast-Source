@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/black_steel/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/black_steel"
+  },
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

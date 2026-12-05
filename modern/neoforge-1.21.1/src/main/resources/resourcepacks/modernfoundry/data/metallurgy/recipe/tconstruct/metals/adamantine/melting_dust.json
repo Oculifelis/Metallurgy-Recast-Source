@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/adamantine/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/adamantine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/adamantine"
+  },
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

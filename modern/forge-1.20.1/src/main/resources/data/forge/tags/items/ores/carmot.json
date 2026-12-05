@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:carmot_ore"
+    "metallurgy:carmot_ore",
+    "metallurgy:deepslate_carmot_ore"
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/kalendrite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/kalendrite"
+  },
+  "material": "metallurgy:kalendrite",
+  "needed": 9,
+  "value": 1
+}

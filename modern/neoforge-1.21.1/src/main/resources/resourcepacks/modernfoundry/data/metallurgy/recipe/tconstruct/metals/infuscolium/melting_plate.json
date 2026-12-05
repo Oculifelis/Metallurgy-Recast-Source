@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/infuscolium/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/infuscolium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/infuscolium"
+  },
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

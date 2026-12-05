@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/rubracium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/rubracium",
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65
+}

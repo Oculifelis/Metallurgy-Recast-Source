@@ -1,0 +1,13 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/thermite_melting",
+  "ingredient": {
+    "item": "metallurgy:thermite_dust"
+  },
+  "result": {
+    "fluid": "metallurgy:molten_thermite",
+    "amount": 1000
+  },
+  "temperature": 100,
+  "time": 80
+}

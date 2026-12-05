@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/damascus_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/damascus_steel"
+  },
+  "result": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 810
+  },
+  "temperature": 900,
+  "time": 136
+}

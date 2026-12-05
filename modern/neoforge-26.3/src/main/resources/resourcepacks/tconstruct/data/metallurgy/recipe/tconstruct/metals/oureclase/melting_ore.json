@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/oureclase"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:ores/oureclase",
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 180
+  },
+  "temperature": 1300,
+  "time": 82,
+  "rate": "metal"
+}

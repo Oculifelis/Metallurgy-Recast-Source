@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/astral_silver/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/astral_silver",
+    "amount": 90
+  },
+  "output": "metallurgy:astral_silver",
+  "temperature": 1300
+}

@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/prometheum/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/prometheum",
+    "amount": 90
+  },
+  "output": "metallurgy:prometheum",
+  "temperature": 900
+}

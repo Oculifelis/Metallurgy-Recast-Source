@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_lemurite",
+  "ingredient": "#thaumaturge:clusters/lemurite",
   "result": {
     "id": "metallurgy:lemurite_ingot",
     "count": 2

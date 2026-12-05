@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/celenegil/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

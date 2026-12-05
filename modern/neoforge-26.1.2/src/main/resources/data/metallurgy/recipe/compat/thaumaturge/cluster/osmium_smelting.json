@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_osmium",
+  "ingredient": "#thaumaturge:clusters/osmium",
   "result": {
     "id": "metallurgy:osmium_ingot",
     "count": 2

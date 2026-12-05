@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/inolashite",
+  "inputs": [
+    {
+      "tag": "c:molten_alduorite",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_ceruclase",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 180
+  },
+  "temperature": 1000
+}

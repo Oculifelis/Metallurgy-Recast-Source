@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/oureclase/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/oureclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/oureclase"
+  },
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 810
+  },
+  "temperature": 1300,
+  "time": 136
+}

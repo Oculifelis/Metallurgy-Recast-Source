@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/black_steel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/black_steel",
+  "material": "metallurgy:black_steel",
+  "needed": 9,
+  "value": 1
+}

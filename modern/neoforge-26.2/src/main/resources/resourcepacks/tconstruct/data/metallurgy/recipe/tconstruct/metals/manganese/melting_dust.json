@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/manganese"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/manganese",
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

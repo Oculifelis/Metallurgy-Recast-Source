@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/deep_iron"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_deep_iron",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/deep_iron"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/single_use/ingot",
+  "cast_consumed": true
+}

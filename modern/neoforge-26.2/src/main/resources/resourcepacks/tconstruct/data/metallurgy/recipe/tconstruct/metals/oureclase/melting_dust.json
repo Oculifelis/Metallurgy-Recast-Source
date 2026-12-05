@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/oureclase"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/oureclase",
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65
+}

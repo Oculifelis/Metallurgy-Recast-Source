@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_bronze",
+  "description": {
+    "color": "#CB8B4B",
+    "translate": "trim_material.metallurgy.bronze"
+  },
+  "ingredient": "metallurgy:bronze_ingot",
+  "item_model_index": 0.05
+}

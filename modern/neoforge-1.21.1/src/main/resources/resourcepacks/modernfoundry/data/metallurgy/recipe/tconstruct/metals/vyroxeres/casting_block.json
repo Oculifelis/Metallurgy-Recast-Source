@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/vyroxeres"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/vyroxeres"
+  },
+  "cooling_time": 194
+}

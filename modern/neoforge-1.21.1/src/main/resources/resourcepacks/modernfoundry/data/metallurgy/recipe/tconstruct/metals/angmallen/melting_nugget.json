@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/angmallen/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/angmallen"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/angmallen"
+  },
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 10
+  },
+  "temperature": 1100,
+  "time": 32
+}

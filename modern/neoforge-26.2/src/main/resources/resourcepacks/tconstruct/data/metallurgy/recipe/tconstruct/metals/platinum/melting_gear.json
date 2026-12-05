@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/platinum"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/platinum",
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

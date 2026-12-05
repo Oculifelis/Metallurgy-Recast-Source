@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/ignatius/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/ignatius"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/ignatius"
+  },
+  "result": {
+    "tag": "c:molten_ignatius",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

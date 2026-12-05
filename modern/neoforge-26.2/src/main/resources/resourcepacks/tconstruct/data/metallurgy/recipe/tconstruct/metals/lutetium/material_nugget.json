@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/lutetium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/lutetium",
+  "material": "metallurgy:lutetium",
+  "needed": 9,
+  "value": 1
+}

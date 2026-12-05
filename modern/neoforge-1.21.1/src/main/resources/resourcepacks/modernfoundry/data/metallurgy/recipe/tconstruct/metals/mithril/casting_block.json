@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/mithril/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/mithril"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_mithril",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/mithril"
+  },
+  "cooling_time": 194
+}

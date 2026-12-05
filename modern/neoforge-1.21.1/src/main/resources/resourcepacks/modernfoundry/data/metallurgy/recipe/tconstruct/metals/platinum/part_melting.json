@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/platinum/part_melting",
+  "input": "metallurgy:platinum",
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 90
+  },
+  "temperature": 1500
+}

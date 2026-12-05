@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "N": "#c:nuggets/deep_iron"
+  },
+  "pattern": [
+    "N N",
+    "NNN"
+  ],
+  "research": {
+    "entry": "metallurgy:fittings_wacky"
+  },
+  "result": {
+    "id": "metallurgy:finger_caps_deep_iron"
+  },
+  "vis": 9
+}

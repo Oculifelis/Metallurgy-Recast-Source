@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/etherium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:storage_blocks/etherium",
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 810
+  },
+  "temperature": 1900,
+  "time": 136
+}

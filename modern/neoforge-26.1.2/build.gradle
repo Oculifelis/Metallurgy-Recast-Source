@@ -13,7 +13,7 @@ repositories {
     maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
 }
 
-version = '1.4.9'
+version = '1.4.13'
 group = 'it.hurts.metallurgy_reforged'
 base { archivesName = 'metallurgy-recast-26.1.2-neoforge' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -51,4 +51,23 @@ def thaumaturgeApi = providers.gradleProperty('thaumaturgeJar').orElse(providers
 dependencies {
     if (thaumaturgeApi.isPresent()) compileOnly files(thaumaturgeApi.get())
     else compileOnly('curse.maven:thaumaturge-1628024:9428045') { transitive = false }
+}
+
+// Caster's Gauntlet is compile-only; its code and textures are not packaged.
+def castersGauntletApi = providers.gradleProperty('castersGauntletJar').orElse(providers.environmentVariable('CASTERS_GAUNTLET_JAR'))
+dependencies {
+    if (castersGauntletApi.isPresent()) compileOnly files(castersGauntletApi.get())
+    else compileOnly('curse.maven:casters-gauntlet-1775220:9617982') { transitive = false }
+}
+
+// Spartan Weaponry (unofficial 26.1.2 port, API 12) is compile-only; the integration loads only when that mod is present.
+def spartanApi = providers.gradleProperty('spartanJar').orElse(providers.environmentVariable('SPARTAN_JAR_26_1_2'))
+    .orElse('libs/spartan_weaponry_unofficial-1.0.8-26.1.2.jar')
+dependencies { compileOnly files(spartanApi.get()) }
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("metallurgy-${project.minecraft_version}-${releaseVersion}.jar")
 }

@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_osmium"
+    "tag": "thaumaturge:clusters/osmium"
   },
   "result": {
     "id": "metallurgy:osmium_ingot",

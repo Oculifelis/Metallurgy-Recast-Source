@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/black_steel/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/black_steel"
+  },
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 10
+  },
+  "temperature": 1100,
+  "time": 32
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/manganese"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:storage_blocks/manganese",
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 810
+  },
+  "temperature": 1100,
+  "time": 136
+}

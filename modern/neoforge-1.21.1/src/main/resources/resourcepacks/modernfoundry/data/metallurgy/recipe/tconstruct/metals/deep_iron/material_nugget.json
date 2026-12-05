@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/deep_iron/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/deep_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/deep_iron"
+  },
+  "material": "metallurgy:deep_iron",
+  "needed": 9,
+  "value": 1
+}

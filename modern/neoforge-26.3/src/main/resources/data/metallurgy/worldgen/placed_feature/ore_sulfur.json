@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_sulfur",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -64
+        },
+        "max_inclusive": {
+          "absolute": -40
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/sulfur"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "sulfur"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

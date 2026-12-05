@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/manganese/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/manganese"
+  },
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65,
+  "rate": "metal"
+}

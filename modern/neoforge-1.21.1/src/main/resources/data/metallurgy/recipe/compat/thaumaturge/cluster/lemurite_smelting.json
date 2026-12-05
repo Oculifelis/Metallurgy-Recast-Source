@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_lemurite"
+    "tag": "thaumaturge:clusters/lemurite"
   },
   "result": {
     "id": "metallurgy:lemurite_ingot",

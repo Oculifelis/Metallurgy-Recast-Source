@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/prometheum/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/prometheum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/prometheum"
+  },
+  "result": {
+    "tag": "c:molten_prometheum",
+    "amount": 90
+  },
+  "temperature": 900,
+  "time": 65
+}

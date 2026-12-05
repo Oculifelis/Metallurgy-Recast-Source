@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/shadow_iron"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/shadow_iron",
+  "result": {
+    "tag": "c:molten_shadow_iron",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65,
+  "rate": "metal"
+}

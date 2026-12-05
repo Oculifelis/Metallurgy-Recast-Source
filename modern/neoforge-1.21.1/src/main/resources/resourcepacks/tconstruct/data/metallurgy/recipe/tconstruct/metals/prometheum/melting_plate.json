@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:plates/prometheum"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:plates/prometheum"
+  },
+  "result": {
+    "tag": "c:molten_prometheum",
+    "amount": 90
+  },
+  "temperature": 900,
+  "time": 65
+}

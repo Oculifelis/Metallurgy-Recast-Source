@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/adamantine"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_adamantine",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/adamantine"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/single_use/nugget",
+  "cast_consumed": true
+}

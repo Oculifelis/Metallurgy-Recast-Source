@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "metallurgy:adamantine_ore",
+    "metallurgy:deepslate_adamantine_ore",
     {
       "id": "#forge:ores/adamantine",
       "required": false

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/etherium/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/etherium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/etherium"
+  },
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

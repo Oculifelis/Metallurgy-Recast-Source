@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/lemurite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/lemurite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_lemurite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/lemurite"
+  },
+  "cooling_time": 194
+}

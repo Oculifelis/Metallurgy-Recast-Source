@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/vyroxeres"
+  },
+  "material": "metallurgy:vyroxeres",
+  "needed": 9,
+  "value": 1
+}

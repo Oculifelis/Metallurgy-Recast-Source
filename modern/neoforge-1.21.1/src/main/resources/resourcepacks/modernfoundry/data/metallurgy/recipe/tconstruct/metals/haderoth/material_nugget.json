@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/haderoth/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/haderoth"
+  },
+  "material": "metallurgy:haderoth",
+  "needed": 9,
+  "value": 1
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/damascus_steel"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:storage_blocks/damascus_steel",
+  "result": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 810
+  },
+  "temperature": 900,
+  "time": 136
+}

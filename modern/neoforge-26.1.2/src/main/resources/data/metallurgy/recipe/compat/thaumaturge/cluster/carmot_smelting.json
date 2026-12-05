@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_carmot",
+  "ingredient": "#thaumaturge:clusters/carmot",
   "result": {
     "id": "metallurgy:carmot_ingot",
     "count": 2

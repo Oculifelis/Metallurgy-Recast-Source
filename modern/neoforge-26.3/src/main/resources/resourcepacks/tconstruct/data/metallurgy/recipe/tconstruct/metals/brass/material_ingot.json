@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/brass",
+  "material": "metallurgy:brass",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:midasium_raw"
+  },
+  "result": "metallurgy:midasium_ingot",
+  "experience": 1,
+  "cookingtime": 100,
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:midasium_ingot"
+    }
+  ]
+}

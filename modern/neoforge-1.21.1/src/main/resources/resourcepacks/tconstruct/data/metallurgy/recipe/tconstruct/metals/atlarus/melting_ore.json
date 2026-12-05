@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/atlarus"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:ores/atlarus"
+  },
+  "result": {
+    "tag": "c:molten_atlarus",
+    "amount": 180
+  },
+  "temperature": 1900,
+  "time": 82,
+  "rate": "metal"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/vyroxeres"
+  },
+  "material": "metallurgy:vyroxeres",
+  "needed": 1,
+  "value": 1
+}

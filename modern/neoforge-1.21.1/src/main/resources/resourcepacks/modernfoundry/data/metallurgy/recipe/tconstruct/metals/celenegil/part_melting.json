@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/celenegil/part_melting",
+  "input": "metallurgy:celenegil",
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 90
+  },
+  "temperature": 1500
+}

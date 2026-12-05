@@ -42,6 +42,23 @@ public final class Materials {
         BY_NAME = Collections.unmodifiableMap(map);
     }
 
+    /** Metals that also have a deepslate ore, metallurgy:deepslate_<metal>_ore. */
+    public static final Set<String> DEEPSLATE_ORES = Set.of("adamantine", "atlarus", "carmot", "deep_iron", "infuscolium", "orichalcum", "osmium",
+        "oureclase", "phosphorite", "platinum", "prometheum", "rubracium", "silver", "sulfur", "tin", "zinc");
+    public static boolean hasDeepslateOre(String metal) { return DEEPSLATE_ORES.contains(metal); }
+    /** The ore block ids of a metal: the stone ore, then the deepslate ore when it has one. */
+    public static List<String> oreIds(String metal) {
+        return hasDeepslateOre(metal) ? List.of("metallurgy:" + metal + "_ore", "metallurgy:deepslate_" + metal + "_ore") : List.of("metallurgy:" + metal + "_ore");
+    }
+    /** The metal name of a Metallurgy ore id ("metallurgy:tin_ore" or "metallurgy:deepslate_tin_ore"), else null. */
+    public static String oreMetal(String id) {
+        if (id == null || !id.startsWith("metallurgy:") || !id.endsWith("_ore")) return null;
+        String metal = id.substring(11, id.length() - 4);
+        if (metal.startsWith("deepslate_")) {metal = metal.substring(10); if (!hasDeepslateOre(metal)) return null;}
+        return metal;
+    }
+    public static boolean isOre(String id, String metal) { return metal.equals(oreMetal(id)); }
+
     private static float number(JsonObject object, String key, float fallback) {
         return object != null && object.has(key) ? object.get(key).getAsFloat() : fallback;
     }

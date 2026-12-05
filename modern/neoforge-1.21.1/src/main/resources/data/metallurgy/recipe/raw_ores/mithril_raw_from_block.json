@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:mithril_raw_block"
+    }
+  ],
+  "result": {
+    "id": "metallurgy:mithril_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:mithril_ore"
+    }
+  ]
+}

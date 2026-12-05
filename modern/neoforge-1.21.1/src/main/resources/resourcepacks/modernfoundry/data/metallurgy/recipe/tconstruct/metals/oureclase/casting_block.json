@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/oureclase/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/oureclase"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_oureclase",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/oureclase"
+  },
+  "cooling_time": 194
+}

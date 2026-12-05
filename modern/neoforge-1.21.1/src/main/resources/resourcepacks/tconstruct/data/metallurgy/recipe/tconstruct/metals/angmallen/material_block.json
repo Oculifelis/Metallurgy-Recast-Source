@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/angmallen"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/angmallen"
+  },
+  "material": "metallurgy:angmallen",
+  "needed": 1,
+  "value": 9
+}

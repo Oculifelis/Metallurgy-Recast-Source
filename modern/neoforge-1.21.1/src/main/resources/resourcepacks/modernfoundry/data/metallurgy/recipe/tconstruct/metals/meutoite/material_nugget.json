@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/meutoite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/meutoite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/meutoite"
+  },
+  "material": "metallurgy:meutoite",
+  "needed": 9,
+  "value": 1
+}

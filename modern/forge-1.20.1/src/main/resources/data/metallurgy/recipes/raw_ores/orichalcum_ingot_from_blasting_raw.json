@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:orichalcum_raw"
+  },
+  "result": "metallurgy:orichalcum_ingot",
+  "experience": 1,
+  "cookingtime": 100,
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:orichalcum_ingot"
+    }
+  ]
+}

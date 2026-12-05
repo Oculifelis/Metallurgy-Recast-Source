@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/desichalkos",
+  "inputs": [
+    {
+      "tag": "c:molten_eximite",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_meutoite",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 180
+  },
+  "temperature": 1000
+}

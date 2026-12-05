@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/astral_silver"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/astral_silver",
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

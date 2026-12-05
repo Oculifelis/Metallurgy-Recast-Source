@@ -6,11 +6,19 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_adamantine_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:alduorite_ore",
       "required": false
     },
     {
       "id": "metallurgy:atlarus_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_atlarus_ore",
       "required": false
     },
     {

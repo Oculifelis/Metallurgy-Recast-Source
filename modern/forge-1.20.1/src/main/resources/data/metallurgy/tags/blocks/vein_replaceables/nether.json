@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:base_stone_nether",
+    {
+      "id": "#metallurgy:ore_replaceables/nether",
+      "required": false
+    }
+  ]
+}

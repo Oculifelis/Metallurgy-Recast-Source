@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/damascus_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/damascus_steel"
+  },
+  "material": "metallurgy:damascus_steel",
+  "needed": 9,
+  "value": 1
+}

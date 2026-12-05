@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/adamantine"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/adamantine"
+  },
+  "material": "metallurgy:adamantine",
+  "needed": 1,
+  "value": 9
+}

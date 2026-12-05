@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_brass",
+  "description": {
+    "color": "#CDAA3A",
+    "translate": "trim_material.metallurgy.brass"
+  },
+  "ingredient": "metallurgy:brass_ingot",
+  "item_model_index": 0.05
+}

@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_sanguinite",
+  "ingredient": "#thaumaturge:clusters/sanguinite",
   "result": {
     "id": "metallurgy:sanguinite_ingot",
     "count": 2

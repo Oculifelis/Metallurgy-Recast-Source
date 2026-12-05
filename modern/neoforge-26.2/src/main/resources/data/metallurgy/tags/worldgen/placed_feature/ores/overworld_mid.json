@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_tin",
+    "metallurgy:ore_deep_iron",
+    "metallurgy:ore_phosphorite",
+    "metallurgy:ore_silver",
+    "metallurgy:ore_oureclase",
+    "metallurgy:ore_platinum",
+    "metallurgy:ore_orichalcum",
+    "metallurgy:ore_carmot",
+    "metallurgy:ore_phosphorite_lush"
+  ]
+}

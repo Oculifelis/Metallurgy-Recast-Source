@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_deep_iron"
+    "#thaumaturge:clusters/deep_iron"
   ],
   "amounts": [
     1

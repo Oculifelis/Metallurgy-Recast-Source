@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/lutetium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/lutetium"
+  },
+  "result": {
+    "tag": "c:molten_lutetium",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

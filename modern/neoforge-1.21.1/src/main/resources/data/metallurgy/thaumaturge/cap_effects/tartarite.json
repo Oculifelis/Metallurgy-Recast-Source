@@ -1,0 +1,18 @@
+{
+  "effects": [
+    {
+      "type": "cost",
+      "multiplier": 0.7
+    },
+    {
+      "type": "damage_self",
+      "amount": 1
+    },
+    {
+      "type": "potion_target",
+      "effect": "minecraft:wither",
+      "seconds": 3,
+      "amplifier": 0
+    }
+  ]
+}

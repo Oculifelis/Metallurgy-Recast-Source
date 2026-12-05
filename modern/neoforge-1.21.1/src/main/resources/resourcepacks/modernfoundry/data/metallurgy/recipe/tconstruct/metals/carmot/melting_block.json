@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/carmot/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/carmot"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/carmot"
+  },
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 810
+  },
+  "temperature": 1700,
+  "time": 136
+}

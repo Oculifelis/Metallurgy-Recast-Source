@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/haderoth/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/haderoth"
+  },
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

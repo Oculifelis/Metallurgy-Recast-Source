@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/kalendrite"
+  },
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

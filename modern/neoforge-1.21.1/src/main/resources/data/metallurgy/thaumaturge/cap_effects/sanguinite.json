@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "lifesteal",
+      "fraction": 0.2
+    }
+  ]
+}

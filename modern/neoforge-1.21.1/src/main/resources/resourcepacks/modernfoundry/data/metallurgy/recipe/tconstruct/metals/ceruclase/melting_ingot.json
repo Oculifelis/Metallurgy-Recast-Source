@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/ceruclase/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/ceruclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/ceruclase"
+  },
+  "result": {
+    "tag": "c:molten_ceruclase",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

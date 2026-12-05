@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_orichalcum"
+    "tag": "thaumaturge:clusters/orichalcum"
   },
   "result": {
     "id": "metallurgy:orichalcum_ingot",

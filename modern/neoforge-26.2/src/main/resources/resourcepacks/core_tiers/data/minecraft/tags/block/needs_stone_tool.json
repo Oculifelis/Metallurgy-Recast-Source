@@ -8,6 +8,7 @@
     "metallurgy:crusher",
     "metallurgy:electrum_chest",
     "metallurgy:phosphorite_ore",
+    "metallurgy:deepslate_phosphorite_ore",
     "metallurgy:phosphorus_lamp",
     "metallurgy:platinum_chest",
     "metallurgy:potash_ore",
@@ -16,6 +17,7 @@
     "metallurgy:sublimation_chamber",
     "metallurgy:sulfur_block",
     "metallurgy:sulfur_ore",
+    "metallurgy:deepslate_sulfur_ore",
     "metallurgy:tar_ore"
   ]
 }

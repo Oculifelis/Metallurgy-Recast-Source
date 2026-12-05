@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/lemurite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/lemurite",
+    "amount": 90
+  },
+  "output": "metallurgy:lemurite",
+  "temperature": 1700
+}

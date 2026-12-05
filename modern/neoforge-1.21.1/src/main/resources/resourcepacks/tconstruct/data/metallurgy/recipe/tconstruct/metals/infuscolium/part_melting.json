@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:infuscolium",
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 90
+  },
+  "temperature": 1100
+}

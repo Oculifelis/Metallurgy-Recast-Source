@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/lemurite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:ingots/lemurite",
+  "result": {
+    "tag": "c:molten_lemurite",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

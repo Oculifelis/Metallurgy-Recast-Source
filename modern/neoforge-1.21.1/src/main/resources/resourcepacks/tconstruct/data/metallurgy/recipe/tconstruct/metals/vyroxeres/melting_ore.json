@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/vyroxeres"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:ores/vyroxeres"
+  },
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 180
+  },
+  "temperature": 1700,
+  "time": 82,
+  "rate": "metal"
+}

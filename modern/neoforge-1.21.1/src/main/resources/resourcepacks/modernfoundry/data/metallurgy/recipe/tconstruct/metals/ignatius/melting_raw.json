@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/ignatius/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/ignatius"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/ignatius"
+  },
+  "result": {
+    "tag": "c:molten_ignatius",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65,
+  "rate": "metal"
+}

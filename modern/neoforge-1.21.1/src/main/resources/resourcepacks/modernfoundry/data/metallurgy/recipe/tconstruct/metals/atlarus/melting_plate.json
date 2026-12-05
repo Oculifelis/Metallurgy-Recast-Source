@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/atlarus/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/atlarus"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/atlarus"
+  },
+  "result": {
+    "tag": "c:molten_atlarus",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

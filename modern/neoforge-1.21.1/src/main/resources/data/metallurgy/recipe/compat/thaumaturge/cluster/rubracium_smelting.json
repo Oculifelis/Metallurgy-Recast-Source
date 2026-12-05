@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_rubracium"
+    "tag": "thaumaturge:clusters/rubracium"
   },
   "result": {
     "id": "metallurgy:rubracium_ingot",

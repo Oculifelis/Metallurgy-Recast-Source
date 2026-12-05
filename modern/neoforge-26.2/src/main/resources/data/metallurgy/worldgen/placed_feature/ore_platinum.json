@@ -1,0 +1,39 @@
+{
+  "feature": "metallurgy:ore_platinum",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -32
+        },
+        "max_inclusive": {
+          "absolute": 48
+        }
+      }
+    },
+    {
+      "type": "metallurgy:warm_biome",
+      "min_temperature": 0.95
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/platinum"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "platinum"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

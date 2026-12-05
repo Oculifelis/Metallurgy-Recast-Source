@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/brass"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/brass",
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "temperature": 900,
+  "time": 65,
+  "rate": "metal"
+}

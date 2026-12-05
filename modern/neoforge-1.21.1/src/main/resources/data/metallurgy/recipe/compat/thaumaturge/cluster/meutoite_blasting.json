@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_meutoite"
+    "tag": "thaumaturge:clusters/meutoite"
   },
   "result": {
     "id": "metallurgy:meutoite_ingot",

@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/vulcanite/casting_ingot_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/vulcanite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_vulcanite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/vulcanite"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/ingot"
+  },
+  "cast_consumed": true
+}

@@ -1,0 +1,67 @@
+{
+  "default": [],
+  "perStat": {
+    "modernfoundry:head": [
+      {
+        "name": "metallurgy:writable2",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:duplication",
+        "level": 1
+      }
+    ],
+    "modernfoundry:handle": [
+      {
+        "name": "metallurgy:writable2",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:duplication",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:binding": [
+      {
+        "name": "metallurgy:writable2",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:duplication",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:grip": [
+      {
+        "name": "metallurgy:writable2",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:duplication",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:plating_boots": [],
+    "modernfoundry:plating_leggings": [],
+    "modernfoundry:plating_chestplate": [],
+    "modernfoundry:plating_helmet": [],
+    "modernfoundry:maille": [
+      {
+        "name": "metallurgy:armor_legacy",
+        "level": 1
+      }
+    ]
+  }
+}

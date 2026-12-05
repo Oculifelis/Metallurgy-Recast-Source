@@ -5,14 +5,9 @@
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "item": "metallurgy:copper_ore",
-      "title": "Finding Copper",
-      "text": "Default deposits: Overworld, Y 35 to 120. Veins target up to 8 blocks, with 10 placement attempts per chunk. Mining requirement: level 1."
-    },
-    {
-      "type": "patchouli:text",
-      "title": "Working Copper",
-      "text": "Smelt Copper Ore or Copper Dust into ingots. Crushing the ore first normally yields two dusts. Ingots can be stored as metal blocks or converted into the material's other crafting forms."
+      "item": "metallurgy:copper_ingot",
+      "title": "Copper",
+      "text": "Copper is one of Metallurgy's source materials. Use the current recipe display for its available acquisition and processing routes. Material and world settings can change which routes are enabled."
     },
     {
       "type": "patchouli:spotlight",

@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/damascus_steel"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/damascus_steel"
+  },
+  "cooling_time": 194
+}

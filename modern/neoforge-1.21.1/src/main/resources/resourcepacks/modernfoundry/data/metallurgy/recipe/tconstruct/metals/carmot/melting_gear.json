@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/carmot/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/carmot"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/carmot"
+  },
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/desichalkos/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/desichalkos"
+  },
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

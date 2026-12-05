@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:silver_ore",
       "title": "Finding Silver",
-      "text": "Default deposits: Overworld, Y 0 to 128. Veins target up to 8 blocks, with 7 placement attempts per chunk. Mining requirement: level 2."
+      "text": "Default deposits: Overworld, Y -32 to 64, in clusters of up to 9 blocks. Mining requirement: level 2. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

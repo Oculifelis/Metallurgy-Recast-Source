@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/ignatius/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/ignatius"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/ignatius"
+  },
+  "material": "metallurgy:ignatius",
+  "needed": 1,
+  "value": 1
+}

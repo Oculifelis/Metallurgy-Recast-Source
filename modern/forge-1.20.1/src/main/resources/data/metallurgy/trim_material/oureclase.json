@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_oureclase",
+  "description": {
+    "color": "#EC8D69",
+    "translate": "trim_material.metallurgy.oureclase"
+  },
+  "ingredient": "metallurgy:oureclase_ingot",
+  "item_model_index": 0.05
+}

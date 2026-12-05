@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_osmium",
+    "metallurgy:ore_sulfur",
+    "metallurgy:ore_rubracium",
+    "metallurgy:ore_atlarus",
+    "metallurgy:ore_adamantine",
+    "metallurgy:ore_sulfur_lava",
+    "metallurgy:ore_adamantine_large"
+  ]
+}

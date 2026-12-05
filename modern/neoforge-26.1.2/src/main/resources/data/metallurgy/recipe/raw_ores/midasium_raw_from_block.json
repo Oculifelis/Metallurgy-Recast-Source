@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "metallurgy:midasium_raw_block"
+  ],
+  "result": {
+    "id": "metallurgy:midasium_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:midasium_ore"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/haderoth"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/haderoth"
+  },
+  "material": "metallurgy:haderoth",
+  "needed": 9,
+  "value": 1
+}

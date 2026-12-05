@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "size": 7,
+  "discard_chance_on_air_exposure": 0.5,
+  "targets": [
+    {
+      "state": "metallurgy:meutoite_ore",
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:end_stone"
+      }
+    },
+    {
+      "state": "metallurgy:meutoite_ore",
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "metallurgy:ore_replaceables/end"
+      }
+    }
+  ]
+}

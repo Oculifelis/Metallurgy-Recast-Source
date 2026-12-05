@@ -1,0 +1,49 @@
+{
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.metallurgy.fittings_alloy.title",
+  "parents": [
+    "casters_gauntlet:fittings_gold",
+    "metallurgy:caps_alloy"
+  ],
+  "column": 5,
+  "row": 3,
+  "icons": [
+    "metallurgy:finger_caps_zinc"
+  ],
+  "stages": [
+    {
+      "text": "research.metallurgy.fittings_alloy.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.metallurgy.fittings_alloy.stage_0",
+      "recipes": [
+        "metallurgy:compat/casters_gauntlet/finger_caps/zinc",
+        "metallurgy:compat/casters_gauntlet/finger_caps/brass",
+        "metallurgy:compat/casters_gauntlet/finger_caps/manganese",
+        "metallurgy:compat/casters_gauntlet/finger_caps/hepatizon",
+        "metallurgy:compat/casters_gauntlet/finger_caps/electrum",
+        "metallurgy:compat/casters_gauntlet/finger_caps/black_steel",
+        "metallurgy:compat/casters_gauntlet/finger_caps/damascus_steel",
+        "metallurgy:compat/casters_gauntlet/finger_caps/angmallen"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    }
+  ],
+  "complexity": 2
+}

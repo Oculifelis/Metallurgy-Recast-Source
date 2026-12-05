@@ -41,7 +41,7 @@ public final class Content {
     public static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, "metallurgy");
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, "metallurgy");
     public static final DeferredRegister<Feature<?>> FEATURES=DeferredRegister.create(Registries.FEATURE,"metallurgy");
-    public static final Supplier<Feature<OreBatchConfiguration>> ORE_BATCH=FEATURES.register("ore_batch",OreBatchFeature::new);
+    public static final Supplier<Feature<RibbonVeinConfiguration>> RIBBON_VEIN=FEATURES.register("ribbon_vein",RibbonVeinFeature::new);
     public static final Supplier<Feature<net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration>> TAR_LAKE=FEATURES.register("tar_lake",TarLakeFeature::new);
     public static final DeferredRegister<RecipeSerializer<?>> RECIPE_SERIALIZERS=DeferredRegister.create(Registries.RECIPE_SERIALIZER,"metallurgy");
     public static final Supplier<RecipeSerializer<ParagonRecipe>> PARAGON_RECIPE=RECIPE_SERIALIZERS.register("tartarite_paragon_shaped",()->new SimpleCraftingRecipeSerializer<>(ParagonRecipe::new));
@@ -85,7 +85,12 @@ public final class Content {
                     ? new TransparentBlock(BlockBehaviour.Properties.of().strength(2, material.blastResistance()*0.6F).requiresCorrectToolForDrops().noOcclusion().sound(SoundType.METAL))
                     : new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(form.equals("block") ? 5 : 2, material.blastResistance()*0.6F).requiresCorrectToolForDrops().sound(SoundType.METAL)));
             }
-            if (material.oreLevel() >= 0) block(name + "_ore", () -> new MetalOre(material));
+            if (material.oreLevel() >= 0) {
+                block(name + "_ore", () -> new MetalOre(material, false));
+                if (Materials.hasDeepslateOre(name)) block("deepslate_" + name + "_ore", () -> new MetalOre(material, true));
+                item(name + "_raw", () -> new Item(new Item.Properties()));
+                block(name + "_raw_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.RAW_IRON).strength(5, 6).requiresCorrectToolForDrops()));
+            }
             if (material.hasTools()) {
                 Tier tier = new MetalTier(material);
                 item(name + "_sword", () -> new SwordItem(tier, new Item.Properties().attributes(SwordItem.createAttributes(tier, 3, -2.4F))));
@@ -107,7 +112,8 @@ public final class Content {
             }
         }
         for(String id:List.of("sulfur_ore","phosphorite_ore","tar_ore","potash_ore","bitumen_block","charcoal_block","sulfur_block"))
-            block(id,()->{var properties=BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3,6).requiresCorrectToolForDrops();return id.endsWith("_ore")?new BasicOreBlock(properties):new Block(properties);});
+            {block(id,()->{var properties=BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3,6).requiresCorrectToolForDrops();return id.endsWith("_ore")?new BasicOreBlock(properties):new Block(properties);});
+            if(id.endsWith("_ore") && Materials.hasDeepslateOre(id.substring(0,id.length()-4))) block("deepslate_"+id,()->new BasicOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(4.5F,6).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)));}
         for(String metal:List.of("iron","gold")) for(String form:List.of("engraved_block","large_bricks","bricks","crystals","hazard_block","reinforced_glass")) {
             String id=metal+"_"+form;block(id,()->form.equals("reinforced_glass")?new TransparentBlock(BlockBehaviour.Properties.of().strength(3,3).noOcclusion().requiresCorrectToolForDrops().sound(SoundType.METAL)):new Block(BlockBehaviour.Properties.of().strength(3,3).requiresCorrectToolForDrops().sound(SoundType.METAL)));
         }
@@ -153,8 +159,9 @@ public final class Content {
     private static final class MetalOre extends Block {
         private final int requiredLevel;
         private final Materials.Definition material;
-        MetalOre(Materials.Definition data) {
-            super(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(data.hardness(), data.blastResistance()*0.6F).requiresCorrectToolForDrops().lightLevel(state->it.hurts.metallurgy_reforged.config.GeneralConfig.enableOreLight && data.oreLevel()>=5?5:0));
+        MetalOre(Materials.Definition data, boolean deepslate) {
+            super(deepslate ? BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(data.hardness()*1.5F, data.blastResistance()*0.6F).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)
+                : BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(data.hardness(), data.blastResistance()*0.6F).requiresCorrectToolForDrops());
             requiredLevel = data.oreLevel();material=data;
         }
         @Override public void animateTick(BlockState state,net.minecraft.world.level.Level world,BlockPos pos,net.minecraft.util.RandomSource random) {it.hurts.metallurgy_reforged.client.OreParticles.block(world,pos,random,material);}

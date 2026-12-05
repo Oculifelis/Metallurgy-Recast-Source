@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:adamantine_ore",
       "title": "Finding Adamantine",
-      "text": "Default deposits: Overworld, Y 0 to 30. Veins target up to 3 blocks, with 3 placement attempts per chunk. Mining requirement: level 6."
+      "text": "Default deposits: Overworld, Y -96 to -32, in clusters of up to 4 blocks. Mining requirement: level 6. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

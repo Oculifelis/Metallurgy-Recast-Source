@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/casting_nugget_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/shadow_iron"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_shadow_iron",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/shadow_iron"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/nugget"
+  },
+  "cast_consumed": true
+}

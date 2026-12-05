@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/mithril"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_mithril",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/mithril"
+  },
+  "cooling_time": 194
+}

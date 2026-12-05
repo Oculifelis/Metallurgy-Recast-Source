@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/inolashite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/inolashite",
+    "amount": 90
+  },
+  "output": "metallurgy:inolashite",
+  "temperature": 1900
+}

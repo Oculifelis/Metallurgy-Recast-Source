@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "looting",
+      "level": 2
+    }
+  ]
+}

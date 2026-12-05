@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "linger",
+      "times": 5,
+      "every_ticks": 20
+    }
+  ]
+}

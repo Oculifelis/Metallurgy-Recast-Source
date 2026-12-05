@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/infuscolium/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/infuscolium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/infuscolium"
+  },
+  "material": "metallurgy:infuscolium",
+  "needed": 1,
+  "value": 1
+}

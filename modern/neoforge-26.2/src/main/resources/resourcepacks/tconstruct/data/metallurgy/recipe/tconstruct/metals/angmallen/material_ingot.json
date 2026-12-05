@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/angmallen"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/angmallen",
+  "material": "metallurgy:angmallen",
+  "needed": 1,
+  "value": 1
+}

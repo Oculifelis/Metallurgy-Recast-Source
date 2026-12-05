@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#E5770A",
+    "translate": "trim_material.metallurgy.copper"
+  },
+  "palette_id": "metallurgy:trim/copper"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/mithril/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/mithril"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/mithril"
+  },
+  "result": {
+    "tag": "c:molten_mithril",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

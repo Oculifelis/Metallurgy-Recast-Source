@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "magnet",
+      "radius": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/carmot"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:ingots/carmot",
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/eximite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

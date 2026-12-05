@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/ignatius"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/ignatius"
+  },
+  "material": "metallurgy:ignatius",
+  "needed": 1,
+  "value": 1
+}

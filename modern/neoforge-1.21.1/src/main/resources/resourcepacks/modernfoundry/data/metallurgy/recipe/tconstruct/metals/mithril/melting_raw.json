@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/mithril/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/mithril"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/mithril"
+  },
+  "result": {
+    "tag": "c:molten_mithril",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65,
+  "rate": "metal"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/astral_silver/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/astral_silver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/astral_silver"
+  },
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 810
+  },
+  "temperature": 1300,
+  "time": 136
+}

@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "refund",
+      "fraction": 0.5
+    }
+  ]
+}

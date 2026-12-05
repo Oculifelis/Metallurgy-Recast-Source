@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/celenegil"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:dusts/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

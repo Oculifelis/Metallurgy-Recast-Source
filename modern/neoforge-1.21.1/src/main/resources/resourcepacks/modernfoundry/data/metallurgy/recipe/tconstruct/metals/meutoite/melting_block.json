@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/meutoite/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/meutoite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/meutoite"
+  },
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 810
+  },
+  "temperature": 1700,
+  "time": 136
+}

@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/kalendrite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/kalendrite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_kalendrite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/kalendrite"
+  },
+  "cooling_time": 194
+}

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/desichalkos/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/desichalkos"
+  },
+  "material": "metallurgy:desichalkos",
+  "needed": 9,
+  "value": 1
+}

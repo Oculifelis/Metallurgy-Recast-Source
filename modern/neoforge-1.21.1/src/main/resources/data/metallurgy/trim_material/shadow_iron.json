@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_shadow_iron",
+  "description": {
+    "color": "#806C72",
+    "translate": "trim_material.metallurgy.shadow_iron"
+  },
+  "ingredient": "metallurgy:shadow_iron_ingot",
+  "item_model_index": 0.05
+}

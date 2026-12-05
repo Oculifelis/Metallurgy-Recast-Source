@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/manganese/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/manganese"
+  },
+  "material": "metallurgy:manganese",
+  "needed": 9,
+  "value": 1
+}

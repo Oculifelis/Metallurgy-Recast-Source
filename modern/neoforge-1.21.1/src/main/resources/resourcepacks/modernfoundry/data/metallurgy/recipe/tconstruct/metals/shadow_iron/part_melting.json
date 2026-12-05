@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/part_melting",
+  "input": "metallurgy:shadow_iron",
+  "result": {
+    "tag": "c:molten_shadow_iron",
+    "amount": 90
+  },
+  "temperature": 1300
+}

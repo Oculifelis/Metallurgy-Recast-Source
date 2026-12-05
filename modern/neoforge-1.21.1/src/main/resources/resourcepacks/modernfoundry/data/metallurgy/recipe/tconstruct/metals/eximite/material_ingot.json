@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/eximite/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/eximite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/eximite"
+  },
+  "material": "metallurgy:eximite",
+  "needed": 1,
+  "value": 1
+}

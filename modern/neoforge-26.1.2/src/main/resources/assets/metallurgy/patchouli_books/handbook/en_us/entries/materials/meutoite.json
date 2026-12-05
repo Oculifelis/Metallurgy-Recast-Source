@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:meutoite_ore",
       "title": "Finding Meutoite",
-      "text": "Default deposits: End, Y 0 to 128. Veins target up to 7 blocks, with 5 placement attempts per chunk. Mining requirement: level 5."
+      "text": "Default deposits: End, Y 0 to 80, in clusters of up to 7 blocks. Mining requirement: level 5. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

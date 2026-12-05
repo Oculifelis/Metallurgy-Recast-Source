@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/tartarite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/tartarite",
+  "material": "metallurgy:tartarite",
+  "needed": 9,
+  "value": 1
+}

@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/amordrine/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/amordrine",
+    "amount": 90
+  },
+  "output": "metallurgy:amordrine",
+  "temperature": 1500
+}

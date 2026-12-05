@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:plates/vulcanite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:plates/vulcanite"
+  },
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/krik/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/krik"
+  },
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

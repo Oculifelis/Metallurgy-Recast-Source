@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "power_combo",
+      "every": 3,
+      "multiplier": 2
+    }
+  ]
+}

@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_meutoite",
+  "ingredient": "#thaumaturge:clusters/meutoite",
   "result": {
     "id": "metallurgy:meutoite_ingot",
     "count": 2

@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_ignatius"
+    "#thaumaturge:clusters/ignatius"
   ],
   "amounts": [
     1

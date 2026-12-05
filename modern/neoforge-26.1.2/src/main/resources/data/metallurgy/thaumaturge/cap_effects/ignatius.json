@@ -1,0 +1,13 @@
+{
+  "restrict": {
+    "aspects": [
+      "ignis"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power",
+      "multiplier": 2.0
+    }
+  ]
+}

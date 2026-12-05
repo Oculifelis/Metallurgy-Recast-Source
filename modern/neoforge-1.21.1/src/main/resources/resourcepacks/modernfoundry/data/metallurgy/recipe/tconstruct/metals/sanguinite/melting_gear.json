@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/sanguinite/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/sanguinite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/sanguinite"
+  },
+  "result": {
+    "tag": "c:molten_sanguinite",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/alduorite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

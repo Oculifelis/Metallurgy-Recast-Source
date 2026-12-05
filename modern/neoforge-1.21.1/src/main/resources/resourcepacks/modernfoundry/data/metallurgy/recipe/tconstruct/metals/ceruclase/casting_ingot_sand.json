@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/ceruclase/casting_ingot_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/ceruclase"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_ceruclase",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/ceruclase"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/ingot"
+  },
+  "cast_consumed": true
+}

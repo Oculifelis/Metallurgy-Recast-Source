@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/astral_silver/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/astral_silver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/astral_silver"
+  },
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65,
+  "rate": "metal"
+}

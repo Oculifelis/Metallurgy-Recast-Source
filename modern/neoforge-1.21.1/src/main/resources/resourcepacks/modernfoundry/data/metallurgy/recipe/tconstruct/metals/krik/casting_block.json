@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/krik/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/krik"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_krik",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/krik"
+  },
+  "cooling_time": 194
+}

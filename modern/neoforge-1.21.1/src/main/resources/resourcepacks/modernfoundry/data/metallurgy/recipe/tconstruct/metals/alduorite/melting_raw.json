@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/alduorite/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/alduorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65,
+  "rate": "metal"
+}

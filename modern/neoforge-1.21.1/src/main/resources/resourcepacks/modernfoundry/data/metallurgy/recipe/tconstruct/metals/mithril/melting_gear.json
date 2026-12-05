@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/mithril/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/mithril"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/mithril"
+  },
+  "result": {
+    "tag": "c:molten_mithril",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

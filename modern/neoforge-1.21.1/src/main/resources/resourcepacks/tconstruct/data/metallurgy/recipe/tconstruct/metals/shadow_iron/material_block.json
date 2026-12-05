@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/shadow_iron"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/shadow_iron"
+  },
+  "material": "metallurgy:shadow_iron",
+  "needed": 1,
+  "value": 9
+}

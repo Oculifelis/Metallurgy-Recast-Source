@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/carmot"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_carmot",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/carmot"
+  },
+  "cooling_time": 194
+}

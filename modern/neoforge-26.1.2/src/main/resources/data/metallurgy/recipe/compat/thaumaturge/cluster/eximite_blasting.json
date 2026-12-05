@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_eximite",
+  "ingredient": "#thaumaturge:clusters/eximite",
   "result": {
     "id": "metallurgy:eximite_ingot",
     "count": 2

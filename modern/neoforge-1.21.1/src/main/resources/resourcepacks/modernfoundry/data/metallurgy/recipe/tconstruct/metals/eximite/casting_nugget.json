@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/eximite/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/eximite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_eximite",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/eximite"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

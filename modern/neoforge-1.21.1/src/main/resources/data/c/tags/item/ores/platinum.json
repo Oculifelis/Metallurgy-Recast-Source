@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:platinum_ore"
+    "metallurgy:platinum_ore",
+    "metallurgy:deepslate_platinum_ore"
   ]
 }

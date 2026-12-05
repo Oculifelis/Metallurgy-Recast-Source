@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/tartarite/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/tartarite"
+  },
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 810
+  },
+  "temperature": 1900,
+  "time": 136
+}

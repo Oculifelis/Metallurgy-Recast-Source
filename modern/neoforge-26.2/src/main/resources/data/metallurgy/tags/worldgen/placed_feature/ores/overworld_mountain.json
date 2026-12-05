@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_astral_silver",
+    "metallurgy:ore_mithril"
+  ]
+}

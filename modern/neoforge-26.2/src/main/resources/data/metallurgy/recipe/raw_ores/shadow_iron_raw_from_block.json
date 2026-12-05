@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "metallurgy:shadow_iron_raw_block"
+  ],
+  "result": {
+    "id": "metallurgy:shadow_iron_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:shadow_iron_ore"
+    }
+  ]
+}

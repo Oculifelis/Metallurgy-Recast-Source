@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/etherium"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:ores/etherium",
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 180
+  },
+  "temperature": 1900,
+  "time": 82,
+  "rate": "metal"
+}

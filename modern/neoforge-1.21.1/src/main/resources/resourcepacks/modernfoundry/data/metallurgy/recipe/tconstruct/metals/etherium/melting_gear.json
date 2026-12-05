@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/etherium/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/etherium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/etherium"
+  },
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

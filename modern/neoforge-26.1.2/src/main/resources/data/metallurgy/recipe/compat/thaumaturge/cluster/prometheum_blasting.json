@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_prometheum",
+  "ingredient": "#thaumaturge:clusters/prometheum",
   "result": {
     "id": "metallurgy:prometheum_ingot",
     "count": 2

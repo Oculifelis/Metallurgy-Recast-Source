@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/celenegil/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/celenegil"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_celenegil",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/celenegil"
+  },
+  "cooling_time": 194
+}

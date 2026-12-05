@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/angmallen"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:dusts/angmallen"
+  },
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

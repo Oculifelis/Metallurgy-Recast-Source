@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:ceruclase_ore",
       "title": "Finding Ceruclase",
-      "text": "Default deposits: Nether, Y 0 to 127. Veins target up to 5 blocks, with 3 placement attempts per chunk. Mining requirement: level 4."
+      "text": "Default deposits: Nether, Y 8 to 118, in clusters of up to 5 blocks. Mining requirement: level 4. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/amordrine"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/amordrine"
+  },
+  "material": "metallurgy:amordrine",
+  "needed": 1,
+  "value": 9
+}

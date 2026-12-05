@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/orichalcum/casting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/orichalcum"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_orichalcum",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/orichalcum"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/ingot"
+  }
+}

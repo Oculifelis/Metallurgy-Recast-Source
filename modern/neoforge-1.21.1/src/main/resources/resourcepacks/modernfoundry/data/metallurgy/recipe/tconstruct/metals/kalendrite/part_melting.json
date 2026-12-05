@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/part_melting",
+  "input": "metallurgy:kalendrite",
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 90
+  },
+  "temperature": 1500
+}

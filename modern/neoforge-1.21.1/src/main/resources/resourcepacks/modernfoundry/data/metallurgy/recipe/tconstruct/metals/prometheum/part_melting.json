@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/prometheum/part_melting",
+  "input": "metallurgy:prometheum",
+  "result": {
+    "tag": "c:molten_prometheum",
+    "amount": 90
+  },
+  "temperature": 900
+}

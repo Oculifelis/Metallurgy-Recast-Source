@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/adamantine"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/adamantine",
+  "material": "metallurgy:adamantine",
+  "needed": 9,
+  "value": 1
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/lutetium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/lutetium"
+  },
+  "material": "metallurgy:lutetium",
+  "needed": 1,
+  "value": 1
+}

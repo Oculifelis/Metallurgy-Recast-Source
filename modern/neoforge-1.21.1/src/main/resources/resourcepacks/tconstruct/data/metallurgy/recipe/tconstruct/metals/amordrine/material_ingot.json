@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/amordrine"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/amordrine"
+  },
+  "material": "metallurgy:amordrine",
+  "needed": 1,
+  "value": 1
+}

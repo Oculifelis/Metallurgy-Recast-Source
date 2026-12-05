@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/part_melting",
+  "input": "metallurgy:inolashite",
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 90
+  },
+  "temperature": 1900
+}

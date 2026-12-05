@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_platinum"
+    "tag": "thaumaturge:clusters/platinum"
   },
   "result": {
     "id": "metallurgy:platinum_ingot",

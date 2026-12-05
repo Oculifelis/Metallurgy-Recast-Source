@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/ceruclase/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/ceruclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/ceruclase"
+  },
+  "material": "metallurgy:ceruclase",
+  "needed": 9,
+  "value": 1
+}

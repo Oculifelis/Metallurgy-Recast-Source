@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:orichalcum_ore"
+    "metallurgy:orichalcum_ore",
+    "metallurgy:deepslate_orichalcum_ore"
   ]
 }

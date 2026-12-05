@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/angmallen"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/angmallen",
+  "material": "metallurgy:angmallen",
+  "needed": 9,
+  "value": 1
+}

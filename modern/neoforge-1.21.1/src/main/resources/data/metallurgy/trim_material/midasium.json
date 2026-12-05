@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_midasium",
+  "description": {
+    "color": "#FFBD45",
+    "translate": "trim_material.metallurgy.midasium"
+  },
+  "ingredient": "metallurgy:midasium_ingot",
+  "item_model_index": 0.05
+}

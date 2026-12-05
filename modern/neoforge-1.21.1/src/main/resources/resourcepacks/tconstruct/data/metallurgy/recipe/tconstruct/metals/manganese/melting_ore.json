@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/manganese"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:ores/manganese"
+  },
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 180
+  },
+  "temperature": 1100,
+  "time": 82,
+  "rate": "metal"
+}

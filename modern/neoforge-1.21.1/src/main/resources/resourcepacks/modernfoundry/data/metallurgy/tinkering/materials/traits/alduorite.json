@@ -1,0 +1,33 @@
+{
+  "default": [],
+  "perStat": {
+    "modernfoundry:head": [
+      {
+        "name": "metallurgy:unnatural",
+        "level": 1
+      }
+    ],
+    "modernfoundry:handle": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:binding": [
+      {
+        "name": "metallurgy:unnatural",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:grip": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Metallurgy Spartan Weaponry models",
+    "min_format": [
+      65,
+      0
+    ],
+    "max_format": [
+      999,
+      0
+    ]
+  }
+}

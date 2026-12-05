@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/meutoite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:ingots/meutoite",
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

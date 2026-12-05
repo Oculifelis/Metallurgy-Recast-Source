@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "power_crowd",
+      "per_mob": 0.05,
+      "max": 0.4,
+      "radius": 8
+    }
+  ]
+}

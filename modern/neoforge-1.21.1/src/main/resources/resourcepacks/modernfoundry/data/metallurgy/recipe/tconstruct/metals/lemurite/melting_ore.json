@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/lemurite/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/lemurite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/lemurite"
+  },
+  "result": {
+    "tag": "c:molten_lemurite",
+    "amount": 180
+  },
+  "temperature": 1700,
+  "time": 82,
+  "rate": "metal"
+}

@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "free_every",
+      "casts": 20
+    }
+  ]
+}

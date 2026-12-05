@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_platinum",
+  "description": {
+    "color": "#7193D4",
+    "translate": "trim_material.metallurgy.platinum"
+  },
+  "ingredient": "metallurgy:platinum_ingot",
+  "item_model_index": 0.05
+}

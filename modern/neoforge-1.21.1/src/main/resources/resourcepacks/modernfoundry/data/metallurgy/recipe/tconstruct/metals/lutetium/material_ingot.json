@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/lutetium/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/lutetium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/lutetium"
+  },
+  "material": "metallurgy:lutetium",
+  "needed": 1,
+  "value": 1
+}

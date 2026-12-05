@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "metallurgy:platinum_ore",
+    "metallurgy:deepslate_platinum_ore",
     {
       "id": "#forge:ores/platinum",
       "required": false

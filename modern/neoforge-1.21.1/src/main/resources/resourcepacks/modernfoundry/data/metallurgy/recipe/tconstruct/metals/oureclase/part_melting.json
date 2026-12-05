@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/oureclase/part_melting",
+  "input": "metallurgy:oureclase",
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 90
+  },
+  "temperature": 1300
+}

@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/rubracium/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/rubracium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/rubracium"
+  },
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 180
+  },
+  "temperature": 1300,
+  "time": 82,
+  "rate": "metal"
+}

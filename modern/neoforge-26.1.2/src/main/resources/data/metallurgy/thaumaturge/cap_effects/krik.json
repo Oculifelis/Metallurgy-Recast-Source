@@ -1,0 +1,16 @@
+{
+  "effects": [
+    {
+      "type": "cost",
+      "multiplier": 0.75,
+      "when": "airborne"
+    },
+    {
+      "type": "potion_self",
+      "effect": "minecraft:slow_falling",
+      "seconds": 1,
+      "amplifier": 0,
+      "when": "falling"
+    }
+  ]
+}

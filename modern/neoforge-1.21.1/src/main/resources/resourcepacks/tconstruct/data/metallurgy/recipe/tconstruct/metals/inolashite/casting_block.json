@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/inolashite"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_inolashite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/inolashite"
+  },
+  "cooling_time": 194
+}

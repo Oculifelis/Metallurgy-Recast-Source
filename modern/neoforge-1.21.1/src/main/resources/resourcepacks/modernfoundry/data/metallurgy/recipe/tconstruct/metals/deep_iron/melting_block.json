@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/deep_iron/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/deep_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/deep_iron"
+  },
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 810
+  },
+  "temperature": 900,
+  "time": 136
+}

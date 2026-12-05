@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/astral_silver/part_melting",
+  "input": "metallurgy:astral_silver",
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 90
+  },
+  "temperature": 1300
+}

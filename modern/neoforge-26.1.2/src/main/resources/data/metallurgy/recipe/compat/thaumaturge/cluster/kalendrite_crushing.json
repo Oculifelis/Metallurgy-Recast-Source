@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_kalendrite"
+    "#thaumaturge:clusters/kalendrite"
   ],
   "amounts": [
     1

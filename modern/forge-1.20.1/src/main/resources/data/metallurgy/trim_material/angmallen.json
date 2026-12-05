@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_angmallen",
+  "description": {
+    "color": "#C9B080",
+    "translate": "trim_material.metallurgy.angmallen"
+  },
+  "ingredient": "metallurgy:angmallen_ingot",
+  "item_model_index": 0.05
+}

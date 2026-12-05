@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "metallurgy:item/greatsword_damascus_steel_blocking"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "metallurgy:item/greatsword_damascus_steel"
+    }
+  }
+}

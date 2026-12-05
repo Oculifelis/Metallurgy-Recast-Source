@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/vulcanite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/vulcanite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/vulcanite"
+  },
+  "material": "metallurgy:vulcanite",
+  "needed": 9,
+  "value": 1
+}

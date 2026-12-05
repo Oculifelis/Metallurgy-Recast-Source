@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/black_steel"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_black_steel",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/black_steel"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/multi_use/ingot"
+}

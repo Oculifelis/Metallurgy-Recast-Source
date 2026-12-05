@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "power_target",
+      "target": "armored",
+      "multiplier": 1.25
+    }
+  ]
+}

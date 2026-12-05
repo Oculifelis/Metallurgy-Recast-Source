@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/platinum/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/platinum",
+    "amount": 90
+  },
+  "output": "metallurgy:platinum",
+  "temperature": 1500
+}

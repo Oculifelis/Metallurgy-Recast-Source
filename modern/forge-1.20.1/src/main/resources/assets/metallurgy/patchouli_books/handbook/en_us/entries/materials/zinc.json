@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:zinc_ore",
       "title": "Finding Zinc",
-      "text": "Default deposits: Overworld, Y 0 to 128. Veins target up to 8 blocks, with 10 placement attempts per chunk. Mining requirement: level 1."
+      "text": "Default deposits: Overworld, Y 0 to 160, in clusters of up to 12 blocks. Mining requirement: level 1. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

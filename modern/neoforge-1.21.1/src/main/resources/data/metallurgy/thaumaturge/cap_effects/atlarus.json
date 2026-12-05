@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "pass_blocks",
+      "blocks": 3
+    }
+  ]
+}

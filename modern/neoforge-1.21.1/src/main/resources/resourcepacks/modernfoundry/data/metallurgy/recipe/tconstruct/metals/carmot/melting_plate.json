@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/carmot/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/carmot"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/carmot"
+  },
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

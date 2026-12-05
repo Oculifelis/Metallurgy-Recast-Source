@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/kalendrite"
+  },
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

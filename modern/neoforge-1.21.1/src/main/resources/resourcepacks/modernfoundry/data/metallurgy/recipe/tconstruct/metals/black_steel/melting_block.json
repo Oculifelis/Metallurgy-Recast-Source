@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/black_steel/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/black_steel"
+  },
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 810
+  },
+  "temperature": 1100,
+  "time": 136
+}
