@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/quicksilver/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/quicksilver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/quicksilver"
+  },
+  "material": "metallurgy:quicksilver",
+  "needed": 9,
+  "value": 1
+}

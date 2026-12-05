@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "kickback",
+      "strength": 0.9,
+      "launch": 1.3,
+      "safe_ticks": 40
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "restrict": {
+    "styles": [
+      "charged",
+      "channeled"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power",
+      "multiplier": 1.4
+    }
+  ]
+}

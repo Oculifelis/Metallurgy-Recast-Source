@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/astral_silver"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:ores/astral_silver"
+  },
+  "result": {
+    "tag": "c:molten_astral_silver",
+    "amount": 180
+  },
+  "temperature": 1300,
+  "time": 82,
+  "rate": "metal"
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/adamantine"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/adamantine",
+  "material": "metallurgy:adamantine",
+  "needed": 1,
+  "value": 1
+}

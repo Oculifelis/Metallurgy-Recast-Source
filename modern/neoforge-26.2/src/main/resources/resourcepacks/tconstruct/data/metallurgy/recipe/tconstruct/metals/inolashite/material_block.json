@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/inolashite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:storage_blocks/inolashite",
+  "material": "metallurgy:inolashite",
+  "needed": 1,
+  "value": 9
+}

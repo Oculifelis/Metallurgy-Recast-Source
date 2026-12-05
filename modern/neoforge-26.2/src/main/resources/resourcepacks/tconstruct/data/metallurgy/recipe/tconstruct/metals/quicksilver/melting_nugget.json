@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/quicksilver"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/quicksilver",
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

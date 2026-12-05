@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_ceruclase"
+    "tag": "thaumaturge:clusters/ceruclase"
   },
   "result": {
     "id": "metallurgy:ceruclase_ingot",

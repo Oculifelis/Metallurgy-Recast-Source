@@ -1,0 +1,54 @@
+{
+  "category": "metallurgy:metallurgy",
+  "name": "research.metallurgy.caps_rare.title",
+  "parents": [
+    "metallurgy:caps_alloy",
+    "metallurgy:caps_wacky"
+  ],
+  "column": -6,
+  "row": 5,
+  "icons": [
+    "metallurgy:wand_cap_carmot"
+  ],
+  "stages": [
+    {
+      "text": "research.metallurgy.caps_rare.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.metallurgy.caps_rare.stage_1",
+      "recipes": [
+        "metallurgy:compat/thaumaturge/cap/rubracium",
+        "metallurgy:compat/thaumaturge/cap/celenegil",
+        "metallurgy:compat/thaumaturge/cap/carmot",
+        "metallurgy:compat/thaumaturge/cap/meutoite",
+        "metallurgy:compat/thaumaturge/cap/haderoth",
+        "metallurgy:compat/thaumaturge/cap/lutetium",
+        "metallurgy:compat/thaumaturge/cap/infuscolium",
+        "metallurgy:compat/thaumaturge/cap/vyroxeres",
+        "metallurgy:compat/thaumaturge/cap/alduorite",
+        "metallurgy:compat/thaumaturge/cap/atlarus",
+        "metallurgy:compat/thaumaturge/cap/oureclase",
+        "metallurgy:compat/thaumaturge/cap/inolashite",
+        "metallurgy:compat/thaumaturge/cap/lemurite"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 4
+    }
+  ],
+  "complexity": 2
+}

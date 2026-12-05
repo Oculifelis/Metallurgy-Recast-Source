@@ -1,0 +1,39 @@
+{
+  "feature": "metallurgy:ore_vyroxeres_warped",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 5
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 8
+        },
+        "max_inclusive": {
+          "absolute": 118
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/vyroxeres"
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/vyroxeres_warped"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "vyroxeres"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

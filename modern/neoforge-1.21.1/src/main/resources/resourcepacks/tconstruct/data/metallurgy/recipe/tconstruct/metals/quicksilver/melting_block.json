@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/quicksilver"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/quicksilver"
+  },
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 810
+  },
+  "temperature": 1300,
+  "time": 136
+}

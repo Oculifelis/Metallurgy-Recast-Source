@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/eximite/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/eximite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 810
+  },
+  "temperature": 1500,
+  "time": 136
+}

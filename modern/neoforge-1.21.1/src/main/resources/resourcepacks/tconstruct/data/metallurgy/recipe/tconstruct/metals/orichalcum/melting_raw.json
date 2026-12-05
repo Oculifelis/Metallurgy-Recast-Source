@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/orichalcum"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/orichalcum"
+  },
+  "result": {
+    "tag": "c:molten_orichalcum",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65,
+  "rate": "metal"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/lemurite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/lemurite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/lemurite"
+  },
+  "material": "metallurgy:lemurite",
+  "needed": 9,
+  "value": 1
+}

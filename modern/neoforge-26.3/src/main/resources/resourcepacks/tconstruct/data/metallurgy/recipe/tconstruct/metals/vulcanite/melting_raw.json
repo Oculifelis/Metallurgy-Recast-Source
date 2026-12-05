@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/vulcanite"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/vulcanite",
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65,
+  "rate": "metal"
+}

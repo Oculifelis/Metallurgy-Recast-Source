@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/vulcanite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/vulcanite"
+  },
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

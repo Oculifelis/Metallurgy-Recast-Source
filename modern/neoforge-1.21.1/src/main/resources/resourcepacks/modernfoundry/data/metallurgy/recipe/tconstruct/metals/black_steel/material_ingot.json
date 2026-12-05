@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/black_steel/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/black_steel"
+  },
+  "material": "metallurgy:black_steel",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/tartarite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/tartarite",
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 10
+  },
+  "temperature": 1900,
+  "time": 32
+}

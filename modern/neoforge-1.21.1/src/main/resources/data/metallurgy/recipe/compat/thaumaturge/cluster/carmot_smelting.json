@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_carmot"
+    "tag": "thaumaturge:clusters/carmot"
   },
   "result": {
     "id": "metallurgy:carmot_ingot",

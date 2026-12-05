@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_vulcanite"
+    "tag": "thaumaturge:clusters/vulcanite"
   },
   "result": {
     "id": "metallurgy:vulcanite_ingot",

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/eximite"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_eximite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/eximite"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "tconstruct:casts/single_use/ingot"
+  },
+  "cast_consumed": true
+}

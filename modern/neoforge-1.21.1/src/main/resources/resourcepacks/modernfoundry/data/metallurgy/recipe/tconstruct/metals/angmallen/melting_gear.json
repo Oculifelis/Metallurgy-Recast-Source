@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/angmallen/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/angmallen"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/angmallen"
+  },
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 360
+  },
+  "temperature": 1100,
+  "time": 104
+}

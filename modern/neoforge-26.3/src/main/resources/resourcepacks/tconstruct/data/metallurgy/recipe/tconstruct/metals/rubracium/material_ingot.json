@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/rubracium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/rubracium",
+  "material": "metallurgy:rubracium",
+  "needed": 1,
+  "value": 1
+}

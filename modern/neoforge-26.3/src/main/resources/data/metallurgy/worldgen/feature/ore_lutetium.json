@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "size": 4,
+  "discard_chance_on_air_exposure": 0.5,
+  "targets": [
+    {
+      "state": "metallurgy:lutetium_ore",
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:netherrack"
+      }
+    },
+    {
+      "state": "metallurgy:lutetium_ore",
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "metallurgy:ore_replaceables/nether"
+      }
+    }
+  ]
+}

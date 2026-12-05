@@ -1,0 +1,8 @@
+{
+  "parent": "metallurgy:block/ore",
+  "textures": {
+    "particle": "minecraft:block/deepslate",
+    "filler": "minecraft:block/deepslate",
+    "vein": "metallurgy:blocks/zinc_ore"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#A9A295",
+    "translate": "trim_material.metallurgy.tin"
+  },
+  "palette_id": "metallurgy:trim/tin"
+}

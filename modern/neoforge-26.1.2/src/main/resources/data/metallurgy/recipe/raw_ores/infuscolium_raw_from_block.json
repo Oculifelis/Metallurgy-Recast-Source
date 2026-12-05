@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "metallurgy:infuscolium_raw_block"
+  ],
+  "result": {
+    "id": "metallurgy:infuscolium_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:infuscolium_ore"
+    }
+  ]
+}

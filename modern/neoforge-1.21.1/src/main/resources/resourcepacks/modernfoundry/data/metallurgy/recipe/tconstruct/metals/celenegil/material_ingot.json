@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/celenegil/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/celenegil"
+  },
+  "material": "metallurgy:celenegil",
+  "needed": 1,
+  "value": 1
+}

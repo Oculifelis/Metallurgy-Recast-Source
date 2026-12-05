@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/krik/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/krik"
+  },
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

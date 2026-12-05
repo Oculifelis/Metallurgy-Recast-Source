@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/brass/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/brass"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_brass",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/brass"
+  },
+  "cooling_time": 194
+}

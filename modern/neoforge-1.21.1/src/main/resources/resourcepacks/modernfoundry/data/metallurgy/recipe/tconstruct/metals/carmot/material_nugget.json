@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/carmot/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/carmot"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/carmot"
+  },
+  "material": "metallurgy:carmot",
+  "needed": 9,
+  "value": 1
+}

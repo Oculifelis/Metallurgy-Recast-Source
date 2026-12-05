@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/shadow_iron",
+    "amount": 90
+  },
+  "output": "metallurgy:shadow_iron",
+  "temperature": 1300
+}

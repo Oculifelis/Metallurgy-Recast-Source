@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/astral_silver/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/astral_silver"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_astral_silver",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/astral_silver"
+  },
+  "cooling_time": 194
+}

@@ -20,7 +20,7 @@ public final class ToolBridge {
     public static int required(BlockState state) {
         String id=VersionBridge.blockId(state);
         if(id.startsWith("metallurgy:") && id.endsWith("_ore")) {
-            var metal=it.hurts.metallurgy_reforged.material.Materials.BY_NAME.get(id.substring(11,id.length()-4));
+            var metal=it.hurts.metallurgy_reforged.material.Materials.BY_NAME.get(it.hurts.metallurgy_reforged.material.Materials.oreMetal(id));
             if(metal!=null) return metal.oreLevel();
         }
         return state.is(net.minecraft.tags.BlockTags.NEEDS_DIAMOND_TOOL)?3:state.is(net.minecraft.tags.BlockTags.NEEDS_IRON_TOOL)?2:state.is(net.minecraft.tags.BlockTags.NEEDS_STONE_TOOL)?1:0;

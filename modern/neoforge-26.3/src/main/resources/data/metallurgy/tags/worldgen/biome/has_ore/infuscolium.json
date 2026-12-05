@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dark_forest",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    {
+      "id": "minecraft:pale_garden",
+      "required": false
+    }
+  ]
+}

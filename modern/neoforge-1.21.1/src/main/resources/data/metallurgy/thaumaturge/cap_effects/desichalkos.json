@@ -1,0 +1,14 @@
+{
+  "restrict": {
+    "refuse_aspects": [
+      "ignis",
+      "aqua"
+    ]
+  },
+  "effects": [
+    {
+      "type": "teleport_target",
+      "range": 6
+    }
+  ]
+}

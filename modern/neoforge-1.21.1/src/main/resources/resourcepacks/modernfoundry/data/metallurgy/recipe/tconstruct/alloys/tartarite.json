@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/tartarite",
+  "inputs": [
+    {
+      "tag": "c:molten_adamantine",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_atlarus",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 90
+  },
+  "temperature": 1000
+}

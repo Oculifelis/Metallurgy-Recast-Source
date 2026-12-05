@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/ceruclase/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/ceruclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/ceruclase"
+  },
+  "result": {
+    "tag": "c:molten_ceruclase",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

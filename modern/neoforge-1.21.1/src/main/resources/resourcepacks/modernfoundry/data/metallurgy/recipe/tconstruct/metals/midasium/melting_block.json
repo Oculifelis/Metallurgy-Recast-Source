@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/midasium/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/midasium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/midasium"
+  },
+  "result": {
+    "tag": "c:molten_midasium",
+    "amount": 810
+  },
+  "temperature": 1500,
+  "time": 136
+}

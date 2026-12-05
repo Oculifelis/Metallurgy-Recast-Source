@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/alduorite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:dusts/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

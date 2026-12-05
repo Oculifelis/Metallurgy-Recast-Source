@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/adamantine/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/adamantine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/adamantine"
+  },
+  "material": "metallurgy:adamantine",
+  "needed": 9,
+  "value": 1
+}

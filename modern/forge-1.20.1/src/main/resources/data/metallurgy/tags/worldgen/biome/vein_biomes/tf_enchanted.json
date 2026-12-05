@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:enchanted_forest",
+      "required": false
+    }
+  ]
+}

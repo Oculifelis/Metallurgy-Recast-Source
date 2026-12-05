@@ -1,0 +1,22 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "ores": [
+    "metallurgy:tin_ore",
+    "metallurgy:zinc_ore"
+  ],
+  "deepslate_ores": [
+    "metallurgy:deepslate_tin_ore",
+    "metallurgy:deepslate_zinc_ore"
+  ],
+  "filler": [
+    {
+      "block": "minecraft:stone",
+      "weight": 1
+    }
+  ],
+  "min_y": 0,
+  "max_y": 64,
+  "rarity": "common",
+  "replace": "metallurgy:vein_replaceables/overworld",
+  "dimension": "minecraft:overworld"
+}

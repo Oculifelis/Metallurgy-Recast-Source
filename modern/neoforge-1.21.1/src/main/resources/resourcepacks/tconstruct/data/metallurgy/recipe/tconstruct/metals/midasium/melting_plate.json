@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:plates/midasium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:plates/midasium"
+  },
+  "result": {
+    "tag": "c:molten_midasium",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

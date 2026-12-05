@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/desichalkos/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/desichalkos"
+  },
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

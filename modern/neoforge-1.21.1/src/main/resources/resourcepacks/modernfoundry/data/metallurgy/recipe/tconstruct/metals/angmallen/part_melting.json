@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/angmallen/part_melting",
+  "input": "metallurgy:angmallen",
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 90
+  },
+  "temperature": 1100
+}

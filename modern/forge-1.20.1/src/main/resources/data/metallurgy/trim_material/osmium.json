@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_osmium",
+  "description": {
+    "color": "#737496",
+    "translate": "trim_material.metallurgy.osmium"
+  },
+  "ingredient": "metallurgy:osmium_ingot",
+  "item_model_index": 0.05
+}

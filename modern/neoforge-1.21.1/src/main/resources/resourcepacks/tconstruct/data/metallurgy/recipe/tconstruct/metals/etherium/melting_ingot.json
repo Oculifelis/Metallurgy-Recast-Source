@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/etherium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:ingots/etherium"
+  },
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/etherium/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/etherium",
+    "amount": 90
+  },
+  "output": "metallurgy:etherium",
+  "temperature": 1900
+}

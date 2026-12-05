@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:prometheum_raw_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:prometheum_raw",
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:prometheum_ore"
+    }
+  ]
+}

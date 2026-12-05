@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/rubracium"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_rubracium",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/rubracium"
+  },
+  "cooling_time": 194
+}

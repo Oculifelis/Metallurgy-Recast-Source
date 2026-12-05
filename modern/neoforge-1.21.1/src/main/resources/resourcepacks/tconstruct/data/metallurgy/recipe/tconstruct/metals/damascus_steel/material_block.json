@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/damascus_steel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/damascus_steel"
+  },
+  "material": "metallurgy:damascus_steel",
+  "needed": 1,
+  "value": 9
+}

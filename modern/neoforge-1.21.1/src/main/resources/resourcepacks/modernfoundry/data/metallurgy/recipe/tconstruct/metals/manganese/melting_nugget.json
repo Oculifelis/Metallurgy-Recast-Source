@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/manganese/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/manganese"
+  },
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 10
+  },
+  "temperature": 1100,
+  "time": 32
+}

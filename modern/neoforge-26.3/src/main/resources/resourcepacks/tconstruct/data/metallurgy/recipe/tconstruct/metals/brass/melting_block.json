@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/brass"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:storage_blocks/brass",
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 810
+  },
+  "temperature": 900,
+  "time": 136
+}

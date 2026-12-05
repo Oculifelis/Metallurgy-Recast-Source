@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_manganese",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 48
+        },
+        "max_inclusive": {
+          "absolute": 240
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/manganese"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "manganese"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

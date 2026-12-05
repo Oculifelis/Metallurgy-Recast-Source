@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/carmot/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/carmot",
+    "amount": 90
+  },
+  "output": "metallurgy:carmot",
+  "temperature": 1700
+}

@@ -1,15 +1,17 @@
 package it.hurts.metallurgy_reforged.world;
 import it.hurts.metallurgy_reforged.config.WorldGenerationConfig;
-import it.hurts.metallurgy_reforged.content.Content;
 import it.hurts.metallurgy_reforged.effect.VersionBridge;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import java.util.*;
 
-/** One already-loaded chunk per dimension/tick. Never request an unloaded neighbor. */
+/** Off by default. Replays this mod's ore and vein features in old chunks. One already-loaded chunk per dimension/tick. Never request an unloaded neighbor. */
 public final class Retrogen {
     private static final Map<ServerLevel,LinkedHashSet<ChunkPos>> PENDING=new WeakHashMap<>();
+    private static final Map<ServerLevel,List<Holder<PlacedFeature>>> FEATURES=new WeakHashMap<>();
     public static synchronized void loaded(ServerLevel level,ChunkPos pos) {
         if(!WorldGenerationConfig.retrogen) return;
         if(PENDING.computeIfAbsent(level,key->new LinkedHashSet<>()).add(pos) && WorldGenerationConfig.verbose_retrogen)
@@ -28,11 +30,11 @@ public final class Retrogen {
             boolean ready=true;
             for(int x=-1;x<=1;x++) for(int z=-1;z<=1;z++) if(level.getChunkSource().getChunkNow(chunkX+x,chunkZ+z)==null) ready=false;
             if(!ready) {queue.add(pos);continue;}
-            String realm=VersionBridge.oreRealm(level,"overworld")?"overworld":VersionBridge.oreRealm(level,"nether")?"nether":VersionBridge.oreRealm(level,"end")?"end":"";
-            if(!realm.isEmpty()) {
-                java.util.Random seeds=new java.util.Random(level.getSeed());long xSeed=seeds.nextLong()>>3,zSeed=seeds.nextLong()>>3;
-                var random=new net.minecraft.world.level.levelgen.LegacyRandomSource(xSeed*chunkX+zSeed*chunkZ^level.getSeed());
-                new OreBatchFeature(realm).place(level,level.getChunkSource().getGenerator(),random,new BlockPos(pos.getMinBlockX(),0,pos.getMinBlockZ()));
+            var generator=level.getChunkSource().getGenerator();
+            BlockPos origin=new BlockPos(pos.getMinBlockX(),0,pos.getMinBlockZ());
+            for(var feature:FEATURES.computeIfAbsent(level,key->OreFilters.ownFeatures(generator))) {
+                var random=OreFilters.retrogenRandom(level.getSeed(),chunkX,chunkZ,feature);
+                new net.minecraft.world.level.levelgen.placement.FeaturePlacer(level,generator).placeWithBiomeCheck(feature.value(),random,origin);
             }
             RetrogenEvents.generated(chunk);
             if(WorldGenerationConfig.verbose_retrogen) org.slf4j.LoggerFactory.getLogger("metallurgy").info("Completed ore retrogen at {} in {}",pos,VersionBridge.dimensionId(level));

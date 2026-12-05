@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/oureclase/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/oureclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/oureclase"
+  },
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65
+}

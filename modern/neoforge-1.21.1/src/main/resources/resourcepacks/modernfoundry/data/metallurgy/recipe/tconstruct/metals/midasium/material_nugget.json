@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/midasium/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/midasium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/midasium"
+  },
+  "material": "metallurgy:midasium",
+  "needed": 9,
+  "value": 1
+}

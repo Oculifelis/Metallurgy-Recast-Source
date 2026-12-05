@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/platinum"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/platinum"
+  },
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 810
+  },
+  "temperature": 1500,
+  "time": 136
+}

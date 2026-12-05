@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/inolashite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/inolashite",
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

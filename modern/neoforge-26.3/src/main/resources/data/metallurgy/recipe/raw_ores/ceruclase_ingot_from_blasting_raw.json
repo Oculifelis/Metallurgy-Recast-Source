@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "metallurgy:ceruclase_raw",
+  "result": {
+    "id": "metallurgy:ceruclase_ingot"
+  },
+  "experience": 1,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:ceruclase_ingot"
+    }
+  ]
+}

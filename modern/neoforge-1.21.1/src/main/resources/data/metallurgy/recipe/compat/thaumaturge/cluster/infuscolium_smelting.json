@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_infuscolium"
+    "tag": "thaumaturge:clusters/infuscolium"
   },
   "result": {
     "id": "metallurgy:infuscolium_ingot",

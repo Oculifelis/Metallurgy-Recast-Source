@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    [
+      "casters_gauntlet:focus_setting_iron",
+      "casters_gauntlet:focus_setting_copper",
+      "casters_gauntlet:focus_setting_gold",
+      "casters_gauntlet:focus_setting_silver",
+      "casters_gauntlet:focus_setting_thaumium",
+      "casters_gauntlet:focus_setting_void_metal"
+    ],
+    "metallurgy:finger_caps_shadow_steel",
+    "casters_gauntlet:magic_circuit_inlay_wood",
+    "minecraft:leather"
+  ],
+  "research": {
+    "entry": "metallurgy:fittings_themed"
+  },
+  "result": {
+    "id": "casters_gauntlet:casters_gauntlet_basic",
+    "count": 1,
+    "components": {
+      "thaumaturge:wand_parts": {
+        "cap": "metallurgy:finger_caps_shadow_steel",
+        "rod": "casters_gauntlet:wood"
+      }
+    }
+  },
+  "vis": 24
+}

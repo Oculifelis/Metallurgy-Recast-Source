@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/quicksilver/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/quicksilver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/quicksilver"
+  },
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

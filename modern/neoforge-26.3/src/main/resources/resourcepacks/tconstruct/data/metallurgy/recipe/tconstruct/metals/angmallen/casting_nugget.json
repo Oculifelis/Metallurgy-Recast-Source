@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/angmallen"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_angmallen",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/angmallen"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/multi_use/nugget"
+}

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spartan_weaponry_unofficial"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "spartanweaponry"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I",
+    "II",
+    "IP"
+  ],
+  "key": {
+    "I": "#c:ingots/etherium",
+    "P": "spartan_weaponry_unofficial:pole"
+  },
+  "result": {
+    "id": "metallurgy:halberd_etherium",
+    "count": 1
+  }
+}

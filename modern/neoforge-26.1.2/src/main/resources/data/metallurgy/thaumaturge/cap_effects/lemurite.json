@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "type": "rest_charge",
+      "quick_ticks": 30,
+      "bonus_per_second": 0.1,
+      "max_bonus": 2.0,
+      "loss_per_second": 0.0125,
+      "min": 0.5
+    }
+  ]
+}

@@ -5,6 +5,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_adamantine_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:alduorite_ore",
       "required": false
     },
@@ -17,7 +21,15 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_atlarus_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:carmot_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_carmot_ore",
       "required": false
     },
     {
@@ -33,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_deep_iron_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:eximite_ore",
       "required": false
     },
@@ -42,6 +58,10 @@
     },
     {
       "id": "metallurgy:infuscolium_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_infuscolium_ore",
       "required": false
     },
     {
@@ -77,7 +97,15 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_orichalcum_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:osmium_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_osmium_ore",
       "required": false
     },
     {
@@ -85,11 +113,23 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_oureclase_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:phosphorite_ore",
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_phosphorite_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:platinum_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_platinum_ore",
       "required": false
     },
     {
@@ -101,7 +141,15 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_prometheum_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:rubracium_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_rubracium_ore",
       "required": false
     },
     {
@@ -117,7 +165,15 @@
       "required": false
     },
     {
+      "id": "metallurgy:deepslate_silver_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_sulfur_ore",
       "required": false
     },
     {
@@ -126,6 +182,10 @@
     },
     {
       "id": "metallurgy:tin_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_tin_ore",
       "required": false
     },
     {
@@ -138,6 +198,10 @@
     },
     {
       "id": "metallurgy:zinc_ore",
+      "required": false
+    },
+    {
+      "id": "metallurgy:deepslate_zinc_ore",
       "required": false
     }
   ]

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/ignatius/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/ignatius"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/ignatius"
+  },
+  "result": {
+    "tag": "c:molten_ignatius",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65
+}

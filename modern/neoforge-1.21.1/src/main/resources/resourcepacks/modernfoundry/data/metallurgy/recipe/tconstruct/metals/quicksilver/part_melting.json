@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/quicksilver/part_melting",
+  "input": "metallurgy:quicksilver",
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 90
+  },
+  "temperature": 1300
+}

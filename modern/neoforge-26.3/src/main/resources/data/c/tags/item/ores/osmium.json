@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:osmium_ore"
+    "metallurgy:osmium_ore",
+    "metallurgy:deepslate_osmium_ore"
   ]
 }

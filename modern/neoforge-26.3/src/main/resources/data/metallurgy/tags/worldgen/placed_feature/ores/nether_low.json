@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_ignatius",
+    "metallurgy:ore_vulcanite",
+    "metallurgy:ore_lemurite",
+    "metallurgy:ore_lutetium",
+    "metallurgy:ore_ignatius_deltas"
+  ]
+}

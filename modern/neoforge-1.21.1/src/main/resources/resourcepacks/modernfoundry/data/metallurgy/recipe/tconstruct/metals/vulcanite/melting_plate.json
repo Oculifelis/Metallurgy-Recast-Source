@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/vulcanite/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/vulcanite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/vulcanite"
+  },
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

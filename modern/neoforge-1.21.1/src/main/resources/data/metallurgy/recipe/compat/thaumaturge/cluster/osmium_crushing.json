@@ -3,7 +3,7 @@
   "kind": "crusher",
   "ingredients": [
     {
-      "item": "metallurgy:cluster_osmium"
+      "tag": "thaumaturge:clusters/osmium"
     }
   ],
   "amounts": [

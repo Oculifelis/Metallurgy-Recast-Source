@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/amordrine/casting_nugget_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/amordrine"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_amordrine",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/amordrine"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/nugget"
+  },
+  "cast_consumed": true
+}

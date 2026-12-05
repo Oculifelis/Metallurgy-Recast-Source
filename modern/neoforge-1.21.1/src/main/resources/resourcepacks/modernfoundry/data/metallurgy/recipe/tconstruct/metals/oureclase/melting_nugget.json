@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/oureclase/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/oureclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/oureclase"
+  },
+  "result": {
+    "tag": "c:molten_oureclase",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_atlarus",
+  "description": {
+    "color": "#F2CB59",
+    "translate": "trim_material.metallurgy.atlarus"
+  },
+  "ingredient": "metallurgy:atlarus_ingot",
+  "item_model_index": 0.05
+}

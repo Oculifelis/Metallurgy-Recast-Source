@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/amordrine/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/amordrine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/amordrine"
+  },
+  "material": "metallurgy:amordrine",
+  "needed": 9,
+  "value": 1
+}

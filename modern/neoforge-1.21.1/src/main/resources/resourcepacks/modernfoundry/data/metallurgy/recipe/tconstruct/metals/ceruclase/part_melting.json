@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/ceruclase/part_melting",
+  "input": "metallurgy:ceruclase",
+  "result": {
+    "tag": "c:molten_ceruclase",
+    "amount": 90
+  },
+  "temperature": 1500
+}

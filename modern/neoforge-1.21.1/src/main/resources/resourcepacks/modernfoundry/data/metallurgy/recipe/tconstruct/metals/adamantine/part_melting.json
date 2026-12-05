@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/adamantine/part_melting",
+  "input": "metallurgy:adamantine",
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 90
+  },
+  "temperature": 1900
+}

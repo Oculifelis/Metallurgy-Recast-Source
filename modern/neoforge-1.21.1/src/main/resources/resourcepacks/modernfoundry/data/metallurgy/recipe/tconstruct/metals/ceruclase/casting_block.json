@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/ceruclase/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/ceruclase"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_ceruclase",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/ceruclase"
+  },
+  "cooling_time": 194
+}

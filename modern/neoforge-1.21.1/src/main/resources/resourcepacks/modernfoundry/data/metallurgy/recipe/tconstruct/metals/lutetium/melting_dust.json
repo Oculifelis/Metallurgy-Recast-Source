@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/lutetium/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/lutetium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/lutetium"
+  },
+  "result": {
+    "tag": "c:molten_lutetium",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:plates/atlarus"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:plates/atlarus",
+  "result": {
+    "tag": "c:molten_atlarus",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,0 +1,12 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#metallurgy:vein_biomes/tf_fire_swamp",
+  "features": "#metallurgy:ores/veins_tf_fire_swamp",
+  "step": "underground_ores"
+}

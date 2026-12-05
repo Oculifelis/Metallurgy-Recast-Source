@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/meutoite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/meutoite"
+  },
+  "material": "metallurgy:meutoite",
+  "needed": 9,
+  "value": 1
+}

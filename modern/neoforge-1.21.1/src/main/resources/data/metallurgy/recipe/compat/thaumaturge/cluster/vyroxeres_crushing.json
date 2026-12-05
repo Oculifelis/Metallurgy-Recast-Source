@@ -3,7 +3,7 @@
   "kind": "crusher",
   "ingredients": [
     {
-      "item": "metallurgy:cluster_vyroxeres"
+      "tag": "thaumaturge:clusters/vyroxeres"
     }
   ],
   "amounts": [

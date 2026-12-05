@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_lutetium",
+  "ingredient": "#thaumaturge:clusters/lutetium",
   "result": {
     "id": "metallurgy:lutetium_ingot",
     "count": 2

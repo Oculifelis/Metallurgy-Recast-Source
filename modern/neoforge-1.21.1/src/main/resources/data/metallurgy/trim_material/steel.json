@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_steel",
+  "description": {
+    "color": "#BCBCBC",
+    "translate": "trim_material.metallurgy.steel"
+  },
+  "ingredient": "metallurgy:steel_ingot",
+  "item_model_index": 0.05
+}

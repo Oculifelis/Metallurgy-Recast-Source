@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/lutetium"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/lutetium",
+  "result": {
+    "tag": "c:molten_lutetium",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65,
+  "rate": "metal"
+}

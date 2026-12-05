@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_astral_silver"
+    "tag": "thaumaturge:clusters/astral_silver"
   },
   "result": {
     "id": "metallurgy:astral_silver_ingot",

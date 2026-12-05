@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/black_steel/part_melting",
+  "input": "metallurgy:black_steel",
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 90
+  },
+  "temperature": 1100
+}

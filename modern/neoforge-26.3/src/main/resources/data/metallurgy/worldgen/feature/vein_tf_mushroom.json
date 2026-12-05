@@ -1,0 +1,23 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "ores": [
+    "metallurgy:phosphorite_ore",
+    "metallurgy:potash_ore"
+  ],
+  "deepslate_ores": [
+    "metallurgy:deepslate_phosphorite_ore",
+    "metallurgy:potash_ore"
+  ],
+  "filler": [
+    {
+      "block": "minecraft:stone",
+      "weight": 1
+    }
+  ],
+  "min_y": -32,
+  "max_y": 0,
+  "rarity": "common",
+  "replace": "metallurgy:vein_replaceables/overworld",
+  "biomes": "metallurgy:vein_biomes/tf_mushroom",
+  "dimension": "twilightforest:twilight_forest"
+}

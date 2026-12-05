@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_ceruclase",
+  "description": {
+    "color": "#9ECFD5",
+    "translate": "trim_material.metallurgy.ceruclase"
+  },
+  "ingredient": "metallurgy:ceruclase_ingot",
+  "item_model_index": 0.05
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_etherium",
+  "description": {
+    "color": "#A6C69B",
+    "translate": "trim_material.metallurgy.etherium"
+  },
+  "ingredient": "metallurgy:etherium_ingot",
+  "item_model_index": 0.05
+}

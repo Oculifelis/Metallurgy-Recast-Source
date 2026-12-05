@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/platinum"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:ores/platinum",
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 180
+  },
+  "temperature": 1500,
+  "time": 82,
+  "rate": "metal"
+}

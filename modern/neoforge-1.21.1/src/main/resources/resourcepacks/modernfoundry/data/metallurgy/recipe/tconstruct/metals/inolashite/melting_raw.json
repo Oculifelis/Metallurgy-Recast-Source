@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/inolashite"
+  },
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65,
+  "rate": "metal"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/angmallen/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/angmallen"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/angmallen"
+  },
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 810
+  },
+  "temperature": 1100,
+  "time": 136
+}

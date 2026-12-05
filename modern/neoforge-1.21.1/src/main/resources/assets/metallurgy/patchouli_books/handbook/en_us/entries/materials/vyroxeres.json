@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:vyroxeres_ore",
       "title": "Finding Vyroxeres",
-      "text": "Default deposits: Nether, Y 0 to 120. Veins target up to 5 blocks, with 7 placement attempts per chunk. Mining requirement: level 5."
+      "text": "Default deposits: Nether, Y 8 to 118, in clusters of up to 5 blocks. Mining requirement: level 5. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

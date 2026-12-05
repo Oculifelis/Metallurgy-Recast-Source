@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/adamantine/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/adamantine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/adamantine"
+  },
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/astral_silver/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/astral_silver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/astral_silver"
+  },
+  "material": "metallurgy:astral_silver",
+  "needed": 9,
+  "value": 1
+}

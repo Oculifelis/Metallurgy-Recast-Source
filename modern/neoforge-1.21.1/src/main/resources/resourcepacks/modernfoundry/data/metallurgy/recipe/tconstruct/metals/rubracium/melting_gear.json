@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/rubracium/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/rubracium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/rubracium"
+  },
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

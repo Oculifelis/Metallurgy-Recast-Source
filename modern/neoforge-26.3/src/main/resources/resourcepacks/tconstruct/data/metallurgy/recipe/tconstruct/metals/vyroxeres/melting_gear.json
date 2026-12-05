@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/vyroxeres"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/vyroxeres",
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

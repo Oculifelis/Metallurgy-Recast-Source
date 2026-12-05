@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/inolashite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/inolashite"
+  },
+  "material": "metallurgy:inolashite",
+  "needed": 9,
+  "value": 1
+}

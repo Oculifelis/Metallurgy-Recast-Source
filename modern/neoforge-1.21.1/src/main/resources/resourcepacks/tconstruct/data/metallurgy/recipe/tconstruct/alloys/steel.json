@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "tag": "c:molten_iron",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_manganese",
+      "amount": 180
+    }
+  ],
+  "result": {
+    "tag": "c:molten_steel",
+    "amount": 180
+  },
+  "temperature": 1000
+}

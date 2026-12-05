@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/desichalkos"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:ingots/desichalkos",
+  "material": "metallurgy:desichalkos",
+  "needed": 1,
+  "value": 1
+}

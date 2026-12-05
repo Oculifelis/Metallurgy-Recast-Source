@@ -19,6 +19,7 @@ public final class ContentAvailability {
         if(path.endsWith("_crystals")) return blocks.enableCrystalMetalBlocks;
         if(path.endsWith("_hazard_block")) return blocks.enableHazardMetalBlocks;
         if(path.endsWith("_reinforced_glass")) return blocks.enableReinforcedGlassBlocks;
+        if(path.endsWith("_raw_block")) return true;
         if(path.endsWith("_block") && !java.util.Set.of("road_block","striped_road_block","bitumen_block","charcoal_block","sulfur_block","bimetal_structure_block").contains(path)) return blocks.enableRawMetalBlocks;
         return true;
     }

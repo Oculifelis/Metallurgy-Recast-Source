@@ -49,6 +49,366 @@
     {
       "type": "minecraft:single",
       "resource": "metallurgy:particles/ore_particle_10"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/boomerang_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/boomerang_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/boomerang_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_loaded_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_loaded_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_loaded_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_0_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_0_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_0_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_1_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_1_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_1_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_2_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_2_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_pulling_2_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_standby_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_standby_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/crossbow_standby_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/javelin_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/javelin_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/javelin_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_0_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_0_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_0_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_1_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_1_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_1_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_2_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_2_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_pulling_2_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_standby_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_standby_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longbow_standby_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/throwing_axe_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/throwing_axe_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/throwing_axe_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/throwing_knife_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/throwing_knife_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/throwing_knife_iron"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/battleaxe_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/battleaxe_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/battleaxe_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/dagger_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/dagger_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/dagger_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/glaive_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/glaive_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/glaive_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/greatsword_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/greatsword_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/greatsword_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/halberd_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/halberd_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/halberd_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/hammer_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/hammer_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/hammer_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/katana_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/katana_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/katana_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/lance_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/lance_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/lance_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longsword_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longsword_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/longsword_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/mace_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/mace_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/mace_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/parrying_dagger_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/parrying_dagger_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/pike_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/pike_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/pike_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/quarterstaff_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/quarterstaff_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/quarterstaff_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/rapier_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/rapier_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/rapier_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/saber_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/saber_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/saber_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/spear_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/spear_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/spear_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/warhammer_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/warhammer_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/custom/warhammer_layer_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "metallurgy:spartanweaponry/items/parrying_dagger_wood"
     }
   ]
 }

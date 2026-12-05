@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_carmot"
+    "#thaumaturge:clusters/carmot"
   ],
   "amounts": [
     1

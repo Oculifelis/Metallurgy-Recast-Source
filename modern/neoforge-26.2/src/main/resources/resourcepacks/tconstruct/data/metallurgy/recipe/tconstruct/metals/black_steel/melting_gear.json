@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/black_steel"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/black_steel",
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 360
+  },
+  "temperature": 1100,
+  "time": 104
+}

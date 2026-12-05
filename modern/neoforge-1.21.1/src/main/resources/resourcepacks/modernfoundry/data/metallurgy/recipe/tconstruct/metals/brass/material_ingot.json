@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/brass/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/brass"
+  },
+  "material": "metallurgy:brass",
+  "needed": 1,
+  "value": 1
+}

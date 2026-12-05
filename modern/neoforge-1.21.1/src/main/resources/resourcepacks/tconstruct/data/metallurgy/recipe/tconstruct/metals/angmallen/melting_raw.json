@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/angmallen"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/angmallen"
+  },
+  "result": {
+    "tag": "c:molten_angmallen",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65,
+  "rate": "metal"
+}

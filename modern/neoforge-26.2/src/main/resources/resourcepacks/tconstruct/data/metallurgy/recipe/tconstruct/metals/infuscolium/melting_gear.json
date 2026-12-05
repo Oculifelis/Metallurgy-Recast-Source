@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/infuscolium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/infuscolium",
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 360
+  },
+  "temperature": 1100,
+  "time": 104
+}

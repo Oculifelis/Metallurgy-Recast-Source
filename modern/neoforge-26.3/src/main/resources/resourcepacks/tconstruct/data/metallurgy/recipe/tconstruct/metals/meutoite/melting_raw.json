@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/meutoite"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/meutoite",
+  "result": {
+    "tag": "c:molten_meutoite",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65,
+  "rate": "metal"
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/vyroxeres"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/vyroxeres"
+  },
+  "material": "metallurgy:vyroxeres",
+  "needed": 1,
+  "value": 9
+}

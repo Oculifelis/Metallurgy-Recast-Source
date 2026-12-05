@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/prometheum/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/prometheum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/prometheum"
+  },
+  "result": {
+    "tag": "c:molten_prometheum",
+    "amount": 180
+  },
+  "temperature": 900,
+  "time": 82,
+  "rate": "metal"
+}

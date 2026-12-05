@@ -30,6 +30,20 @@ public final class VerificationBootstrap {
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","celenegilsixthhitpurge"),CoreGameTests::celenegilSixthHitPurge);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","desichalkoschargeandconsumption"),CoreGameTests::desichalkosChargeAndConsumption);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","ignatiusfireandcustomwaterdamage"),CoreGameTests::ignatiusFireAndCustomWaterDamage);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","shadowironcancelsandwearspiece"),ArmorSetGameTests::shadowIronCancelsAndWearsPiece);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","blacksteelstacksresistance"),ArmorSetGameTests::blackSteelStacksResistance);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","electrumhitwithoutchargeableitems"),ArmorSetGameTests::electrumHitWithoutChargeableItems);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","osmiumknocksattackerback"),ArmorSetGameTests::osmiumKnocksAttackerBack);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","orichalcumstrengthfrommobstargetingowner"),ArmorSetGameTests::orichalcumStrengthFromMobsTargetingOwner);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","eximiteshulkerretargets"),ArmorSetGameTests::eximiteShulkerRetargets);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","carmotfasteruseandhaste"),ArmorSetGameTests::carmotFasterUseAndHaste);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","deepironwaterbreathingandswim"),ArmorSetGameTests::deepIronWaterBreathingAndSwim);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","astralsilverendsky"),ArmorSetGameTests::astralSilverEndSky);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","oureclasesprintshock"),ArmorSetGameTests::oureclaseSprintShock);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","angmallenorebellscan"),ArmorSetGameTests::angmallenOreBellScan);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","hepatizonvisibility"),ArmorSetGameTests::hepatizonVisibility);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","shadowsteeldarkandlight"),ArmorSetGameTests::shadowSteelDarkAndLight);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","vulcanitesixthhitexplodes"),ArmorSetGameTests::vulcaniteSixthHitExplodes);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","prometheumcrouchgrowthcycle"),CoreGameTests::prometheumCrouchGrowthCycle);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","amordrineserverbudgetandintentvalidation"),CoreGameTests::amordrineServerBudgetAndIntentValidation);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","krikinventoryheightboundandfallprotection"),CoreGameTests::krikInventoryHeightBoundAndFallProtection);
@@ -40,6 +54,7 @@ public final class VerificationBootstrap {
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","damascusknightidentitydamageandownercleanup"),CoreGameTests::damascusKnightIdentityDamageAndOwnerCleanup);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","statemachinesroundtrip"),CoreGameTests::stateMachinesRoundTrip);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","livingtickarmorskip"),CoreGameTests::livingTickArmorSkip);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","hephaestuspickaxesmineoresbytier"),ModularTierGameTests::hephaestusPickaxesMineOresByTier);
         });
     }
 }

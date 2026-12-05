@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/rubracium/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/rubracium"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_rubracium",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/rubracium"
+  },
+  "cooling_time": 194
+}

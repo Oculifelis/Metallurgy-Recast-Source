@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "douse",
+      "radius": 2
+    }
+  ]
+}

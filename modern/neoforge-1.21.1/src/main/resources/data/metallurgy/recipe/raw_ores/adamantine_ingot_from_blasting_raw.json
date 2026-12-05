@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:adamantine_raw"
+  },
+  "result": {
+    "id": "metallurgy:adamantine_ingot"
+  },
+  "experience": 1,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:adamantine_ingot"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_electrum",
+  "description": {
+    "color": "#EFEF57",
+    "translate": "trim_material.metallurgy.electrum"
+  },
+  "ingredient": "metallurgy:electrum_ingot",
+  "item_model_index": 0.05
+}

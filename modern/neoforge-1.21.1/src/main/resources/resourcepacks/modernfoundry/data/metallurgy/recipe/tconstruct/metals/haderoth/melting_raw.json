@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/haderoth/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/haderoth"
+  },
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65,
+  "rate": "metal"
+}

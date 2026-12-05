@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/mithril/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/mithril"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/mithril"
+  },
+  "result": {
+    "tag": "c:molten_mithril",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

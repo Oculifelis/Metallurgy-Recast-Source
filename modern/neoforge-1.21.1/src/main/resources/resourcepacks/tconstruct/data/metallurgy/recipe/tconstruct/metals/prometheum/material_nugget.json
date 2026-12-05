@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/prometheum"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/prometheum"
+  },
+  "material": "metallurgy:prometheum",
+  "needed": 9,
+  "value": 1
+}

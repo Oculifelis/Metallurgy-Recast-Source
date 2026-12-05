@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "type": "spare"
+    },
+    {
+      "type": "power_target",
+      "target": "undead",
+      "multiplier": 2
+    }
+  ]
+}

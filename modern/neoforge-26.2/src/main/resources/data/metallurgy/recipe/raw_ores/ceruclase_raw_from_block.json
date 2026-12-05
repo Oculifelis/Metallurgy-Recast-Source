@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "metallurgy:ceruclase_raw_block"
+  ],
+  "result": {
+    "id": "metallurgy:ceruclase_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:ceruclase_ore"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spartan_weaponry_unofficial"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "spartanweaponry"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I",
+    " I",
+    "IH"
+  ],
+  "key": {
+    "I": "#c:ingots/electrum",
+    "H": "spartan_weaponry_unofficial:handle"
+  },
+  "result": {
+    "id": "metallurgy:saber_electrum",
+    "count": 1
+  }
+}

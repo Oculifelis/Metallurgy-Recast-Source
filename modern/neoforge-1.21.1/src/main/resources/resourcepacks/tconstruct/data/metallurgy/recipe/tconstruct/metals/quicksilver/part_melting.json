@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "metallurgy:quicksilver",
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 90
+  },
+  "temperature": 1300
+}

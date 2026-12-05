@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/quicksilver"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/quicksilver"
+  },
+  "material": "metallurgy:quicksilver",
+  "needed": 9,
+  "value": 1
+}

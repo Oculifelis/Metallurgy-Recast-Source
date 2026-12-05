@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#CDAA3A",
+    "translate": "trim_material.metallurgy.brass"
+  },
+  "palette_id": "metallurgy:trim/brass"
+}

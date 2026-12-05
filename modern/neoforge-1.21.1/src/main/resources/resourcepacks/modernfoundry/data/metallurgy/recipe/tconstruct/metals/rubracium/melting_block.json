@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/rubracium/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/rubracium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/rubracium"
+  },
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 810
+  },
+  "temperature": 1300,
+  "time": 136
+}

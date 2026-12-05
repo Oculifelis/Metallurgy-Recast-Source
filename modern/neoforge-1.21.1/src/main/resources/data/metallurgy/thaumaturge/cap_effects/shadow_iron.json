@@ -1,0 +1,14 @@
+{
+  "effects": [
+    {
+      "type": "power",
+      "multiplier": 1.5,
+      "when": "dark"
+    },
+    {
+      "type": "power",
+      "multiplier": 0.75,
+      "when": "sunlit"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_adamantine",
+  "description": {
+    "color": "#C62C29",
+    "translate": "trim_material.metallurgy.adamantine"
+  },
+  "ingredient": "metallurgy:adamantine_ingot",
+  "item_model_index": 0.05
+}

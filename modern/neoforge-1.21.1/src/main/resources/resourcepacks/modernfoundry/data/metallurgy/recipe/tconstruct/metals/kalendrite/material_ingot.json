@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/kalendrite/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/kalendrite"
+  },
+  "material": "metallurgy:kalendrite",
+  "needed": 1,
+  "value": 1
+}

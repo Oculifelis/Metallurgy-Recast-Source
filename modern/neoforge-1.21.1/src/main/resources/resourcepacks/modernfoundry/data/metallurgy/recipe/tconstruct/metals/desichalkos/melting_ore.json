@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/desichalkos/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/desichalkos"
+  },
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 180
+  },
+  "temperature": 1700,
+  "time": 82,
+  "rate": "metal"
+}

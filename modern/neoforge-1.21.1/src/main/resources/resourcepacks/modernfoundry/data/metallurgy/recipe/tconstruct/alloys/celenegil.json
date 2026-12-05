@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/celenegil",
+  "inputs": [
+    {
+      "tag": "c:molten_orichalcum",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_platinum",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 180
+  },
+  "temperature": 1000
+}

@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/shadow_steel"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_shadow_steel",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/shadow_steel"
+  },
+  "cooling_time": 194
+}

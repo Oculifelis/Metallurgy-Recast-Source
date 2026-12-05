@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "steer",
+      "strength": 0.15,
+      "lead": 4
+    }
+  ]
+}

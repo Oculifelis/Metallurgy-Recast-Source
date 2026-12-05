@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/krik/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/krik"
+  },
+  "material": "metallurgy:krik",
+  "needed": 1,
+  "value": 1
+}

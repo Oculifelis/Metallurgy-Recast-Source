@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_meutoite",
+  "description": {
+    "color": "#332E38",
+    "translate": "trim_material.metallurgy.meutoite"
+  },
+  "ingredient": "metallurgy:meutoite_ingot",
+  "item_model_index": 0.05
+}

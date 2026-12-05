@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_krik",
+  "description": {
+    "color": "#A7D85E",
+    "translate": "trim_material.metallurgy.krik"
+  },
+  "ingredient": "metallurgy:krik_ingot",
+  "item_model_index": 0.05
+}

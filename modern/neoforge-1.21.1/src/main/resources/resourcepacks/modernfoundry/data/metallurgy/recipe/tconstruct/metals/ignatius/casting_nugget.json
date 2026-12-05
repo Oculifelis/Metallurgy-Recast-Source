@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/ignatius/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/ignatius"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_ignatius",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/ignatius"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

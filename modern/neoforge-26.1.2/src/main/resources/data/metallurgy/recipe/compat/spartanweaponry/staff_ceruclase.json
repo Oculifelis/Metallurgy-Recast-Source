@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spartan_weaponry_unofficial"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "spartanweaponry"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  I",
+    " P ",
+    "I  "
+  ],
+  "key": {
+    "I": "#c:ingots/ceruclase",
+    "P": "spartan_weaponry_unofficial:pole"
+  },
+  "result": {
+    "id": "metallurgy:staff_ceruclase",
+    "count": 1
+  }
+}

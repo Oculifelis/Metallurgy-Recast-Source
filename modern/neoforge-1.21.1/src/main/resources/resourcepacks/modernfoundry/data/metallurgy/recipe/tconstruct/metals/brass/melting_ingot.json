@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/brass/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/brass"
+  },
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "temperature": 900,
+  "time": 65
+}

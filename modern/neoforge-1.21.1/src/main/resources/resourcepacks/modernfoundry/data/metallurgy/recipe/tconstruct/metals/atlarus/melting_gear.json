@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/atlarus/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/atlarus"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/atlarus"
+  },
+  "result": {
+    "tag": "c:molten_atlarus",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

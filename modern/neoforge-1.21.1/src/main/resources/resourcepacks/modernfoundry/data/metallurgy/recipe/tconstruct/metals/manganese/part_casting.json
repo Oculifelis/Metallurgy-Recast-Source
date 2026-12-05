@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/manganese/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/manganese",
+    "amount": 90
+  },
+  "output": "metallurgy:manganese",
+  "temperature": 1100
+}

@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/celenegil/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/celenegil",
+    "amount": 90
+  },
+  "output": "metallurgy:celenegil",
+  "temperature": 1500
+}

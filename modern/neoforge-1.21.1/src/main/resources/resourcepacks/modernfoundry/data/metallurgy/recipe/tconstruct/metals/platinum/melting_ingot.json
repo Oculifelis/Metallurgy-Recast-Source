@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/platinum/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/platinum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/platinum"
+  },
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

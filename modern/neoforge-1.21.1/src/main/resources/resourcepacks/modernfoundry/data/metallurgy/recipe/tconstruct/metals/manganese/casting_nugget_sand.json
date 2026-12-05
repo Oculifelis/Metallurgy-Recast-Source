@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/manganese/casting_nugget_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/manganese"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_manganese",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/manganese"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/nugget"
+  },
+  "cast_consumed": true
+}

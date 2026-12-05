@@ -1,0 +1,25 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "config": {
+    "ores": [
+      "metallurgy:atlarus_ore",
+      "metallurgy:astral_silver_ore"
+    ],
+    "deepslate_ores": [
+      "metallurgy:deepslate_atlarus_ore",
+      "metallurgy:astral_silver_ore"
+    ],
+    "filler": [
+      {
+        "block": "minecraft:packed_ice",
+        "weight": 1
+      }
+    ],
+    "min_y": -32,
+    "max_y": 0,
+    "rarity": "rare",
+    "replace": "metallurgy:vein_replaceables/overworld",
+    "biomes": "metallurgy:vein_biomes/tf_glacier",
+    "dimension": "twilightforest:twilight_forest"
+  }
+}

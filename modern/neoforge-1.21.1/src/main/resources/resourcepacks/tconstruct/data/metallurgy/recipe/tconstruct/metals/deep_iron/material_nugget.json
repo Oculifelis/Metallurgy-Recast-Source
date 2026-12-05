@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/deep_iron"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/deep_iron"
+  },
+  "material": "metallurgy:deep_iron",
+  "needed": 9,
+  "value": 1
+}

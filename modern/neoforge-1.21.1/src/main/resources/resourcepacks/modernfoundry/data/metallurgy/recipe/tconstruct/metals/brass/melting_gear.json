@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/brass/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/brass"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/brass"
+  },
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 360
+  },
+  "temperature": 900,
+  "time": 104
+}

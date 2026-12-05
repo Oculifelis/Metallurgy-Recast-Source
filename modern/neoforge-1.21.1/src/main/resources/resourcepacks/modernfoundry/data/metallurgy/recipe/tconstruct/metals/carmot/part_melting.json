@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/carmot/part_melting",
+  "input": "metallurgy:carmot",
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 90
+  },
+  "temperature": 1700
+}

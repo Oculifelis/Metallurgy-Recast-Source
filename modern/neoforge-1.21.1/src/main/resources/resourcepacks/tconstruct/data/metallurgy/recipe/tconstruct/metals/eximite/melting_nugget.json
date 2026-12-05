@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/eximite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:nuggets/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

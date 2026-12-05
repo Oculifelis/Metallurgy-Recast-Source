@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/midasium"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/midasium",
+  "result": {
+    "tag": "c:molten_midasium",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65,
+  "rate": "metal"
+}

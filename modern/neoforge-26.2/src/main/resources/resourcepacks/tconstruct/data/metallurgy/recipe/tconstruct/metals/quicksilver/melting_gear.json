@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/quicksilver"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/quicksilver",
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 360
+  },
+  "temperature": 1300,
+  "time": 104
+}

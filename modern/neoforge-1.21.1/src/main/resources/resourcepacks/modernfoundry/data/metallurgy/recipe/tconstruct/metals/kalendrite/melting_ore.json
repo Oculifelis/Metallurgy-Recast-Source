@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/kalendrite"
+  },
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 180
+  },
+  "temperature": 1500,
+  "time": 82,
+  "rate": "metal"
+}

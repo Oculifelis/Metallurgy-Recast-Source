@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/ignatius"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_ignatius",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/ignatius"
+  },
+  "cooling_time": 194
+}

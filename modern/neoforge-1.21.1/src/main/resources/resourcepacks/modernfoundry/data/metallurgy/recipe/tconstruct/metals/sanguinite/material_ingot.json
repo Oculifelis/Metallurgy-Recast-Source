@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/sanguinite/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/sanguinite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/sanguinite"
+  },
+  "material": "metallurgy:sanguinite",
+  "needed": 1,
+  "value": 1
+}

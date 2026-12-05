@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/prometheum/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/prometheum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/prometheum"
+  },
+  "material": "metallurgy:prometheum",
+  "needed": 1,
+  "value": 9
+}

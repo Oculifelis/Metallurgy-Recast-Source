@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/adamantine"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/adamantine",
+  "result": {
+    "tag": "c:molten_adamantine",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

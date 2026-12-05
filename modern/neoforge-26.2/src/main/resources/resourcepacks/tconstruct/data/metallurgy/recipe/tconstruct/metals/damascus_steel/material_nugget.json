@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/damascus_steel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/damascus_steel",
+  "material": "metallurgy:damascus_steel",
+  "needed": 9,
+  "value": 1
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/manganese/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/manganese"
+  },
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

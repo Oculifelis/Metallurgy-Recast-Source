@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_midasium",
+    "metallurgy:ore_vyroxeres",
+    "metallurgy:ore_ceruclase",
+    "metallurgy:ore_kalendrite",
+    "metallurgy:ore_sanguinite",
+    "metallurgy:ore_midasium_crimson",
+    "metallurgy:ore_vyroxeres_warped",
+    "metallurgy:ore_ceruclase_soul"
+  ]
+}

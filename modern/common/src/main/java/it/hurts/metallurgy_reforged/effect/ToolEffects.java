@@ -120,7 +120,7 @@ public final class ToolEffects {
         if(pick && (metal.equals("angmallen") && ownOre(block) || metal.equals("shadow_iron") && VersionBridge.blockId(block).equals("metallurgy:shadow_iron_ore"))) {
             if(level.getRandom().nextInt(10)<3+fortune*3) {
                 int required=ToolBridge.required(block);
-                List<Materials.Definition> ores=Materials.ALL.stream().filter(m->m.oreLevel()>=0 && !VersionBridge.blockId(block).equals("metallurgy:"+m.name()+"_ore")
+                List<Materials.Definition> ores=Materials.ALL.stream().filter(m->m.oreLevel()>=0 && !Materials.isOre(VersionBridge.blockId(block),m.name())
                     && m.oreLevel()>=required-(metal.equals("angmallen")?1:0) && m.oreLevel()<=required+1).toList();
                 if(!ores.isEmpty()) {
                     ItemStack result=Content.stack(ores.get(level.getRandom().nextInt(ores.size())).name()+"_ore");
@@ -137,7 +137,7 @@ public final class ToolEffects {
             while(dropIterator.hasNext()) {
                 ItemStack drop=dropIterator.next();String found=null;
                 if(!VersionBridge.itemId(drop).endsWith("_ore") && !ToolBridge.oreStack(drop)) return drops;
-                for(var m:Materials.ALL) if(VersionBridge.itemId(drop).equals("metallurgy:"+m.name()+"_ore") || VersionBridge.itemTag(drop,"ores/"+m.name())) {found=m.name();break;}
+                for(var m:Materials.ALL) if(Materials.isOre(VersionBridge.itemId(drop),m.name()) || VersionBridge.itemTag(drop,"ores/"+m.name())) {found=m.name();break;}
                 if(found!=null) {dropIterator.remove();dusts.add(Content.stack(found+"_dust"));}
             }
             drops.addAll(dusts);if(!dusts.isEmpty()) {VersionBridge.modSound(player,"crusher_impact",0.8F,1.2F);it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,5,3,false,5,Vec3.ZERO);}

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/shadow_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/shadow_iron"
+  },
+  "result": {
+    "tag": "c:molten_shadow_iron",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65
+}

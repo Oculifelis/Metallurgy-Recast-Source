@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/krik/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/krik"
+  },
+  "material": "metallurgy:krik",
+  "needed": 1,
+  "value": 9
+}

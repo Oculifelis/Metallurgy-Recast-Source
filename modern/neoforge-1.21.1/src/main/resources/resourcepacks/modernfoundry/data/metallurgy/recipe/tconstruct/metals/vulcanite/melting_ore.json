@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/vulcanite/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/vulcanite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/vulcanite"
+  },
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 180
+  },
+  "temperature": 1500,
+  "time": 82,
+  "rate": "metal"
+}

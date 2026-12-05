@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/haderoth/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/haderoth"
+  },
+  "material": "metallurgy:haderoth",
+  "needed": 1,
+  "value": 1
+}

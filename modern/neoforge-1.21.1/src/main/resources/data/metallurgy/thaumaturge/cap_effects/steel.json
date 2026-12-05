@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "knockback",
+      "strength": 0.8
+    }
+  ]
+}

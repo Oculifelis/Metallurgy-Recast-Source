@@ -1,13 +1,6 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "III",
-    "III",
-    "III"
-  ],
-  "key": {
-    "I": "#c:ingots/copper"
-  },
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:copper_block",
   "result": {
     "id": "metallurgy:copper_block",
     "count": 1

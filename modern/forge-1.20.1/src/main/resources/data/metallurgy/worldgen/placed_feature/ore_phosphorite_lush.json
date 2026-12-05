@@ -1,0 +1,39 @@
+{
+  "feature": "metallurgy:ore_phosphorite_lush",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -16
+        },
+        "max_inclusive": {
+          "absolute": 96
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/phosphorite"
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/phosphorite_lush"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "phosphorite"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/infuscolium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/infuscolium",
+  "result": {
+    "tag": "c:molten_infuscolium",
+    "amount": 10
+  },
+  "temperature": 1100,
+  "time": 32
+}

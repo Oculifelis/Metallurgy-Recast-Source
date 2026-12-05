@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/platinum/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/platinum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/platinum"
+  },
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

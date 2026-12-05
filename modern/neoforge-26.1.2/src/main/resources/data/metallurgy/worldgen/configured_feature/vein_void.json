@@ -1,0 +1,20 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "config": {
+    "ores": [
+      "metallurgy:eximite_ore",
+      "metallurgy:meutoite_ore"
+    ],
+    "filler": [
+      {
+        "block": "minecraft:obsidian",
+        "weight": 1
+      }
+    ],
+    "min_y": 10,
+    "max_y": 60,
+    "rarity": "rare",
+    "replace": "metallurgy:vein_replaceables/end",
+    "dimension": "minecraft:the_end"
+  }
+}

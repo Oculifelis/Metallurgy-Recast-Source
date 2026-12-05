@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/ceruclase"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/ceruclase",
+  "result": {
+    "tag": "c:molten_ceruclase",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

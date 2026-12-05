@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/atlarus/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/atlarus",
+    "amount": 90
+  },
+  "output": "metallurgy:atlarus",
+  "temperature": 1900
+}

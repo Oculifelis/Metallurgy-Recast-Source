@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/atlarus/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/atlarus"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_atlarus",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/atlarus"
+  },
+  "cooling_time": 194
+}

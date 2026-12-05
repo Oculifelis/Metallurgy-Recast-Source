@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ceruclase_ore",
+    "metallurgy:eximite_ore",
+    "metallurgy:kalendrite_ore",
+    "metallurgy:midasium_ore",
+    "metallurgy:orichalcum_ore",
+    "metallurgy:deepslate_orichalcum_ore",
+    "metallurgy:platinum_ore",
+    "metallurgy:deepslate_platinum_ore",
+    "metallurgy:vulcanite_ore"
+  ]
+}

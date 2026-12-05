@@ -1,5 +1,5 @@
 {
-  "parent": "metallurgy:block/ore",
+  "parent": "metallurgy:block/ore_glow",
   "textures": {
     "particle": "minecraft:block/end_stone",
     "filler": "minecraft:block/end_stone",

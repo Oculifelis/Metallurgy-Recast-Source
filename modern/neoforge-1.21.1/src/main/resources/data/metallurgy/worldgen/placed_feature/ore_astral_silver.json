@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_astral_silver",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 96
+        },
+        "max_inclusive": {
+          "absolute": 320
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/astral_silver"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "astral_silver"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

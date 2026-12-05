@@ -1,0 +1,9 @@
+{
+  "feature": "metallurgy:vein_void",
+  "placement": [
+    {
+      "type": "metallurgy:outer_islands",
+      "min_distance": 1000
+    }
+  ]
+}

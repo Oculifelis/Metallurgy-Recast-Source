@@ -1,0 +1,48 @@
+{
+  "category": "metallurgy:metallurgy",
+  "name": "research.metallurgy.caps_alloy.title",
+  "parents": [
+    "metallurgy:caps_themed"
+  ],
+  "column": -6,
+  "row": 3,
+  "icons": [
+    "metallurgy:wand_cap_brass"
+  ],
+  "stages": [
+    {
+      "text": "research.metallurgy.caps_alloy.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.metallurgy.caps_alloy.stage_1",
+      "recipes": [
+        "metallurgy:compat/thaumaturge/cap/zinc",
+        "metallurgy:compat/thaumaturge/cap/brass",
+        "metallurgy:compat/thaumaturge/cap/manganese",
+        "metallurgy:compat/thaumaturge/cap/hepatizon",
+        "metallurgy:compat/thaumaturge/cap/electrum",
+        "metallurgy:compat/thaumaturge/cap/black_steel",
+        "metallurgy:compat/thaumaturge/cap/damascus_steel",
+        "metallurgy:compat/thaumaturge/cap/angmallen"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 4
+    }
+  ],
+  "complexity": 2
+}

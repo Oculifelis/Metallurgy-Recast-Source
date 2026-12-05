@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/atlarus"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/atlarus"
+  },
+  "material": "metallurgy:atlarus",
+  "needed": 9,
+  "value": 1
+}

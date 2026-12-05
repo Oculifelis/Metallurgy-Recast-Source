@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/desichalkos/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/desichalkos"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_desichalkos",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/desichalkos"
+  },
+  "cooling_time": 194
+}

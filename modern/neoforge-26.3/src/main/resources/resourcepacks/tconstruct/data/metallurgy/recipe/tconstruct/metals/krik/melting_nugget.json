@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/krik"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/krik",
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

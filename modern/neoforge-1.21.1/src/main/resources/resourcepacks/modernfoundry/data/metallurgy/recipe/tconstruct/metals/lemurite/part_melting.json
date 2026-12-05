@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/lemurite/part_melting",
+  "input": "metallurgy:lemurite",
+  "result": {
+    "tag": "c:molten_lemurite",
+    "amount": 90
+  },
+  "temperature": 1700
+}

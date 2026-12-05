@@ -2,14 +2,11 @@ package it.hurts.metallurgy_reforged.compat.thaumaturge;
 
 import com.leclowndu93150.thaumaturge.api.aspect.IAspect;
 import com.leclowndu93150.thaumaturge.api.aspect.TTAspects;
-import com.leclowndu93150.thaumaturge.api.spell.event.SpellCastEvent;
 import com.leclowndu93150.thaumaturge.api.wands.WandCap;
 import com.leclowndu93150.thaumaturge.api.wands.WandRod;
-import com.leclowndu93150.thaumaturge.content.wands.ItemWand;
 import com.leclowndu93150.thaumaturge.content.wands.ItemWandCap;
 import com.leclowndu93150.thaumaturge.content.wands.ItemWandRod;
 import com.leclowndu93150.thaumaturge.content.wands.WandRodPrimalOnUpdate;
-import com.leclowndu93150.thaumaturge.content.wands.WandVisHelper;
 import com.leclowndu93150.thaumaturge.registry.TTAttributes;
 import com.leclowndu93150.thaumaturge.registry.TTDataComponents;
 import it.hurts.metallurgy_reforged.config.GadgetsConfig;
@@ -20,24 +17,16 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
-import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Unit;
 import net.minecraft.world.entity.EquipmentSlotGroup;
-import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.BoneMealItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Rarity;
-import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.BonemealableBlock;
-import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddReloadListenerEvent;
@@ -56,7 +45,7 @@ public final class ThaumaturgeCompat {
     // Thaumaturge's cap and rod registries are static; it generates the wand assembly for every pairing from them.
     private static final DeferredRegister<WandCap> CAPS = DeferredRegister.create(WandCap.REGISTRY_KEY, "metallurgy");
     private static final DeferredRegister<WandRod> RODS = DeferredRegister.create(WandRod.REGISTRY_KEY, "metallurgy");
-    /** Metal name to its cap, so a cast can tell which Metallurgy cap the wand carries. */
+    /** Metal name to its cap. */
     private static final Map<String, Supplier<WandCap>> CAP_BY_METAL = new LinkedHashMap<>();
     public static final List<String> CLUSTERS = List.of("adamantine", "alduorite", "astral_silver", "atlarus", "carmot", "ceruclase",
             "deep_iron", "eximite", "ignatius", "infuscolium", "kalendrite", "lemurite", "lutetium", "manganese", "meutoite", "midasium",
@@ -81,9 +70,35 @@ public final class ThaumaturgeCompat {
         cap("sanguinite", 1.00F, TTAspects.TERRA, 4, false, Rarity.UNCOMMON);
         cap("midasium", 1.00F, TTAspects.ORDO, 4, false, Rarity.UNCOMMON);
         cap("etherium", 1.00F, TTAspects.AER, 4, false, Rarity.UNCOMMON);
-        // Wacky caps: full price on paper, changed per cast by spellCast below.
+        // Wacky caps: full price; what they do lives in data/metallurgy/thaumaturge/cap_effects (CapEffects).
         for (String metal : List.of("quicksilver", "kalendrite", "astral_silver", "tartarite", "krik", "amordrine", "desichalkos", "prometheum"))
             cap(metal, 1.00F, null, 4, false, Rarity.UNCOMMON);
+        cap("zinc", 1.00F, null, 2, false, Rarity.COMMON);
+        cap("brass", 1.00F, null, 3, false, Rarity.COMMON);
+        cap("manganese", 0.98F, null, 3, false, Rarity.COMMON);
+        cap("hepatizon", 0.97F, null, 4, false, Rarity.COMMON);
+        cap("electrum", 0.97F, null, 4, false, Rarity.COMMON);
+        cap("black_steel", 0.95F, null, 4, false, Rarity.UNCOMMON);
+        cap("damascus_steel", 0.95F, null, 5, false, Rarity.UNCOMMON);
+        cap("rubracium", 0.92F, null, 6, false, Rarity.UNCOMMON);
+        cap("celenegil", 0.92F, null, 6, false, Rarity.UNCOMMON);
+        cap("carmot", 0.90F, null, 7, false, Rarity.RARE);
+        cap("meutoite", 0.90F, null, 7, false, Rarity.RARE);
+        cap("haderoth", 0.90F, null, 8, false, Rarity.RARE);
+        // Playstyle caps: full price; what they do lives in data/metallurgy/thaumaturge/cap_effects (CapEffects).
+        cap("tin", 1.00F, null, 2, false, Rarity.COMMON);
+        cap("deep_iron", 1.00F, null, 3, false, Rarity.COMMON);
+        cap("osmium", 1.00F, null, 3, false, Rarity.COMMON);
+        cap("shadow_iron", 1.00F, null, 3, false, Rarity.COMMON);
+        cap("angmallen", 1.00F, null, 3, false, Rarity.COMMON);
+        cap("oureclase", 1.00F, null, 5, false, Rarity.UNCOMMON);
+        cap("lutetium", 1.00F, null, 6, false, Rarity.UNCOMMON);
+        cap("infuscolium", 1.00F, null, 6, false, Rarity.UNCOMMON);
+        cap("alduorite", 1.00F, null, 6, false, Rarity.UNCOMMON);
+        cap("inolashite", 1.00F, null, 6, false, Rarity.UNCOMMON);
+        cap("lemurite", 1.00F, null, 6, false, Rarity.UNCOMMON);
+        cap("vyroxeres", 1.00F, null, 7, false, Rarity.RARE);
+        cap("atlarus", 1.00F, null, 7, false, Rarity.RARE);
 
         // Rods: Vulcanite burns like blaze (glows, refills Ignis); Eximite holds silverwood's wand capacity.
         rod("vulcanite", 75, 6, 175, 14, true, new WandRodPrimalOnUpdate(TTAspects.IGNIS), Rarity.UNCOMMON);
@@ -101,10 +116,11 @@ public final class ThaumaturgeCompat {
         CAPS.register(bus);
         RODS.register(bus);
         bus.addListener(ThaumaturgeCompat::components);
-        NeoForge.EVENT_BUS.addListener(ThaumaturgeCompat::spellCast);
+        CapEffects.register();
         NeoForge.EVENT_BUS.addListener(ThaumaturgeCompat::attributes);
         NeoForge.EVENT_BUS.addListener(ThaumaturgeCompat::voidRepair);
         NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent event) -> event.addListener(new ThaumaturgeTuning()));
+        NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent event) -> event.addListener(CapEffects.listener()));
     }
 
     private static void cap(String metal, float cost, ResourceKey<IAspect> special, int craftCost, boolean charged, Rarity rarity) {
@@ -164,74 +180,6 @@ public final class ThaumaturgeCompat {
             if (stack.isDamaged() && (stack.is(Content.ITEM_MAP.get("void_gauntlet").get()) || stack.is(Content.ITEM_MAP.get("void_buckler").get())))
                 stack.setDamageValue(stack.getDamageValue() - 1);
         }
-    }
-
-    private static void spellCast(SpellCastEvent.Pre event) {
-        LivingEntity caster = event.caster();
-        String metal = capMetal(caster);
-        if (metal == null) return;
-        Level level = caster.level();
-        BlockPos pos = caster.blockPosition();
-        double cost = 1, power = 1;
-        switch (metal) {
-            case "quicksilver" -> {
-                double low = t("quicksilver.min_cost"), high = t("quicksilver.max_cost");
-                cost = low + caster.getRandom().nextDouble() * (high - low);
-            }
-            case "kalendrite" -> cost = level.isNight() ? t("kalendrite.night_cost") : t("kalendrite.day_cost");
-            case "astral_silver" -> {
-                if (level.isNight() && level.canSeeSkyFromBelowWater(pos.above()) && level instanceof ServerLevel server)
-                    power = server.getMoonBrightness() >= 1.0F ? t("astral_silver.full_moon_power") : t("astral_silver.night_power");
-            }
-            case "tartarite" -> {
-                cost = t("tartarite.cost");
-                if (level instanceof ServerLevel server) caster.hurt(caster.damageSources().magic(), (float) t("tartarite.damage"));
-            }
-            case "krik" -> {
-                if (!caster.onGround() && !caster.isInWater()) cost = t("krik.airborne_cost");
-            }
-            case "amordrine" -> {
-                if (caster instanceof Player player)
-                    power = 1 + (t("amordrine.max_power") - 1) * Math.min(1, player.experienceLevel / Math.max(1, t("amordrine.max_level")));
-            }
-            case "desichalkos" -> cost = level.dimension() == Level.END ? t("desichalkos.end_cost") : t("desichalkos.other_cost");
-            case "prometheum" -> {
-                if (!level.isNight() && level.canSeeSkyFromBelowWater(pos.above())) {
-                    BlockPos plant = nearbyPlant(level, pos, (int) t("prometheum.plant_radius"));
-                    if (plant != null) {
-                        cost = t("prometheum.cost");
-                        if (!level.isClientSide() && caster.getRandom().nextDouble() < t("prometheum.bonemeal_chance"))
-                            BoneMealItem.growCrop(new ItemStack(Items.BONE_MEAL), level, plant);
-                    }
-                }
-            }
-            default -> { }
-        }
-        event.setVisCost((float) (event.visCost() * cost));
-        event.setPower((float) (event.power() * power));
-    }
-
-    private static double t(String key) {
-        return ThaumaturgeTuning.get(key);
-    }
-
-    private static String capMetal(LivingEntity caster) {
-        for (ItemStack stack : List.of(caster.getMainHandItem(), caster.getOffhandItem())) {
-            if (!(stack.getItem() instanceof ItemWand)) continue;
-            WandCap cap = WandVisHelper.getParts(stack).cap();
-            for (Map.Entry<String, Supplier<WandCap>> entry : CAP_BY_METAL.entrySet())
-                if (entry.getValue().get() == cap) return entry.getKey();
-            return null;
-        }
-        return null;
-    }
-
-    private static BlockPos nearbyPlant(Level level, BlockPos centre, int radius) {
-        for (BlockPos pos : BlockPos.betweenClosed(centre.offset(-radius, -2, -radius), centre.offset(radius, 2, radius))) {
-            BlockState state = level.getBlockState(pos);
-            if (state.getBlock() instanceof BonemealableBlock plant && plant.isValidBonemealTarget(level, pos, state)) return pos.immutable();
-        }
-        return null;
     }
 
     private static ResourceLocation id(String path) {

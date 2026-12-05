@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/orichalcum"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/orichalcum",
+  "result": {
+    "tag": "c:molten_orichalcum",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

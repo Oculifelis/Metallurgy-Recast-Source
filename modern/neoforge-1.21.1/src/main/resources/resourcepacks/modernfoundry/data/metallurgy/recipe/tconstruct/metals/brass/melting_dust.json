@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/brass/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/brass"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/brass"
+  },
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "temperature": 900,
+  "time": 65
+}

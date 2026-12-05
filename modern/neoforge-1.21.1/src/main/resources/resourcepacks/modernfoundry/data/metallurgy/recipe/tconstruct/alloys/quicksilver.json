@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/quicksilver",
+  "inputs": [
+    {
+      "tag": "c:molten_silver",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_astral_silver",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 180
+  },
+  "temperature": 1000
+}

@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "potion_self",
+      "effect": "minecraft:regeneration",
+      "seconds": 4,
+      "amplifier": 0
+    }
+  ]
+}

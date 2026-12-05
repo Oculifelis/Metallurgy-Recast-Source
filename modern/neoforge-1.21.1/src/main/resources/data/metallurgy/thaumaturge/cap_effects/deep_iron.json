@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "type": "projectile_speed",
+      "multiplier": 0.5
+    },
+    {
+      "type": "power",
+      "multiplier": 2.0
+    }
+  ]
+}

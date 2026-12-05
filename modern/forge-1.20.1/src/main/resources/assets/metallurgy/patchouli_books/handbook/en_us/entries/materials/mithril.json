@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:mithril_ore",
       "title": "Finding Mithril",
-      "text": "Default deposits: Overworld, Y 32 to 128. Veins target up to 5 blocks, with 1 placement attempts per chunk. Mining requirement: level 5."
+      "text": "Default deposits: Overworld, Y 64 to 320, in clusters of up to 3 blocks. Mining requirement: level 5. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

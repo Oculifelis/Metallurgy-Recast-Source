@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/deep_iron/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/deep_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/deep_iron"
+  },
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 180
+  },
+  "temperature": 900,
+  "time": 82,
+  "rate": "metal"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:alduorite_raw_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:alduorite_raw",
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:alduorite_ore"
+    }
+  ]
+}

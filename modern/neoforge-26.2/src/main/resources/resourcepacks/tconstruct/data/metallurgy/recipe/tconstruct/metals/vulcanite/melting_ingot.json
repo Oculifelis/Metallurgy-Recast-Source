@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/vulcanite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:ingots/vulcanite",
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

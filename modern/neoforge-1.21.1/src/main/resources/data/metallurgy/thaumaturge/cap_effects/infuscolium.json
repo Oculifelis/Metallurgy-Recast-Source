@@ -1,0 +1,11 @@
+{
+  "effects": [
+    {
+      "type": "grapple",
+      "scale": 0.25,
+      "max_speed": 2.5,
+      "lift": 0.3,
+      "safe_ticks": 40
+    }
+  ]
+}

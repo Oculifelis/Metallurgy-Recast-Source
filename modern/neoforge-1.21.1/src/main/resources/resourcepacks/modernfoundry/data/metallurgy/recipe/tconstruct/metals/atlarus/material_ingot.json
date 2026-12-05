@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/atlarus/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/atlarus"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/atlarus"
+  },
+  "material": "metallurgy:atlarus",
+  "needed": 1,
+  "value": 1
+}

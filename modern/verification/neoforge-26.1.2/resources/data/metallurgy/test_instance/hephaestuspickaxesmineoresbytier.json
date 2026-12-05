@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:function",
+  "function": "metallurgy:hephaestuspickaxesmineoresbytier",
+  "environment": "minecraft:default",
+  "structure": "metallurgy:empty",
+  "max_ticks": 200,
+  "required": true
+}

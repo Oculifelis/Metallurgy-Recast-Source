@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_ceruclase",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 8
+        },
+        "max_inclusive": {
+          "absolute": 118
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/ceruclase"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "ceruclase"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

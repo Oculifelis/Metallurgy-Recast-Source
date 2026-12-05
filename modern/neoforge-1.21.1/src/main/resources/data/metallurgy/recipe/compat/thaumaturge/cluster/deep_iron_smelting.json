@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_deep_iron"
+    "tag": "thaumaturge:clusters/deep_iron"
   },
   "result": {
     "id": "metallurgy:deep_iron_ingot",

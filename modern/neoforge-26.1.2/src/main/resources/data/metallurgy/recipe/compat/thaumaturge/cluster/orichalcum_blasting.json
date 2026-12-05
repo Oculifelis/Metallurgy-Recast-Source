@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_orichalcum",
+  "ingredient": "#thaumaturge:clusters/orichalcum",
   "result": {
     "id": "metallurgy:orichalcum_ingot",
     "count": 2

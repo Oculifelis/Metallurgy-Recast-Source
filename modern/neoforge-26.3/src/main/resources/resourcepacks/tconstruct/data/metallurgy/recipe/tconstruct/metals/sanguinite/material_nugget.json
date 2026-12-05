@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/sanguinite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/sanguinite",
+  "material": "metallurgy:sanguinite",
+  "needed": 9,
+  "value": 1
+}

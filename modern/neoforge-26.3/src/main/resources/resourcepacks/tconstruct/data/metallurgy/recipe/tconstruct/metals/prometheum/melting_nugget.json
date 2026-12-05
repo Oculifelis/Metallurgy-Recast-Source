@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/prometheum"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:nuggets/prometheum",
+  "result": {
+    "tag": "c:molten_prometheum",
+    "amount": 10
+  },
+  "temperature": 900,
+  "time": 32
+}

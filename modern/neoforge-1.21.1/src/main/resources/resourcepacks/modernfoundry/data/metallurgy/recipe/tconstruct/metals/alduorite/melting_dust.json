@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/alduorite/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/alduorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/kalendrite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/kalendrite"
+  },
+  "material": "metallurgy:kalendrite",
+  "needed": 9,
+  "value": 1
+}

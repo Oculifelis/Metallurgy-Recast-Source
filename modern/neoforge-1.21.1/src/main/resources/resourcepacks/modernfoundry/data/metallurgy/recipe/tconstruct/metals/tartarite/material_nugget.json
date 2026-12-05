@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/tartarite/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/tartarite"
+  },
+  "material": "metallurgy:tartarite",
+  "needed": 9,
+  "value": 1
+}

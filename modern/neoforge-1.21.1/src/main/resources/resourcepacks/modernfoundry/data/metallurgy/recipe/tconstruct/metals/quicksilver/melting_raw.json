@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/quicksilver/melting_raw",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:raw_materials/quicksilver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:raw_materials/quicksilver"
+  },
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65,
+  "rate": "metal"
+}

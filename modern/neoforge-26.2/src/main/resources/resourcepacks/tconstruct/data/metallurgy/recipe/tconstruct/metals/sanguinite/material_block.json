@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/sanguinite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:storage_blocks/sanguinite",
+  "material": "metallurgy:sanguinite",
+  "needed": 1,
+  "value": 9
+}

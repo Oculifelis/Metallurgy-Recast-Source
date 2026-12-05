@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ores/deep_iron"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:ores/deep_iron"
+  },
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 180
+  },
+  "temperature": 900,
+  "time": 82,
+  "rate": "metal"
+}

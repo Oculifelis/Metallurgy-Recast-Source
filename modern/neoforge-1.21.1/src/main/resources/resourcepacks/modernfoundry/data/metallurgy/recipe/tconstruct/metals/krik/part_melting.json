@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/krik/part_melting",
+  "input": "metallurgy:krik",
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 90
+  },
+  "temperature": 1700
+}

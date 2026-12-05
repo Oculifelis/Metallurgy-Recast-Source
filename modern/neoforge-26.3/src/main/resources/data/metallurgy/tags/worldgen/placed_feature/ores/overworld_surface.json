@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_zinc",
+    "metallurgy:ore_prometheum",
+    "metallurgy:ore_manganese",
+    "metallurgy:ore_potash",
+    "metallurgy:ore_infuscolium",
+    "metallurgy:ore_manganese_mountain"
+  ]
+}

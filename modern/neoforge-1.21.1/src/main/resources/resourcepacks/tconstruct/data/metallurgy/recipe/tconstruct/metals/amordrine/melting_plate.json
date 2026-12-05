@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:plates/amordrine"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:plates/amordrine"
+  },
+  "result": {
+    "tag": "c:molten_amordrine",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

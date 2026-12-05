@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/quicksilver/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/quicksilver",
+    "amount": 90
+  },
+  "output": "metallurgy:quicksilver",
+  "temperature": 1300
+}

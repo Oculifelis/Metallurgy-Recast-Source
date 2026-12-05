@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_ignatius",
+  "description": {
+    "color": "#FD9663",
+    "translate": "trim_material.metallurgy.ignatius"
+  },
+  "ingredient": "metallurgy:ignatius_ingot",
+  "item_model_index": 0.05
+}

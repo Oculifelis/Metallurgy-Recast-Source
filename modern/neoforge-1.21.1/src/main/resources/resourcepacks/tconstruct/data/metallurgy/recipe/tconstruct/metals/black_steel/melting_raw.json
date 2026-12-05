@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/black_steel"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/black_steel"
+  },
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65,
+  "rate": "metal"
+}

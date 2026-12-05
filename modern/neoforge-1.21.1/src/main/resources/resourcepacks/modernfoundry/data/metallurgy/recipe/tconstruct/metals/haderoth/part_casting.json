@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/haderoth/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/haderoth",
+    "amount": 90
+  },
+  "output": "metallurgy:haderoth",
+  "temperature": 1700
+}

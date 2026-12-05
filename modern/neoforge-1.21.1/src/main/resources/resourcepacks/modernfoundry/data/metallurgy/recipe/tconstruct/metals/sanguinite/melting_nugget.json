@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/sanguinite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/sanguinite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/sanguinite"
+  },
+  "result": {
+    "tag": "c:molten_sanguinite",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

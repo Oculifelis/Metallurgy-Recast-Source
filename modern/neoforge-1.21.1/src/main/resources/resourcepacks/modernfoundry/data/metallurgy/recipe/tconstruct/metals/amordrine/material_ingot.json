@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/amordrine/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/amordrine"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/amordrine"
+  },
+  "material": "metallurgy:amordrine",
+  "needed": 1,
+  "value": 1
+}

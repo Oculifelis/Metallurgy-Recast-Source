@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "modernfoundry:head": {
+      "durability": 826,
+      "mining_speed": 9.5,
+      "melee_attack": 4.1,
+      "mining_tier": "minecraft:netherite"
+    },
+    "modernfoundry:handle": {
+      "durability": 0.4225681003031103
+    },
+    "modernfoundry:binding": {},
+    "modernfoundry:limb": {
+      "durability": 826,
+      "draw_speed": -0.29714285714285704,
+      "velocity": -0.20833333333333337
+    },
+    "modernfoundry:grip": {
+      "durability": 0.4225681003031103
+    },
+    "modernfoundry:plating_boots": {
+      "durability": 156,
+      "armor": 2
+    },
+    "modernfoundry:plating_leggings": {
+      "durability": 180,
+      "armor": 3
+    },
+    "modernfoundry:plating_chestplate": {
+      "durability": 192,
+      "armor": 4
+    },
+    "modernfoundry:plating_helmet": {
+      "durability": 132,
+      "armor": 3
+    },
+    "modernfoundry:maille": {}
+  }
+}

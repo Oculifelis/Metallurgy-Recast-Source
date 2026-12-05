@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/lemurite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/lemurite"
+  },
+  "result": {
+    "tag": "c:molten_lemurite",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

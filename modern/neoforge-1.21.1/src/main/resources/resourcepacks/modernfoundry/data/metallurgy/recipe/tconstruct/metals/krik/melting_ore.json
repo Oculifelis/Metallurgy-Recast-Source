@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/krik/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/krik"
+  },
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 180
+  },
+  "temperature": 1700,
+  "time": 82,
+  "rate": "metal"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/mithril/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/mithril",
+    "amount": 90
+  },
+  "output": "metallurgy:mithril",
+  "temperature": 1700
+}

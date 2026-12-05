@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#EFEF57",
+    "translate": "trim_material.metallurgy.electrum"
+  },
+  "palette_id": "metallurgy:trim/electrum"
+}

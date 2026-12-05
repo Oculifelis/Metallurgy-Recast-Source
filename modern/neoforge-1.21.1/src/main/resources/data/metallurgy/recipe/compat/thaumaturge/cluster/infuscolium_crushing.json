@@ -3,7 +3,7 @@
   "kind": "crusher",
   "ingredients": [
     {
-      "item": "metallurgy:cluster_infuscolium"
+      "tag": "thaumaturge:clusters/infuscolium"
     }
   ],
   "amounts": [

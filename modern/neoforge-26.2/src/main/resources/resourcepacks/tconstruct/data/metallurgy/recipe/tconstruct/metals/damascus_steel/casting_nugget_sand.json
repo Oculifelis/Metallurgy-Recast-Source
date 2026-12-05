@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/damascus_steel"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/damascus_steel"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/single_use/nugget",
+  "cast_consumed": true
+}

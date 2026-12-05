@@ -1,0 +1,20 @@
+{
+  "type": "modernfoundry:ore_melting",
+  "id": "metallurgy:tconstruct/metals/eximite/melting_ore",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ores/eximite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ores/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 180
+  },
+  "temperature": 1500,
+  "time": 82,
+  "rate": "metal"
+}

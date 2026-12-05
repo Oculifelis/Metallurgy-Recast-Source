@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:eximite_raw_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:eximite_raw",
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:eximite_ore"
+    }
+  ]
+}

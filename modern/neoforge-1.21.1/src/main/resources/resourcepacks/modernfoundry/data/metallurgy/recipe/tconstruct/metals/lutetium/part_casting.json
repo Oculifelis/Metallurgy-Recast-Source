@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/lutetium/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/lutetium",
+    "amount": 90
+  },
+  "output": "metallurgy:lutetium",
+  "temperature": 1900
+}

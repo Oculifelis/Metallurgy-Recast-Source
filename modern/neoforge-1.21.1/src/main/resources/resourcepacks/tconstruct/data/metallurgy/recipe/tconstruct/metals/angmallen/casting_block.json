@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/angmallen"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_angmallen",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/angmallen"
+  },
+  "cooling_time": 194
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/celenegil"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:gears/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

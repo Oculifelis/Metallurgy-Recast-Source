@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/brass"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/multi_use/ingot"
+}

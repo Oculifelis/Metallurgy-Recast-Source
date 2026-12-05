@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "metallurgy:osmium_ore",
+    "metallurgy:deepslate_osmium_ore",
     {
       "id": "#forge:ores/osmium",
       "required": false

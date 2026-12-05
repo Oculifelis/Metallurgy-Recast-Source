@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_prometheum",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 0
+        },
+        "max_inclusive": {
+          "absolute": 128
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/prometheum"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "prometheum"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

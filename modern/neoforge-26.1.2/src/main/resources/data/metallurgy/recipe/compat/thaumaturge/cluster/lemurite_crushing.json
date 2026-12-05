@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_lemurite"
+    "#thaumaturge:clusters/lemurite"
   ],
   "amounts": [
     1

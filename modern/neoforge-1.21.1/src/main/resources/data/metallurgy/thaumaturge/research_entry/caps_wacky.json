@@ -30,7 +30,11 @@
         "metallurgy:compat/thaumaturge/cap/krik",
         "metallurgy:compat/thaumaturge/cap/amordrine",
         "metallurgy:compat/thaumaturge/cap/desichalkos",
-        "metallurgy:compat/thaumaturge/cap/prometheum"
+        "metallurgy:compat/thaumaturge/cap/prometheum",
+        "metallurgy:compat/thaumaturge/cap/tin",
+        "metallurgy:compat/thaumaturge/cap/deep_iron",
+        "metallurgy:compat/thaumaturge/cap/osmium",
+        "metallurgy:compat/thaumaturge/cap/shadow_iron"
       ]
     }
   ],

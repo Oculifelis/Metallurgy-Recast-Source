@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Metallurgy materials and smeltery for Tinkers' Construct",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ]
+  }
+}

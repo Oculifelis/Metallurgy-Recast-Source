@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:manganese_raw_block"
+    }
+  ],
+  "result": {
+    "id": "metallurgy:manganese_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:manganese_ore"
+    }
+  ]
+}

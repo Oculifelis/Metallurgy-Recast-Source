@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_vulcanite"
+    "#thaumaturge:clusters/vulcanite"
   ],
   "amounts": [
     1

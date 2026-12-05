@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/quicksilver"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "tag": "c:raw_materials/quicksilver"
+  },
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 90
+  },
+  "temperature": 1300,
+  "time": 65,
+  "rate": "metal"
+}

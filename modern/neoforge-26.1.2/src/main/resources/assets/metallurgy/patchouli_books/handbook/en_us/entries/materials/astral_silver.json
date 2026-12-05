@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:astral_silver_ore",
       "title": "Finding Astral Silver",
-      "text": "Default deposits: Overworld, Y 40 to 140. Veins target up to 6 blocks, with 7 placement attempts per chunk. Mining requirement: level 3."
+      "text": "Default deposits: Overworld, Y 96 to 320, in clusters of up to 6 blocks. Mining requirement: level 3. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/eximite/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/eximite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/eximite"
+  },
+  "result": {
+    "tag": "c:molten_eximite",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

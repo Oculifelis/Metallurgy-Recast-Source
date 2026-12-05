@@ -70,7 +70,7 @@ public final class MachineRecipes {
         boolean tags=true;
         for(var metal:Materials.ALL) {
             String name=metal.name(),id=VersionBridge.itemId(input);
-            if(metal.oreLevel()>=0 && (id.equals("metallurgy:"+name+"_ore") || tags && VersionBridge.itemTag(input,"ores/"+name))) return result(name+"_dust",2,0.75F);
+            if(metal.oreLevel()>=0 && (Materials.isOre(id,name) || tags && VersionBridge.itemTag(input,"ores/"+name))) return result(name+"_dust",2,0.75F);
             if(id.equals("minecraft:raw_"+name) || VersionBridge.itemTag(input,"raw_materials/"+name)) return result(name+"_dust",2,0.75F);
             if(id.equals("metallurgy:"+name+"_ingot") || tags && VersionBridge.itemTag(input,"ingots/"+name)) return result(name+"_dust",1,0);
         }
@@ -82,9 +82,9 @@ public final class MachineRecipes {
         String id=VersionBridge.itemId(input);
         return switch(id) {
             case "metallurgy:tar_ore"->result("tar",4,0.75F);
-            case "metallurgy:phosphorite_ore"->result("phosphorus",4,0.75F);
+            case "metallurgy:phosphorite_ore","metallurgy:deepslate_phosphorite_ore"->result("phosphorus",4,0.75F);
             case "metallurgy:potash_ore"->result("potash",4,0.75F);
-            case "metallurgy:sulfur_ore"->result("sulfur_dust",4,0.75F);
+            case "metallurgy:sulfur_ore","metallurgy:deepslate_sulfur_ore"->result("sulfur_dust",4,0.75F);
             case "metallurgy:potash"->result("potash_fertilizer",1,1);
             default->GenericCrushing.find(input);
         };

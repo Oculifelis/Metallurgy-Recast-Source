@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_shadow_iron"
+    "#thaumaturge:clusters/shadow_iron"
   ],
   "amounts": [
     1

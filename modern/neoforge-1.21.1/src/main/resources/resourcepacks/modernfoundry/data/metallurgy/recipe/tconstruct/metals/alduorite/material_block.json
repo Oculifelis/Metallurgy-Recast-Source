@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/alduorite/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/alduorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/alduorite"
+  },
+  "material": "metallurgy:alduorite",
+  "needed": 1,
+  "value": 9
+}

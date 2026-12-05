@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/ignatius/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/ignatius"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_ignatius",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/ignatius"
+  },
+  "cooling_time": 194
+}

@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/quicksilver/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/quicksilver"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_quicksilver",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/quicksilver"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

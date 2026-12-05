@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/brass/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/brass"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_brass",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/brass"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

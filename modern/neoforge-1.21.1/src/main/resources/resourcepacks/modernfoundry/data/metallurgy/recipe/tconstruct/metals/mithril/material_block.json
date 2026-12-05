@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/mithril/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/mithril"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/mithril"
+  },
+  "material": "metallurgy:mithril",
+  "needed": 1,
+  "value": 9
+}

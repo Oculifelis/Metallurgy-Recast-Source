@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/prometheum/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/prometheum"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_prometheum",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/prometheum"
+  },
+  "cooling_time": 194
+}

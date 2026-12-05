@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/shadow_iron/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/shadow_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/shadow_iron"
+  },
+  "material": "metallurgy:shadow_iron",
+  "needed": 9,
+  "value": 1
+}

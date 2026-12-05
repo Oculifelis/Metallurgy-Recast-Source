@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#metallurgy:vein_biomes/tf_highlands",
+  "features": "#metallurgy:ores/veins_tf_highlands",
+  "step": "underground_ores"
+}

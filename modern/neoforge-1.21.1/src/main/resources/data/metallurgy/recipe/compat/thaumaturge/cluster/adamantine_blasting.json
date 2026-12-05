@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_adamantine"
+    "tag": "thaumaturge:clusters/adamantine"
   },
   "result": {
     "id": "metallurgy:adamantine_ingot",

@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "metallurgy:cluster_osmium",
+      "required": false
+    }
+  ]
+}

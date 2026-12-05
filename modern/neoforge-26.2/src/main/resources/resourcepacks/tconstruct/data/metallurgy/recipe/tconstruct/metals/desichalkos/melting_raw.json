@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:raw_materials/desichalkos"
+    }
+  ],
+  "type": "tconstruct:ore_melting",
+  "ingredient": "#c:raw_materials/desichalkos",
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65,
+  "rate": "metal"
+}

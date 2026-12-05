@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/tartarite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/tartarite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_tartarite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/tartarite"
+  },
+  "cooling_time": 194
+}

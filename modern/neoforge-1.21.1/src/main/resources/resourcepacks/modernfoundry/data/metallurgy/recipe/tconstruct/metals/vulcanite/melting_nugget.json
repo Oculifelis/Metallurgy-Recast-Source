@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/vulcanite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/vulcanite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/vulcanite"
+  },
+  "result": {
+    "tag": "c:molten_vulcanite",
+    "amount": 10
+  },
+  "temperature": 1500,
+  "time": 32
+}

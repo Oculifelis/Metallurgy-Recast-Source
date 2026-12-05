@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/orichalcum/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/orichalcum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/orichalcum"
+  },
+  "material": "metallurgy:orichalcum",
+  "needed": 1,
+  "value": 9
+}

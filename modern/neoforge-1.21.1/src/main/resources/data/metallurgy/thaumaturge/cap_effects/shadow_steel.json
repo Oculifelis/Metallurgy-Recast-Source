@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "lose_track",
+      "seconds": 5
+    }
+  ]
+}

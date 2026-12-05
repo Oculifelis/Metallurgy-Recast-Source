@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_infuscolium",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 7
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 0
+        },
+        "max_inclusive": {
+          "absolute": 96
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/infuscolium"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "infuscolium"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

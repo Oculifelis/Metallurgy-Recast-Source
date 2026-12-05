@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/quicksilver/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/quicksilver"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/quicksilver"
+  },
+  "result": {
+    "tag": "c:molten_quicksilver",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_inolashite",
+  "description": {
+    "color": "#92D2D2",
+    "translate": "trim_material.metallurgy.inolashite"
+  },
+  "ingredient": "metallurgy:inolashite_ingot",
+  "item_model_index": 0.05
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/black_steel"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:ingots/black_steel",
+  "result": {
+    "tag": "c:molten_black_steel",
+    "amount": 90
+  },
+  "temperature": 1100,
+  "time": 65
+}

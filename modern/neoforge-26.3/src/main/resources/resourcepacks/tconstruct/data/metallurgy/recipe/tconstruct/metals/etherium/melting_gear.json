@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gears/etherium"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:gears/etherium",
+  "result": {
+    "tag": "c:molten_etherium",
+    "amount": 360
+  },
+  "temperature": 1900,
+  "time": 104
+}

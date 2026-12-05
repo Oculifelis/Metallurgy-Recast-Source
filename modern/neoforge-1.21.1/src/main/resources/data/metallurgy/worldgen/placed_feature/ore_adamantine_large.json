@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_adamantine_large",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 9
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -96
+        },
+        "max_inclusive": {
+          "absolute": -32
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/adamantine"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "adamantine"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

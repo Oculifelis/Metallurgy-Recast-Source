@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/etherium/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/etherium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/etherium"
+  },
+  "material": "metallurgy:etherium",
+  "needed": 1,
+  "value": 1
+}

@@ -1,4 +1,21 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    {
+      "id": "netherex:gloomy_netherrack",
+      "required": false
+    },
+    {
+      "id": "netherex:lively_netherrack",
+      "required": false
+    },
+    {
+      "id": "netherex:fiery_netherrack",
+      "required": false
+    },
+    {
+      "id": "netherex:icy_netherrack",
+      "required": false
+    }
+  ]
 }

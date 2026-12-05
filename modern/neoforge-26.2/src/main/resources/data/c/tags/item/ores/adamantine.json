@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:adamantine_ore"
+    "metallurgy:adamantine_ore",
+    "metallurgy:deepslate_adamantine_ore"
   ]
 }

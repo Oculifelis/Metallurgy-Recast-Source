@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/deep_iron/part_melting",
+  "input": "metallurgy:deep_iron",
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 90
+  },
+  "temperature": 900
+}

@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/haderoth/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/haderoth"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_haderoth",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/haderoth"
+  },
+  "cooling_time": 194
+}

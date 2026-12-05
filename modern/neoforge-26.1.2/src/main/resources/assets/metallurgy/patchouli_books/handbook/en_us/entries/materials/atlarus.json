@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:atlarus_ore",
       "title": "Finding Atlarus",
-      "text": "Default deposits: Overworld, Y 22 to 48. Veins target up to 5 blocks, with 3 placement attempts per chunk. Mining requirement: level 6."
+      "text": "Default deposits: Overworld, Y -64 to 0, in clusters of up to 4 blocks. Mining requirement: level 6. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

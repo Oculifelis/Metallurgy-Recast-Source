@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:shadow_iron_ore",
       "title": "Finding Shadow Iron",
-      "text": "Default deposits: Nether, Y 96 to 32. Veins target up to 7 blocks, with 10 placement attempts per chunk. Mining requirement: level 3."
+      "text": "Default deposits: Nether, Y 96 to 122, in clusters of up to 7 blocks. Mining requirement: level 3. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/midasium/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/midasium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/midasium"
+  },
+  "result": {
+    "tag": "c:molten_midasium",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

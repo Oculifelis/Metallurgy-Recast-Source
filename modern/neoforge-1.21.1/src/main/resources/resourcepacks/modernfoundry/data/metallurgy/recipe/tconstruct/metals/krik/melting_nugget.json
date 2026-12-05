@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/krik/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/krik"
+  },
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

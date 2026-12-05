@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "metallurgy:vulcanite_raw"
+  },
+  "result": {
+    "id": "metallurgy:vulcanite_ingot"
+  },
+  "experience": 1,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:vulcanite_ingot"
+    }
+  ]
+}

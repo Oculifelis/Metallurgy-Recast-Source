@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/celenegil"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/celenegil"
+  },
+  "material": "metallurgy:celenegil",
+  "needed": 9,
+  "value": 1
+}

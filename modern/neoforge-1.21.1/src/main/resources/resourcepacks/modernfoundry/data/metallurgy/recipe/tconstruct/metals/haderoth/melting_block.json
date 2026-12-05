@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/haderoth/melting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/haderoth"
+  },
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 810
+  },
+  "temperature": 1700,
+  "time": 136
+}

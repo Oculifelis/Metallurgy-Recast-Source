@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/orichalcum"
+    }
+  ],
+  "type": "tconstruct:casting_basin",
+  "fluid": {
+    "tag": "c:molten_orichalcum",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/orichalcum"
+  },
+  "cooling_time": 194
+}

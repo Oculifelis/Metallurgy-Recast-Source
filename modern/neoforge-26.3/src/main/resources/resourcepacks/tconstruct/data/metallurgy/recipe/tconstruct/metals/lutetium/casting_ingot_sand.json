@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/lutetium"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_lutetium",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/lutetium"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/single_use/ingot",
+  "cast_consumed": true
+}

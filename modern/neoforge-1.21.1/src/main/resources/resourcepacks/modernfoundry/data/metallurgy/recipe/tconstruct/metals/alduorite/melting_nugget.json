@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/alduorite/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/alduorite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/alduorite"
+  },
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 10
+  },
+  "temperature": 1900,
+  "time": 32
+}

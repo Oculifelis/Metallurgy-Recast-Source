@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/haderoth/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/haderoth"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_haderoth",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/haderoth"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

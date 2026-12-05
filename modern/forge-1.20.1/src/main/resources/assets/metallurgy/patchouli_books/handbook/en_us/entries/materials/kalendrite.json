@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:kalendrite_ore",
       "title": "Finding Kalendrite",
-      "text": "Default deposits: Nether, Y 27 to 120. Veins target up to 5 blocks, with 5 placement attempts per chunk. Mining requirement: level 4."
+      "text": "Default deposits: Nether, Y 27 to 120, in clusters of up to 5 blocks. Mining requirement: level 4. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

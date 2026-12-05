@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:tin_ore",
       "title": "Finding Tin",
-      "text": "Default deposits: Overworld, Y 28 to 50. Veins target up to 8 blocks, with 10 placement attempts per chunk. Mining requirement: level 1."
+      "text": "Default deposits: Overworld, Y -16 to 112, in clusters of up to 10 blocks. Mining requirement: level 1. Large veins of this ore also wind through the stone. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_sanguinite"
+    "#thaumaturge:clusters/sanguinite"
   ],
   "amounts": [
     1

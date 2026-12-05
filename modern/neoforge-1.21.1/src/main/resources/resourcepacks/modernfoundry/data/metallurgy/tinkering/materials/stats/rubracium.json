@@ -1,0 +1,11 @@
+{
+  "stats": {
+    "modernfoundry:handle": {
+      "durability": -0.25
+    },
+    "modernfoundry:binding": {},
+    "modernfoundry:grip": {
+      "durability": -0.25
+    }
+  }
+}

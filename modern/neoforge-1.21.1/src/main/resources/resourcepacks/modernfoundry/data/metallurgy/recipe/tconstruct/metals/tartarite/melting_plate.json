@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/tartarite/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/tartarite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/tartarite"
+  },
+  "result": {
+    "tag": "c:molten_tartarite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

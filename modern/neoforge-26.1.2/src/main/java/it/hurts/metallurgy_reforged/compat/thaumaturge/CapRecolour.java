@@ -20,13 +20,18 @@ import java.util.zip.DeflaterOutputStream;
 public final class CapRecolour {
     public static final List<String> PLAIN = List.of("bronze", "steel", "platinum", "ignatius", "ceruclase", "shadow_steel",
             "sanguinite", "midasium", "etherium", "quicksilver", "kalendrite", "astral_silver", "tartarite", "krik", "amordrine",
-            "desichalkos", "prometheum");
+            "desichalkos", "prometheum", "zinc", "brass", "manganese", "hepatizon", "electrum", "black_steel", "damascus_steel",
+            "rubracium", "celenegil", "carmot", "meutoite", "haderoth",
+            "tin", "deep_iron", "osmium", "shadow_iron", "angmallen", "lutetium", "infuscolium", "vyroxeres", "alduorite",
+            "atlarus", "oureclase", "inolashite", "lemurite");
     /** Crafted inert and charged by infusion, like thaumium; recoloured from Thaumaturge's thaumium cap. */
     public static final List<String> CHARGED = List.of("mithril", "orichalcum", "adamantine");
     /** Metal to the Thaumaturge rod it is recoloured from. */
     public static final Map<String, String> RODS = Map.of("vulcanite", "blaze", "eximite", "obsidian");
     public static final String THAUM = "assets/thaumaturge/textures/";
     public static final String OURS = "assets/metallurgy/textures/";
+    /** Caster's Gauntlet item textures, the sources for our finger caps and circuit inlays. */
+    public static final String GAUNTLET = "assets/casters_gauntlet/textures/item/";
 
     public record Image(int width, int height, int[] argb) {}
 
@@ -114,6 +119,35 @@ public final class CapRecolour {
             put(out, "models/wand_rod_" + rod.getKey() + ".png", thaumaturge.read(THAUM + "models/wand_rod_" + rod.getValue() + ".png"), ramp, null);
         }
         return out;
+    }
+
+    /**
+     * Caster's Gauntlet finger caps (from its iron caps, or its thaumium caps for the charged metals; the inert ones use
+     * the same texture, as Caster's Gauntlet's do) and circuit inlays (from its obsidian inlay), added to {@code out}.
+     */
+    public static void buildGauntlet(Source gauntlet, Source metallurgy, Map<String, byte[]> out) throws IOException {
+        Image plain = gauntlet.read(GAUNTLET + "finger_caps_iron.png"), charged = gauntlet.read(GAUNTLET + "finger_caps_thaumium.png"),
+                inlay = gauntlet.read(GAUNTLET + "magic_circuit_inlay_obsidian.png");
+        for (String metal : PLAIN) {
+            Image ingot = metallurgy.read(OURS + "items/" + metal + "_ingot.png");
+            if (ingot != null) put(out, "item/finger_caps_" + metal + ".png", plain, ingotRamp(ingot), null);
+        }
+        for (String metal : CHARGED) {
+            Image ingot = metallurgy.read(OURS + "items/" + metal + "_ingot.png");
+            if (ingot != null) put(out, "item/finger_caps_" + metal + ".png", charged, ingotRamp(ingot), null);
+        }
+        for (String metal : RODS.keySet()) {
+            Image ingot = metallurgy.read(OURS + "items/" + metal + "_ingot.png");
+            if (ingot != null) put(out, "item/magic_circuit_inlay_" + metal + ".png", inlay, ingotRamp(ingot), null);
+        }
+    }
+
+    /** A metal's gauntlet tint: opaque, halfway between the 4th and 5th of its ingot's 8 tones. */
+    public static int tint(Image ingot) {
+        double[][] ramp = ingotRamp(ingot);
+        int rgb = 0;
+        for (int k = 0; k < 3; k++) rgb = rgb << 8 | (int) Math.rint((ramp[3][k] + ramp[4][k]) / 2);
+        return 0xFF000000 | rgb;
     }
 
     private static boolean put(Map<String, byte[]> out, String path, Image src, double[][] ramp, double[] tones) throws IOException {

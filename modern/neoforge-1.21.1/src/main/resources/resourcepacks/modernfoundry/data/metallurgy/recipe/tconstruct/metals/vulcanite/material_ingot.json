@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/vulcanite/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/vulcanite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/vulcanite"
+  },
+  "material": "metallurgy:vulcanite",
+  "needed": 1,
+  "value": 1
+}

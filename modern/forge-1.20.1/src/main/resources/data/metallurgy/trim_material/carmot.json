@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_carmot",
+  "description": {
+    "color": "#C39C69",
+    "translate": "trim_material.metallurgy.carmot"
+  },
+  "ingredient": "metallurgy:carmot_ingot",
+  "item_model_index": 0.05
+}

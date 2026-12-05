@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/celenegil/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

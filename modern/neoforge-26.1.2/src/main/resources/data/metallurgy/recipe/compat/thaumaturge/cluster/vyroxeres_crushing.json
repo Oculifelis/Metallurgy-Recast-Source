@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_vyroxeres"
+    "#thaumaturge:clusters/vyroxeres"
   ],
   "amounts": [
     1

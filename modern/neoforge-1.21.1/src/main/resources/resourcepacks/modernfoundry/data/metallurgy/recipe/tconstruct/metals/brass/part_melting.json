@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/brass/part_melting",
+  "input": "metallurgy:brass",
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "temperature": 900
+}

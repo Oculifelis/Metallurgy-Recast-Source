@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_alduorite",
+  "ingredient": "#thaumaturge:clusters/alduorite",
   "result": {
     "id": "metallurgy:alduorite_ingot",
     "count": 2

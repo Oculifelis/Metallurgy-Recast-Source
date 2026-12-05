@@ -1,0 +1,15 @@
+{
+  "default": [],
+  "perStat": {
+    "modernfoundry:plating_boots": [],
+    "modernfoundry:plating_leggings": [],
+    "modernfoundry:plating_chestplate": [],
+    "modernfoundry:plating_helmet": [],
+    "modernfoundry:maille": [
+      {
+        "name": "metallurgy:armor_legacy",
+        "level": 1
+      }
+    ]
+  }
+}

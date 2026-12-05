@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spartan_weaponry_unofficial"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "spartanweaponry"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BRI",
+    "RL ",
+    "I H"
+  ],
+  "key": {
+    "B": "minecraft:bow",
+    "R": "minecraft:string",
+    "I": "#c:ingots/midasium",
+    "L": "#minecraft:logs",
+    "H": "spartan_weaponry_unofficial:handle"
+  },
+  "result": {
+    "id": "metallurgy:crossbow_midasium",
+    "count": 1
+  }
+}

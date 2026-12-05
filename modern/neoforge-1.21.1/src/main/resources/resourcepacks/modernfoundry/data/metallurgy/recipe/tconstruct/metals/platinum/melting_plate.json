@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/platinum/melting_plate",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:plates/platinum"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:plates/platinum"
+  },
+  "result": {
+    "tag": "c:molten_platinum",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

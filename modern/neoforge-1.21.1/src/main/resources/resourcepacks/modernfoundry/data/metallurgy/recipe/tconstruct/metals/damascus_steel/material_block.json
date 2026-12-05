@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/damascus_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/damascus_steel"
+  },
+  "material": "metallurgy:damascus_steel",
+  "needed": 1,
+  "value": 9
+}

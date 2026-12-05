@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/angmallen/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/angmallen",
+    "amount": 90
+  },
+  "output": "metallurgy:angmallen",
+  "temperature": 1100
+}

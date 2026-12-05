@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/deep_iron/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/deep_iron"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/deep_iron"
+  },
+  "result": {
+    "tag": "c:molten_deep_iron",
+    "amount": 10
+  },
+  "temperature": 900,
+  "time": 32
+}

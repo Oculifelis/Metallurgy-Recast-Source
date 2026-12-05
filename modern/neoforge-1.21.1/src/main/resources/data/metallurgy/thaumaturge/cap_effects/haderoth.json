@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "explode",
+      "power": 2
+    }
+  ]
+}

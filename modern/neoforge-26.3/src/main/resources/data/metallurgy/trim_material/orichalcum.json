@@ -1,0 +1,7 @@
+{
+  "description": {
+    "color": "#9ABC51",
+    "translate": "trim_material.metallurgy.orichalcum"
+  },
+  "palette_id": "metallurgy:trim/orichalcum"
+}

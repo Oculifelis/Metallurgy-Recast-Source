@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "metallurgy:ore_alduorite",
+    "metallurgy:ore_shadow_iron",
+    "metallurgy:ore_shadow_iron_soul"
+  ]
+}

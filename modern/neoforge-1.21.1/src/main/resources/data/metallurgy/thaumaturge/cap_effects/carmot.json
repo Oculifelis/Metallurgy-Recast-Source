@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "recast",
+      "chance": 0.2,
+      "delay_ticks": 10
+    }
+  ]
+}

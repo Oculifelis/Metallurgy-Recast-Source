@@ -1,0 +1,38 @@
+{
+  "feature": "metallurgy:ore_sanguinite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 20
+        },
+        "max_inclusive": {
+          "absolute": 100
+        }
+      }
+    },
+    {
+      "type": "metallurgy:near_fortress"
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/sanguinite"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "sanguinite"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

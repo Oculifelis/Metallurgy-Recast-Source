@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/brass/casting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/brass"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_brass",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/brass"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/ingot"
+  }
+}

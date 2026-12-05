@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/alduorite/casting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/alduorite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_alduorite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/alduorite"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/ingot"
+  }
+}

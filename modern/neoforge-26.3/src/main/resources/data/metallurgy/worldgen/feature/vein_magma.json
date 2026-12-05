@@ -1,0 +1,22 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "ores": [
+    "metallurgy:ignatius_ore",
+    "metallurgy:vulcanite_ore"
+  ],
+  "filler": [
+    {
+      "block": "minecraft:basalt",
+      "weight": 4
+    },
+    {
+      "block": "minecraft:magma_block",
+      "weight": 1
+    }
+  ],
+  "min_y": 10,
+  "max_y": 40,
+  "rarity": "uncommon",
+  "replace": "metallurgy:vein_replaceables/nether",
+  "dimension": "minecraft:the_nether"
+}

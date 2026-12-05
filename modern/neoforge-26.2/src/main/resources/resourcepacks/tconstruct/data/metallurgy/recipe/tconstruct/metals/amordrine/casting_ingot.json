@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/amordrine"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_amordrine",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/amordrine"
+  },
+  "cooling_time": 65,
+  "cast": "#tconstruct:casts/multi_use/ingot"
+}

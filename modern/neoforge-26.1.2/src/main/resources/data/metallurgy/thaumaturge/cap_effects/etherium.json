@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "potion_target",
+      "effect": "minecraft:levitation",
+      "seconds": 1,
+      "amplifier": 0
+    }
+  ]
+}

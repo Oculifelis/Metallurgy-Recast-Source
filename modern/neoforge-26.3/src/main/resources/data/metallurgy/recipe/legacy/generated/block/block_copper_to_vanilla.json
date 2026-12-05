@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "metallurgy:copper_block",
+  "result": {
+    "id": "minecraft:copper_block",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:copper_block"
+    }
+  ]
+}

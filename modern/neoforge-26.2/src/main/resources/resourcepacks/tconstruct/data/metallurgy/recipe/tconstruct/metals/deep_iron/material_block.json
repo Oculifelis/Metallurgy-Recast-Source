@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/deep_iron"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:storage_blocks/deep_iron",
+  "material": "metallurgy:deep_iron",
+  "needed": 1,
+  "value": 9
+}

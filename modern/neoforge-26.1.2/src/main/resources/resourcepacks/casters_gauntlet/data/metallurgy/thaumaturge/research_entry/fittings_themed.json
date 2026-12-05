@@ -1,0 +1,47 @@
+{
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.metallurgy.fittings_themed.title",
+  "parents": [
+    "casters_gauntlet:fittings_gold",
+    "metallurgy:caps_themed"
+  ],
+  "column": 4,
+  "row": 3,
+  "icons": [
+    "metallurgy:finger_caps_ignatius"
+  ],
+  "stages": [
+    {
+      "text": "research.metallurgy.fittings_themed.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.metallurgy.fittings_themed.stage_0",
+      "recipes": [
+        "metallurgy:compat/casters_gauntlet/finger_caps/ignatius",
+        "metallurgy:compat/casters_gauntlet/finger_caps/ceruclase",
+        "metallurgy:compat/casters_gauntlet/finger_caps/shadow_steel",
+        "metallurgy:compat/casters_gauntlet/finger_caps/sanguinite",
+        "metallurgy:compat/casters_gauntlet/finger_caps/midasium",
+        "metallurgy:compat/casters_gauntlet/finger_caps/etherium"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    }
+  ],
+  "complexity": 2
+}

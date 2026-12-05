@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_astral_silver"
+    "#thaumaturge:clusters/astral_silver"
   ],
   "amounts": [
     1

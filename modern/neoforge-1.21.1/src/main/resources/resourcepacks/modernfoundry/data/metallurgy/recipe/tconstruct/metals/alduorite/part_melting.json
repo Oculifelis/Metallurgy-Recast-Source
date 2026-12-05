@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_melting",
+  "id": "metallurgy:tconstruct/metals/alduorite/part_melting",
+  "input": "metallurgy:alduorite",
+  "result": {
+    "tag": "c:molten_alduorite",
+    "amount": 90
+  },
+  "temperature": 1900
+}

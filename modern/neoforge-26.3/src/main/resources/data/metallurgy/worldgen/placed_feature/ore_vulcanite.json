@@ -1,0 +1,35 @@
+{
+  "feature": "metallurgy:ore_vulcanite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 7
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 22
+        },
+        "max_inclusive": {
+          "absolute": 40
+        }
+      }
+    },
+    {
+      "type": "metallurgy:biome_tag",
+      "tag": "metallurgy:has_ore/vulcanite"
+    },
+    {
+      "type": "metallurgy:legacy_config",
+      "metal": "vulcanite"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

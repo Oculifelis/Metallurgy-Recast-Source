@@ -1,0 +1,10 @@
+{
+  "effects": [
+    {
+      "type": "power_distance",
+      "per_blocks": 4,
+      "step": 0.1,
+      "max": 2.0
+    }
+  ]
+}

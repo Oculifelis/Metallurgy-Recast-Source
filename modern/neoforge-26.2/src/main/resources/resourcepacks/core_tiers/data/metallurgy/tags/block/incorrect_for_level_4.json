@@ -2,9 +2,12 @@
   "replace": false,
   "values": [
     "metallurgy:adamantine_ore",
+    "metallurgy:deepslate_adamantine_ore",
     "metallurgy:alduorite_ore",
     "metallurgy:atlarus_ore",
+    "metallurgy:deepslate_atlarus_ore",
     "metallurgy:carmot_ore",
+    "metallurgy:deepslate_carmot_ore",
     "metallurgy:lemurite_ore",
     "metallurgy:lutetium_ore",
     "metallurgy:meutoite_ore",

@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/atlarus/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/atlarus"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/atlarus"
+  },
+  "result": {
+    "tag": "c:molten_atlarus",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

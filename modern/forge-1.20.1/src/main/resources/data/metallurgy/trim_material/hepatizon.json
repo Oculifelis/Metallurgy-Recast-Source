@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_hepatizon",
+  "description": {
+    "color": "#D54B72",
+    "translate": "trim_material.metallurgy.hepatizon"
+  },
+  "ingredient": "metallurgy:hepatizon_ingot",
+  "item_model_index": 0.05
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/ceruclase"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:storage_blocks/ceruclase",
+  "material": "metallurgy:ceruclase",
+  "needed": 1,
+  "value": 9
+}

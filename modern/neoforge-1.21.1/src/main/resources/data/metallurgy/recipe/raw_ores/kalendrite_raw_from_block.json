@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:kalendrite_raw_block"
+    }
+  ],
+  "result": {
+    "id": "metallurgy:kalendrite_raw",
+    "count": 9
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:kalendrite_ore"
+    }
+  ]
+}

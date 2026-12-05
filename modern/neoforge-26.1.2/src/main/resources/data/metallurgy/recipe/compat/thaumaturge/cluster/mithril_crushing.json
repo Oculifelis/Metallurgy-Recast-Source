@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_mithril"
+    "#thaumaturge:clusters/mithril"
   ],
   "amounts": [
     1

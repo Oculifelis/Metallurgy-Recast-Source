@@ -25,6 +25,13 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "spartanweaponry"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:item_exists",
+        "item": "spartanweaponry:steel_longsword_shadow"
+      }
     }
   ]
 }

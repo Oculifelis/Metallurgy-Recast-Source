@@ -2,7 +2,7 @@
   "type": "metallurgy:processing",
   "kind": "crusher",
   "ingredients": [
-    "metallurgy:cluster_meutoite"
+    "#thaumaturge:clusters/meutoite"
   ],
   "amounts": [
     1

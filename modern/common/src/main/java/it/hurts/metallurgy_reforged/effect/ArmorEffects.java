@@ -118,6 +118,12 @@ public final class ArmorEffects {
     }
     /** Entities that wore Metallurgy armour on their last tick. */
     private static final Set<LivingEntity> ARMORED=Collections.synchronizedSet(Collections.newSetFromMap(new WeakHashMap<>()));
+    /** The End has no skylight on 1.20.1/1.21.1, so canSeeSky is always false there; check the height map instead, as the original did. */
+    private static boolean openSky(Level level,BlockPos pos) {
+        if(level.canSeeSky(pos)) return true;
+        return level.dimension()==Level.END && pos.getY()>=level.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING,pos.getX(),pos.getZ());
+    }
+
     public static void tick(LivingEntity entity) {
         if(!(entity.level() instanceof net.minecraft.server.level.ServerLevel level)) return;
         // Every effect in this pass needs Metallurgy armour, so mobs without any skip it. One
@@ -160,7 +166,7 @@ public final class ArmorEffects {
             if(entity.getDeltaMovement().y<0) entity.setDeltaMovement(entity.getDeltaMovement().add(0,-0.025*count,0));
         } else VersionBridge.removeAttribute(entity,"swim_speed","deep_iron_swim");
         count=level(entity,"astral_silver");
-        if(count>0 && entity.tickCount%80==0 && level.canSeeSky(BlockPos.containing(entity.getEyePosition())) && (level.dimension()==Level.END || !VersionBridge.day(entity)&&level.dimensionType().hasSkyLight())) {
+        if(count>0 && entity.tickCount%80==0 && openSky(level,BlockPos.containing(entity.getEyePosition())) && (level.dimension()==Level.END || !VersionBridge.day(entity)&&level.dimensionType().hasSkyLight())) {
             VersionBridge.buff(entity,"night_vision",300,0);
             if(count>1) VersionBridge.buff(entity,"speed",100,count-2);
         }
@@ -206,7 +212,7 @@ public final class ArmorEffects {
                 if(!level.hasChunkAt(pos)) continue;
                 String id=VersionBridge.blockId(level.getBlockState(pos));
                 if(!id.startsWith("metallurgy:") || !id.endsWith("_ore")) continue;
-                var material=Materials.BY_NAME.get(id.substring(11,id.length()-4));
+                var material=Materials.BY_NAME.get(Materials.oreMetal(id));
                 if(material!=null && material.oreLevel()>3 && (nearest==null || pos.distSqr(origin)<nearest.distSqr(origin))) nearest=pos.immutable();
             }
             if(nearest!=null) VersionBridge.privateSound(player,nearest.getCenter(),"block.note_block.bell",0.75F,1);

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/shadow_iron"
+    }
+  ],
+  "type": "tconstruct:casting_table",
+  "fluid": {
+    "tag": "c:molten_shadow_iron",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/shadow_iron"
+  },
+  "cooling_time": 20,
+  "cast": "#tconstruct:casts/single_use/nugget",
+  "cast_consumed": true
+}

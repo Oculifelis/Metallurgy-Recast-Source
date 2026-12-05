@@ -13,7 +13,7 @@
   "category": "misc",
   "cookingtime": 100,
   "experience": 1.0,
-  "ingredient": "metallurgy:cluster_astral_silver",
+  "ingredient": "#thaumaturge:clusters/astral_silver",
   "result": {
     "id": "metallurgy:astral_silver_ingot",
     "count": 2

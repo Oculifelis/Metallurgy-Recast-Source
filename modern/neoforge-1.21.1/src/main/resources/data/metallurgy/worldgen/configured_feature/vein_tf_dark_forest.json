@@ -1,0 +1,25 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "config": {
+    "ores": [
+      "metallurgy:shadow_iron_ore",
+      "metallurgy:infuscolium_ore"
+    ],
+    "deepslate_ores": [
+      "metallurgy:shadow_iron_ore",
+      "metallurgy:deepslate_infuscolium_ore"
+    ],
+    "filler": [
+      {
+        "block": "minecraft:deepslate",
+        "weight": 1
+      }
+    ],
+    "min_y": -32,
+    "max_y": 0,
+    "rarity": "uncommon",
+    "replace": "metallurgy:vein_replaceables/overworld",
+    "biomes": "metallurgy:vein_biomes/tf_dark_forest",
+    "dimension": "twilightforest:twilight_forest"
+  }
+}

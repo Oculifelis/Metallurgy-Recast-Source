@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/krik",
+  "inputs": [
+    {
+      "tag": "c:molten_lutetium",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_osmium",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 180
+  },
+  "temperature": 1000
+}

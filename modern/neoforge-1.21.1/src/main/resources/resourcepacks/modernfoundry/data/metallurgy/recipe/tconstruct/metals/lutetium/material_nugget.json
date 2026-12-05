@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/lutetium/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/lutetium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/lutetium"
+  },
+  "material": "metallurgy:lutetium",
+  "needed": 9,
+  "value": 1
+}

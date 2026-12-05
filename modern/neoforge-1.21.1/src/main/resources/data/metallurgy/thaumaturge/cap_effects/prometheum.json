@@ -1,0 +1,8 @@
+{
+  "effects": [
+    {
+      "type": "repair_armor",
+      "amount": 1
+    }
+  ]
+}

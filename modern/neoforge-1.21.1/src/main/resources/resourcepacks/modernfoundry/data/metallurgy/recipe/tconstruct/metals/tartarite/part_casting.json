@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/tartarite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/tartarite",
+    "amount": 90
+  },
+  "output": "metallurgy:tartarite",
+  "temperature": 1900
+}

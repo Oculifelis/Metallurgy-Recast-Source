@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/infuscolium/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/infuscolium"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_infuscolium",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/infuscolium"
+  },
+  "cooling_time": 194
+}

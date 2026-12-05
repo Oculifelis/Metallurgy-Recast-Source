@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "cost",
+      "multiplier": 0.85,
+      "when": "still"
+    }
+  ]
+}

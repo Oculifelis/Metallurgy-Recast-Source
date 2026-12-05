@@ -33,7 +33,7 @@ import org.slf4j.Logger;
 
 /**
  * A hidden built-in resource pack holding the wand cap and rod textures {@link CapRecolour} makes from the installed
- * Thaumaturge jar. Nothing is made until the game first asks for one of them; then all 52 files are made once (a few
+ * Thaumaturge jar, and the cap and rod item models. Nothing is made until the game first asks for one of them; then all 52 files are made once (a few
  * milliseconds) and kept for the session. It sits at the bottom so resource packs can still replace them.
  */
 @EventBusSubscriber(modid = "metallurgy", bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
@@ -41,6 +41,9 @@ public final class CapArtPack extends AbstractPackResources {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String TEXTURES = "textures/";
     private static @Nullable Map<String, byte[]> files;
+    /** Cap and rod item models, kept out of the main assets so packs without Thaumaturge never load them. */
+    private static final String[] MODELS = {"resourcepacks", "thaumaturge", "assets", "metallurgy", "models", "item"};
+    private static @Nullable Map<String, byte[]> models;
 
     private CapArtPack(PackLocationInfo location) {
         super(location);
@@ -85,6 +88,22 @@ public final class CapArtPack extends AbstractPackResources {
         return files;
     }
 
+    /** The cap and rod item models, keyed by paths like "models/item/x.json". */
+    private static synchronized Map<String, byte[]> models() {
+        if (models == null) {
+            Map<String, byte[]> found = new java.util.LinkedHashMap<>();
+            Path dir = ModList.get().getModFileById("metallurgy").getFile().findResource(MODELS);
+            try (var list = Files.list(dir)) {
+                for (Path file : (Iterable<Path>) list::iterator)
+                    if (file.getFileName().toString().endsWith(".json")) found.put("models/item/" + file.getFileName(), Files.readAllBytes(file));
+            } catch (IOException | RuntimeException e) {
+                LOGGER.warn("Could not read the wand cap models", e);
+            }
+            models = found;
+        }
+        return models;
+    }
+
     private static CapRecolour.@Nullable Image read(Path path) {
         if (!Files.exists(path)) return null;
         try (InputStream in = Files.newInputStream(path); NativeImage image = NativeImage.read(NativeImage.Format.RGBA, in)) {
@@ -113,14 +132,21 @@ public final class CapArtPack extends AbstractPackResources {
 
     @Override
     public @Nullable IoSupplier<InputStream> getResource(PackType type, ResourceLocation id) {
-        String path = type == PackType.CLIENT_RESOURCES ? texture(id) : null;
-        byte[] bytes = path != null ? files().get(path) : null;
+        if (type != PackType.CLIENT_RESOURCES || !id.getNamespace().equals("metallurgy")) return null;
+        String path = texture(id);
+        byte[] bytes = path != null ? files().get(path) : models().get(id.getPath());
         return bytes != null ? () -> new ByteArrayInputStream(bytes) : null;
     }
 
     @Override
     public void listResources(PackType type, String namespace, String directory, PackResources.ResourceOutput output) {
-        if (type != PackType.CLIENT_RESOURCES || !namespace.equals("metallurgy") || !(directory + "/").startsWith(TEXTURES)) return;
+        if (type != PackType.CLIENT_RESOURCES || !namespace.equals("metallurgy")) return;
+        if (!(directory + "/").startsWith(TEXTURES)) {
+            models().forEach((path, bytes) -> {
+                if (path.startsWith(directory + "/")) output.accept(ResourceLocation.fromNamespaceAndPath("metallurgy", path), () -> new ByteArrayInputStream(bytes));
+            });
+            return;
+        }
         String prefix = directory.length() > TEXTURES.length() ? directory.substring(TEXTURES.length()) + "/" : "";
         files().forEach((path, bytes) -> {
             if (path.startsWith(prefix)) output.accept(ResourceLocation.fromNamespaceAndPath("metallurgy", TEXTURES + path), () -> new ByteArrayInputStream(bytes));

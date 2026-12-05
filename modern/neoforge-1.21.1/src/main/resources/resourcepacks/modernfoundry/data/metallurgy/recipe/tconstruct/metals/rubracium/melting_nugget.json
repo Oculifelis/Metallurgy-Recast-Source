@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/rubracium/melting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/rubracium"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/rubracium"
+  },
+  "result": {
+    "tag": "c:molten_rubracium",
+    "amount": 10
+  },
+  "temperature": 1300,
+  "time": 32
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:dusts/carmot"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": "#c:dusts/carmot",
+  "result": {
+    "tag": "c:molten_carmot",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

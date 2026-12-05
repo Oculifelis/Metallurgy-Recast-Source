@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/meutoite/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/meutoite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_meutoite",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/meutoite"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

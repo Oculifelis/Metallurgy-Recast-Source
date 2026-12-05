@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/black_steel/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/black_steel"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/black_steel"
+  },
+  "material": "metallurgy:black_steel",
+  "needed": 9,
+  "value": 1
+}

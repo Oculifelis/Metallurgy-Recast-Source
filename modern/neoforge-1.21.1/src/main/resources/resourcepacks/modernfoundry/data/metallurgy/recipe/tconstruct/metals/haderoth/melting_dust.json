@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/haderoth/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/haderoth"
+  },
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

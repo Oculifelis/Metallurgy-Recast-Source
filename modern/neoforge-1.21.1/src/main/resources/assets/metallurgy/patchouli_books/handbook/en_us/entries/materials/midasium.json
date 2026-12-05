@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:midasium_ore",
       "title": "Finding Midasium",
-      "text": "Default deposits: Nether, Y 32 to 127. Veins target up to 6 blocks, with 7 placement attempts per chunk. Mining requirement: level 4."
+      "text": "Default deposits: Nether, Y 32 to 120, in clusters of up to 6 blocks. Mining requirement: level 4. Datapacks can change where it spawns."
     },
     {
       "type": "patchouli:text",

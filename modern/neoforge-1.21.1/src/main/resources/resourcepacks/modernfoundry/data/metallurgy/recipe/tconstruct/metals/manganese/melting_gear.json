@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/manganese/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/manganese"
+  },
+  "result": {
+    "tag": "c:molten_manganese",
+    "amount": 360
+  },
+  "temperature": 1100,
+  "time": 104
+}

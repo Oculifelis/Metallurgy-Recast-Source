@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/meutoite/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/meutoite",
+    "amount": 90
+  },
+  "output": "metallurgy:meutoite",
+  "temperature": 1700
+}

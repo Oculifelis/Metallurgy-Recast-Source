@@ -79,6 +79,106 @@
     {
       "id": "metallurgy:wand_cap_prometheum",
       "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_tin",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_deep_iron",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_osmium",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_shadow_iron",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_zinc",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_brass",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_manganese",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_hepatizon",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_electrum",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_black_steel",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_damascus_steel",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_angmallen",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_rubracium",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_celenegil",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_carmot",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_meutoite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_haderoth",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_lutetium",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_infuscolium",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_vyroxeres",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_alduorite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_atlarus",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_oureclase",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_inolashite",
+      "required": false
+    },
+    {
+      "id": "metallurgy:wand_cap_lemurite",
+      "required": false
     }
   ]
 }

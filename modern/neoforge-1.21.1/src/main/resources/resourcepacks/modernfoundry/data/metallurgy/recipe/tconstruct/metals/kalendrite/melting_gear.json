@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/kalendrite/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/kalendrite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/kalendrite"
+  },
+  "result": {
+    "tag": "c:molten_kalendrite",
+    "amount": 360
+  },
+  "temperature": 1500,
+  "time": 104
+}

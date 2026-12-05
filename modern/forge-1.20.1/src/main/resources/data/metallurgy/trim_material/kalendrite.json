@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_kalendrite",
+  "description": {
+    "color": "#E381EA",
+    "translate": "trim_material.metallurgy.kalendrite"
+  },
+  "ingredient": "metallurgy:kalendrite_ingot",
+  "item_model_index": 0.05
+}

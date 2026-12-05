@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/platinum/casting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/platinum"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_platinum",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/platinum"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/ingot"
+  }
+}

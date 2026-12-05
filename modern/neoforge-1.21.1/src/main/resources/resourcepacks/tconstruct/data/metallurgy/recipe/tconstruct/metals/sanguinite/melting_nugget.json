@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/sanguinite"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:nuggets/sanguinite"
+  },
+  "result": {
+    "tag": "c:molten_sanguinite",
+    "amount": 10
+  },
+  "temperature": 1700,
+  "time": 32
+}

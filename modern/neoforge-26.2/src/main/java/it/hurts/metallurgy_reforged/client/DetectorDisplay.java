@@ -48,7 +48,7 @@ public final class DetectorDisplay {
             boolean added=false;
             for(int i=0;i<metals.size();i++) {
                 String metal=metals.get(i);
-                if(id.equals("metallurgy:"+metal+"_ore") || VersionBridge.itemTag(new ItemStack(state.getBlock()),"ores/"+metal)) {
+                if(Materials.isOre(id,metal) || VersionBridge.itemTag(new ItemStack(state.getBlock()),"ores/"+metal)) {
                     lights[i]=true;if(!added) {found.add(new Ore(pos.immutable(),Materials.BY_NAME.get(metal).color()));added=true;}
                 }
             }

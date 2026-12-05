@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_eximite",
+  "description": {
+    "color": "#58B396",
+    "translate": "trim_material.metallurgy.eximite"
+  },
+  "ingredient": "metallurgy:eximite_ingot",
+  "item_model_index": 0.05
+}

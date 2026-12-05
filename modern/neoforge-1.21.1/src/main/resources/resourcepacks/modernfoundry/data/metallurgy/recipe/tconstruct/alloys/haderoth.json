@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/haderoth",
+  "inputs": [
+    {
+      "tag": "c:molten_mithril",
+      "amount": 90
+    },
+    {
+      "tag": "c:molten_rubracium",
+      "amount": 180
+    }
+  ],
+  "result": {
+    "tag": "c:molten_haderoth",
+    "amount": 270
+  },
+  "temperature": 1000
+}

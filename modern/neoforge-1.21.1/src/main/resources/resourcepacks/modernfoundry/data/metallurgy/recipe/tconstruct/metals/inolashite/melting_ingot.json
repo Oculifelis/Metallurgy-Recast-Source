@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/inolashite/melting_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/inolashite"
+  },
+  "result": {
+    "tag": "c:molten_inolashite",
+    "amount": 90
+  },
+  "temperature": 1900,
+  "time": 65
+}

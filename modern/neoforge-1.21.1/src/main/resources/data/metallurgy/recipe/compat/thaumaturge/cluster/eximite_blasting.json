@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "ingredient": {
-    "item": "metallurgy:cluster_eximite"
+    "tag": "thaumaturge:clusters/eximite"
   },
   "result": {
     "id": "metallurgy:eximite_ingot",

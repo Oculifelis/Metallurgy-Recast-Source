@@ -1,0 +1,31 @@
+{
+  "color": "FF6A3359",
+  "fallbacks": [
+    "metal"
+  ],
+  "generator": {
+    "supported_stats": [
+      "modernfoundry:head",
+      "modernfoundry:handle",
+      "modernfoundry:binding",
+      "modernfoundry:limb",
+      "modernfoundry:grip",
+      "modernfoundry:repair_kit"
+    ],
+    "transformer": {
+      "type": "modernfoundry:recolor_sprite",
+      "color_mapping": {
+        "type": "modernfoundry:grey_to_color",
+        "palette": {
+          "000": "FF000000",
+          "063": "FF1A0D16",
+          "102": "FF2A1424",
+          "140": "FF401F35",
+          "178": "FF552947",
+          "216": "FF6A3359",
+          "255": "FF84406F"
+        }
+      }
+    }
+  }
+}

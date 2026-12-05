@@ -4,7 +4,7 @@ license="GPL-3.0-only"
 issueTrackerURL="https://github.com/Oculifelis/Metallurgy-Recast-Source/issues"
 [[mods]]
 modId="metallurgy"
-version="1.4.9"
+version="1.4.13"
 displayName="Metallurgy: Recast"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast"
 logoFile="metallurgy_logo.png"
@@ -39,12 +39,22 @@ side="BOTH"
 [[mixins]]
 config="metallurgy.mixins.json"
 
+[[mixins]]
+config="metallurgy.tconstruct.mixins.json"
+
 [[dependencies.metallurgy]]
 modId="jei"
 type="optional"
 versionRange="[19.64.0.455,20)"
 ordering="AFTER"
 side="CLIENT"
+
+[[dependencies.metallurgy]]
+modId="tconstruct"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
 
 [[dependencies.metallurgy]]
 modId="thaumaturge"

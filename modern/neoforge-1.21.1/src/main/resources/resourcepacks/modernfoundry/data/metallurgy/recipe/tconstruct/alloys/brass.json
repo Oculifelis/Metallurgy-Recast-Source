@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:alloy",
+  "id": "metallurgy:tconstruct/alloys/brass",
+  "inputs": [
+    {
+      "tag": "c:molten_copper",
+      "amount": 270
+    },
+    {
+      "tag": "c:molten_zinc",
+      "amount": 90
+    }
+  ],
+  "result": {
+    "tag": "c:molten_brass",
+    "amount": 360
+  },
+  "temperature": 1000
+}

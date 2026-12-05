@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/vyroxeres"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/vyroxeres"
+  },
+  "result": {
+    "tag": "c:molten_vyroxeres",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/alduorite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": "#c:nuggets/alduorite",
+  "material": "metallurgy:alduorite",
+  "needed": 9,
+  "value": 1
+}

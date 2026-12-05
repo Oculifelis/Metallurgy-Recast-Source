@@ -1,0 +1,21 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/damascus_steel/casting_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/damascus_steel"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_damascus_steel",
+    "amount": 10
+  },
+  "result": {
+    "tag": "c:nuggets/damascus_steel"
+  },
+  "cooling_time": 20,
+  "cast": {
+    "tag": "modernfoundry:casts/multi_use/nugget"
+  }
+}

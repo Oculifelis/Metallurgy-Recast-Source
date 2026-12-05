@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/astral_silver"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/astral_silver"
+  },
+  "material": "metallurgy:astral_silver",
+  "needed": 1,
+  "value": 9
+}

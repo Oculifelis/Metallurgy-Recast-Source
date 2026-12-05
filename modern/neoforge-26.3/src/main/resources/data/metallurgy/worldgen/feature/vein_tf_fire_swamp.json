@@ -1,0 +1,19 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "ores": [
+    "metallurgy:ignatius_ore",
+    "metallurgy:vulcanite_ore"
+  ],
+  "filler": [
+    {
+      "block": "minecraft:basalt",
+      "weight": 1
+    }
+  ],
+  "min_y": -32,
+  "max_y": 0,
+  "rarity": "uncommon",
+  "replace": "metallurgy:vein_replaceables/overworld",
+  "biomes": "metallurgy:vein_biomes/tf_fire_swamp",
+  "dimension": "twilightforest:twilight_forest"
+}

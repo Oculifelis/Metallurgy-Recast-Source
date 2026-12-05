@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/haderoth/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/haderoth"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/haderoth"
+  },
+  "material": "metallurgy:haderoth",
+  "needed": 1,
+  "value": 9
+}

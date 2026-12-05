@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "metallurgy:silver_raw_block"
+    }
+  ],
+  "result": {
+    "item": "metallurgy:silver_raw",
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:silver_ore"
+    }
+  ]
+}

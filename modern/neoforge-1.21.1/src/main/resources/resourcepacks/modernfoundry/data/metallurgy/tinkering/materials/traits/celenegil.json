@@ -1,0 +1,64 @@
+{
+  "default": [],
+  "perStat": {
+    "modernfoundry:head": [],
+    "modernfoundry:handle": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:binding": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:limb": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:grip": [
+      {
+        "name": "metallurgy:legacy_parts",
+        "level": 1
+      }
+    ],
+    "modernfoundry:plating_boots": [
+      {
+        "name": "metallurgy:armor_resistance",
+        "level": 1
+      }
+    ],
+    "modernfoundry:plating_leggings": [
+      {
+        "name": "metallurgy:armor_resistance",
+        "level": 1
+      }
+    ],
+    "modernfoundry:plating_chestplate": [
+      {
+        "name": "metallurgy:armor_resistance",
+        "level": 1
+      }
+    ],
+    "modernfoundry:plating_helmet": [
+      {
+        "name": "metallurgy:armor_resistance",
+        "level": 1
+      }
+    ],
+    "modernfoundry:maille": [
+      {
+        "name": "metallurgy:armor_resistance",
+        "level": 1
+      },
+      {
+        "name": "metallurgy:armor_legacy",
+        "level": 1
+      }
+    ]
+  }
+}

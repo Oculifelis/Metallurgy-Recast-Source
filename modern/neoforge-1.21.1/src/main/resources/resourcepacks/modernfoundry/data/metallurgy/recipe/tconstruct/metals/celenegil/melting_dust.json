@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/celenegil/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/celenegil"
+  },
+  "result": {
+    "tag": "c:molten_celenegil",
+    "amount": 90
+  },
+  "temperature": 1500,
+  "time": 65
+}

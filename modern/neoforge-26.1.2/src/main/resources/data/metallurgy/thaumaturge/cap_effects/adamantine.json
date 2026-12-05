@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "type": "echo",
+      "delay_ticks": 20,
+      "fraction": 0.5
+    }
+  ]
+}

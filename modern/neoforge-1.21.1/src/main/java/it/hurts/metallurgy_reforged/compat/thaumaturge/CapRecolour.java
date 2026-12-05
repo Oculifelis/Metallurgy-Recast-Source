@@ -20,7 +20,10 @@ import java.util.zip.DeflaterOutputStream;
 public final class CapRecolour {
     public static final List<String> PLAIN = List.of("bronze", "steel", "platinum", "ignatius", "ceruclase", "shadow_steel",
             "sanguinite", "midasium", "etherium", "quicksilver", "kalendrite", "astral_silver", "tartarite", "krik", "amordrine",
-            "desichalkos", "prometheum");
+            "desichalkos", "prometheum", "zinc", "brass", "manganese", "hepatizon", "electrum", "black_steel", "damascus_steel",
+            "rubracium", "celenegil", "carmot", "meutoite", "haderoth",
+            "tin", "deep_iron", "osmium", "shadow_iron", "angmallen", "lutetium", "infuscolium", "vyroxeres", "alduorite",
+            "atlarus", "oureclase", "inolashite", "lemurite");
     /** Crafted inert and charged by infusion, like thaumium; recoloured from Thaumaturge's thaumium cap. */
     public static final List<String> CHARGED = List.of("mithril", "orichalcum", "adamantine");
     /** Metal to the Thaumaturge rod it is recoloured from. */

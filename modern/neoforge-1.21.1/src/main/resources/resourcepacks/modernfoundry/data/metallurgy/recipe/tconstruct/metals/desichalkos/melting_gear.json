@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/desichalkos/melting_gear",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:gears/desichalkos"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:gears/desichalkos"
+  },
+  "result": {
+    "tag": "c:molten_desichalkos",
+    "amount": 360
+  },
+  "temperature": 1700,
+  "time": 104
+}

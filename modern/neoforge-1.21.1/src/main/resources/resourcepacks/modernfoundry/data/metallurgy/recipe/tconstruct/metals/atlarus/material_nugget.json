@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/atlarus/material_nugget",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:nuggets/atlarus"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:nuggets/atlarus"
+  },
+  "material": "metallurgy:atlarus",
+  "needed": 9,
+  "value": 1
+}

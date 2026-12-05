@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/oureclase/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/oureclase"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/oureclase"
+  },
+  "material": "metallurgy:oureclase",
+  "needed": 1,
+  "value": 9
+}

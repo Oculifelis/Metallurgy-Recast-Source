@@ -1,0 +1,19 @@
+{
+  "type": "modernfoundry:melting",
+  "id": "metallurgy:tconstruct/metals/krik/melting_dust",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:dusts/krik"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:dusts/krik"
+  },
+  "result": {
+    "tag": "c:molten_krik",
+    "amount": 90
+  },
+  "temperature": 1700,
+  "time": 65
+}

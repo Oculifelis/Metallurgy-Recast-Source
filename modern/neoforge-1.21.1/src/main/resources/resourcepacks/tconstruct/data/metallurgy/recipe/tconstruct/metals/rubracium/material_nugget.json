@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:nuggets/rubracium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/rubracium"
+  },
+  "material": "metallurgy:rubracium",
+  "needed": 9,
+  "value": 1
+}

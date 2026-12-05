@@ -1,0 +1,9 @@
+{
+  "asset_name": "metallurgy_celenegil",
+  "description": {
+    "color": "#89EC87",
+    "translate": "trim_material.metallurgy.celenegil"
+  },
+  "ingredient": "metallurgy:celenegil_ingot",
+  "item_model_index": 0.05
+}

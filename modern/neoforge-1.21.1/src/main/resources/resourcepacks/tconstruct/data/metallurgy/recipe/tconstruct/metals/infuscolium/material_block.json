@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:storage_blocks/infuscolium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/infuscolium"
+  },
+  "material": "metallurgy:infuscolium",
+  "needed": 1,
+  "value": 9
+}

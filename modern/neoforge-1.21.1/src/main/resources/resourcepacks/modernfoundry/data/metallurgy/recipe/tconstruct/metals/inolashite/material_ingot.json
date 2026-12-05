@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/inolashite/material_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/inolashite"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:ingots/inolashite"
+  },
+  "material": "metallurgy:inolashite",
+  "needed": 1,
+  "value": 1
+}

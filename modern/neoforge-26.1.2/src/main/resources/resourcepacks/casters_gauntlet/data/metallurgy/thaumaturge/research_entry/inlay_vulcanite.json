@@ -1,0 +1,46 @@
+{
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.metallurgy.inlay_vulcanite.title",
+  "parents": [
+    "casters_gauntlet:inlay_blaze",
+    "metallurgy:rod_vulcanite"
+  ],
+  "column": -5,
+  "row": 3,
+  "icons": [
+    "metallurgy:magic_circuit_inlay_vulcanite"
+  ],
+  "stages": [
+    {
+      "text": "research.metallurgy.inlay_vulcanite.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.metallurgy.inlay_vulcanite.stage_0",
+      "recipes": [
+        "metallurgy:compat/casters_gauntlet/magic_circuit_inlay/vulcanite"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

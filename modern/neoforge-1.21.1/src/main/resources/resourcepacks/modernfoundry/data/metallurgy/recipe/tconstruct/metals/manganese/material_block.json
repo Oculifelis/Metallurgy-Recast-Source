@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/manganese/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/manganese"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/manganese"
+  },
+  "material": "metallurgy:manganese",
+  "needed": 1,
+  "value": 9
+}

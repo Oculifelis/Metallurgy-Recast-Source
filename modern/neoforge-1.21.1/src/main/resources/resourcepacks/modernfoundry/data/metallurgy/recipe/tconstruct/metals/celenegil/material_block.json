@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "metallurgy:tconstruct/metals/celenegil/material_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/celenegil"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:storage_blocks/celenegil"
+  },
+  "material": "metallurgy:celenegil",
+  "needed": 1,
+  "value": 9
+}

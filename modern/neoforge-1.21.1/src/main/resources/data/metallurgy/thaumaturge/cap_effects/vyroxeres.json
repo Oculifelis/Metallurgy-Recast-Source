@@ -1,0 +1,13 @@
+{
+  "effects": [
+    {
+      "type": "split",
+      "count": 3,
+      "angle": 15
+    },
+    {
+      "type": "power",
+      "multiplier": 0.3333
+    }
+  ]
+}

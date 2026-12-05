@@ -1,0 +1,12 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#metallurgy:vein_biomes/tf_mushroom",
+  "features": "#metallurgy:ores/veins_tf_mushroom",
+  "step": "underground_ores"
+}

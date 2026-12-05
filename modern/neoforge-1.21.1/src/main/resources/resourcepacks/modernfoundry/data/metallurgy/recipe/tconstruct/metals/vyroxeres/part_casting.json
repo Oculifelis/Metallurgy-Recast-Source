@@ -1,0 +1,10 @@
+{
+  "type": "modernfoundry:material_fluid",
+  "id": "metallurgy:tconstruct/metals/vyroxeres/part_casting",
+  "fluid": {
+    "tag": "metallurgy:molten/vyroxeres",
+    "amount": 90
+  },
+  "output": "metallurgy:vyroxeres",
+  "temperature": 1700
+}

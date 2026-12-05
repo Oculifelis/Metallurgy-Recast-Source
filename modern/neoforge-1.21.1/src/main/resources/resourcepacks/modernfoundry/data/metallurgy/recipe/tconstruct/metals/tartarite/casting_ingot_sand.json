@@ -1,0 +1,22 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "metallurgy:tconstruct/metals/tartarite/casting_ingot_sand",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:ingots/tartarite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_tartarite",
+    "amount": 90
+  },
+  "result": {
+    "tag": "c:ingots/tartarite"
+  },
+  "cooling_time": 65,
+  "cast": {
+    "tag": "modernfoundry:casts/single_use/ingot"
+  },
+  "cast_consumed": true
+}

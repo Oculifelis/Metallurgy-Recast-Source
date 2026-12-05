@@ -1,0 +1,24 @@
+{
+  "type": "metallurgy:ribbon_vein",
+  "config": {
+    "ores": [
+      "metallurgy:adamantine_ore",
+      "metallurgy:atlarus_ore"
+    ],
+    "deepslate_ores": [
+      "metallurgy:deepslate_adamantine_ore",
+      "metallurgy:deepslate_atlarus_ore"
+    ],
+    "filler": [
+      {
+        "block": "minecraft:tuff",
+        "weight": 1
+      }
+    ],
+    "min_y": -64,
+    "max_y": -40,
+    "rarity": "very_rare",
+    "replace": "metallurgy:vein_replaceables/overworld",
+    "dimension": "minecraft:overworld"
+  }
+}

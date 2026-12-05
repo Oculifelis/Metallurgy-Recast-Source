@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:casting_basin",
+  "id": "metallurgy:tconstruct/metals/eximite/casting_block",
+  "neoforge:conditions": [
+    {
+      "type": "hilt:tag_filled",
+      "tag": "c:storage_blocks/eximite"
+    }
+  ],
+  "fluid": {
+    "tag": "c:molten_eximite",
+    "amount": 810
+  },
+  "result": {
+    "tag": "c:storage_blocks/eximite"
+  },
+  "cooling_time": 194
+}
