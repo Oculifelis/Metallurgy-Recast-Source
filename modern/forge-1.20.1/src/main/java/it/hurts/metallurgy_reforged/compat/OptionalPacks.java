@@ -7,7 +7,13 @@ import net.minecraftforge.event.AddPackFindersEvent;
 import net.minecraftforge.fml.ModList;
 public final class OptionalPacks {
     public static void register(net.minecraftforge.eventbus.api.IEventBus bus) {bus.addListener(OptionalPacks::packs);}
+    public static boolean spartanEnabled() {
+        return GeneralConfig.spartanWeaponryIntegration && ModList.get().isLoaded("spartanweaponry");
+    }
     private static void packs(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.CLIENT_RESOURCES && spartanEnabled()) {
+            pack(event, "spartan");
+        }
         if(event.getPackType()!=PackType.SERVER_DATA) return;
         pack(event,"core_tiers");
         if(ModList.get().isLoaded("enderio")) pack(event,"enderio");
@@ -19,8 +25,12 @@ public final class OptionalPacks {
     private static void pack(AddPackFindersEvent event,String dependency) {
         var folder=ModList.get().getModFileById("metallurgy").getFile().findResource("resourcepacks",dependency);
         event.addRepositorySource(consumer->{
-            var pack=Pack.readMetaAndCreate("metallurgy/"+dependency,Component.literal("Metallurgy: "+dependency),true,id->new ConfiguredPack(new PathPackResources(id,folder,false),dependency),PackType.SERVER_DATA,Pack.Position.BOTTOM,PackSource.BUILT_IN);
-            if(pack==null) throw new IllegalStateException("Invalid bundled Metallurgy data pack: "+dependency);
+            var type = event.getPackType();
+            var pack=Pack.readMetaAndCreate("metallurgy/"+dependency,Component.literal("Metallurgy: "+dependency),true,id->{
+                var resources = new PathPackResources(id,folder,false);
+                return type == PackType.SERVER_DATA ? new ConfiguredPack(resources,dependency) : resources;
+            },type,Pack.Position.BOTTOM,PackSource.BUILT_IN);
+            if(pack==null) throw new IllegalStateException("Invalid bundled Metallurgy pack: "+dependency);
             consumer.accept(pack);
         });
     }

@@ -13,7 +13,7 @@ repositories {
     maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
 }
 
-version = '1.4.13'
+version = '1.4.13.1'
 group = 'it.hurts.metallurgy_reforged'
 base { archivesName = 'metallurgy-recast-26.2-neoforge' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -58,14 +58,14 @@ neoForge.runs.gameTestServer.loadedMods = [neoForge.mods.metallurgy, neoForge.mo
 
 // Hey-Ender's Tinkers' 26.2 fork (Mantle bundled) is compile-only; Neo Tinkers' has no 26.2 build.
 def heyEnderTinkers = providers.gradleProperty('tinkersJar').orElse(providers.environmentVariable('TINKERS_JAR_26_2'))
-    .orElse('libs/Tinkers-Construct-Updated-NeoForge-26.2-JEI-Performance-Fix-03.jar')
+    .orElse('H:/AI_MC_Modding/_reference/tinkers-ports/heyender-26.2/Tinkers-Construct-Updated-NeoForge-26.2-JEI-Performance-Fix-03.jar')
 def heyEnderMantle = providers.gradleProperty('mantleJar').orElse(providers.environmentVariable('MANTLE_JAR_26_2'))
-    .orElse('libs/Mantle-26.2-NeoForge-TESTE-05.jar')
+    .orElse('H:/AI_MC_Modding/_reference/tinkers-ports/heyender-26.2/mantle/Mantle-26.2-NeoForge-TESTE-05.jar')
 dependencies { compileOnly files(heyEnderTinkers.get(), heyEnderMantle.get()) }
 
 // Spartan Weaponry (unofficial 26.2 port, API 12) is compile-only; the integration loads only when that mod is present.
 def spartanApi = providers.gradleProperty('spartanJar').orElse(providers.environmentVariable('SPARTAN_JAR_26_2'))
-    .orElse('libs/spartan_weaponry_unofficial-1.0.8-26.2.jar')
+    .orElse('H:/AI_MC_Modding/SpartanCompat-26.2/libs/spartan_weaponry_unofficial-1.0.8-26.2.jar')
 dependencies { compileOnly files(spartanApi.get()) }
 
 // Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar

@@ -17,7 +17,7 @@ public final class Metallurgy {
         it.hurts.metallurgy_reforged.compat.OptionalPacks.register(bus);
         it.hurts.metallurgy_reforged.compat.ModularTiers.register();
         if(net.minecraftforge.fml.ModList.get().isLoaded("tconstruct")) it.hurts.metallurgy_reforged.compat.tconstruct.TinkerIntegration.register(bus);
-        if(it.hurts.metallurgy_reforged.config.GeneralConfig.spartanWeaponryIntegration && net.minecraftforge.fml.ModList.get().isLoaded("spartanweaponry")) it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.register(bus);
+        if(it.hurts.metallurgy_reforged.compat.OptionalPacks.spartanEnabled()) it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.register(bus);
         it.hurts.metallurgy_reforged.network.ArmorNetwork.register();
         it.hurts.metallurgy_reforged.network.VisualNetwork.register();
         Content.register(FMLJavaModLoadingContext.get().getModEventBus());

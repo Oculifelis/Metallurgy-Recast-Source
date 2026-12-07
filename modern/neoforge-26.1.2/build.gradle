@@ -13,7 +13,7 @@ repositories {
     maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
 }
 
-version = '1.4.13'
+version = '1.4.13.1'
 group = 'it.hurts.metallurgy_reforged'
 base { archivesName = 'metallurgy-recast-26.1.2-neoforge' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -62,7 +62,7 @@ dependencies {
 
 // Spartan Weaponry (unofficial 26.1.2 port, API 12) is compile-only; the integration loads only when that mod is present.
 def spartanApi = providers.gradleProperty('spartanJar').orElse(providers.environmentVariable('SPARTAN_JAR_26_1_2'))
-    .orElse('libs/spartan_weaponry_unofficial-1.0.8-26.1.2.jar')
+    .orElse('H:/AI_MC_Modding/SpartanCompat-26.1.2/libs/spartan_weaponry_unofficial-1.0.8-26.1.2.jar')
 dependencies { compileOnly files(spartanApi.get()) }
 
 // Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar

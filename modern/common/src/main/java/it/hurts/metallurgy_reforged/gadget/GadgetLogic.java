@@ -120,7 +120,7 @@ public final class GadgetLogic {
             target.setDeltaMovement(target.getDeltaMovement().multiply(0.25,1,0.25));target.hurtTime=10;target.invulnerableTime=13;
             GadgetBridge.damage(attacker,stack,1,EquipmentSlot.MAINHAND);VersionBridge.velocity(target);
         } else if(gauntlet(stack) && attacker instanceof Player) {
-            boolean main=attacker.getRandom().nextBoolean();
+            boolean main = !gauntlet(attacker.getOffhandItem()) || attacker.getRandom().nextBoolean();
             GadgetBridge.damage(attacker,main?stack:attacker.getOffhandItem(),1,main?EquipmentSlot.MAINHAND:EquipmentSlot.OFFHAND);
         }
     }

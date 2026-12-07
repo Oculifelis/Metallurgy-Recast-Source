@@ -26,6 +26,8 @@ public final class RibbonVeins {
         int x0=(origin.getX()>>4)<<4,z0=(origin.getZ()>>4)<<4;
         int weights=0;for(var f:spec.filler()) weights+=f.weight();
         BlockState oreA=spec.ores().get(0).defaultBlockState(),oreB=spec.ores().get(spec.ores().size()-1).defaultBlockState();
+        boolean allowA = oreEnabled(level, oreA);
+        boolean allowB = oreEnabled(level, oreB);
         // Deepslate variants go where the vein replaces deepslate, or everywhere when its filler is all deepslate-like stone.
         boolean deep=!spec.deepslateOres().isEmpty();
         BlockState deepA=deep?spec.deepslateOres().get(0).defaultBlockState():oreA,deepB=deep?spec.deepslateOres().get(spec.deepslateOres().size()-1).defaultBlockState():oreB;
@@ -51,6 +53,7 @@ public final class RibbonVeins {
                 BlockState state;
                 if(unit(hash*0x9E3779B97F4A7C15L+7)<oreChance) {
                     boolean a=noise.select().sample(x/SELECT_SCALE,y/SELECT_SCALE,z/SELECT_SCALE)>0;
+                    if (a ? !allowA : !allowB) continue;
                     state=deep && (deepFiller || old.is(BlockTags.DEEPSLATE_ORE_REPLACEABLES))?(a?deepA:deepB):(a?oreA:oreB);
                 }
                 else state=filler(spec,weights,unit(hash*0xC2B2AE3D27D4EB4FL+11));
@@ -59,6 +62,18 @@ public final class RibbonVeins {
         }
         return placed;
     }
+    // Ribbon homes can span dimensions. An empty per-metal tag disables that metal
+    // everywhere, while a populated tag leaves the ribbon's own biome rule in charge.
+    private static boolean oreEnabled(WorldGenLevel level, BlockState ore) {
+        var id = BuiltInRegistries.BLOCK.getKey(ore.getBlock());
+        String metal = it.hurts.metallurgy_reforged.material.Materials.oreMetal(id.toString());
+        if (metal == null) return true;
+        if (!OreFilters.legacyEnabled(metal)) return false;
+        var tag = net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.BIOME, id.withPath("has_ore/" + metal));
+        return level.registryAccess().lookup(net.minecraft.core.registries.Registries.BIOME).orElseThrow()
+                .get(tag).map(biomes -> biomes.size() > 0).orElse(true);
+    }
+
     private static Noises noises(long seed) {return new Noises(new VeinNoise(seed),new VeinNoise(seed*31+1),new VeinNoise(seed*31+2),new VeinNoise(seed*31+3));}
     /** Toggle noise less a taper near the top and bottom of the range. */
     public static double strength(VeinNoise toggle,double x,double y,double z,int minY,int maxY) {
