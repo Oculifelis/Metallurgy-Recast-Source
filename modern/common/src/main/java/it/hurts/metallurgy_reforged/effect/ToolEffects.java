@@ -133,14 +133,18 @@ public final class ToolEffects {
             ItemStack first=drops.get(0);if(first.getItem() instanceof BlockItem && VersionBridge.itemId(first).endsWith("_ore")) lock(first);
             if(Math.random()<=(fortune+1)/4F) {VersionBridge.damageStack(player,held,2);first.grow(1);VersionBridge.sound(player,"block.note_block.harp",1,1);}
         } else if(pick && metal.equals("oureclase")) {
-            List<ItemStack> dusts=new ArrayList<>();Iterator<ItemStack> dropIterator=drops.iterator();
-            while(dropIterator.hasNext()) {
-                ItemStack drop=dropIterator.next();String found=null;
-                if(!VersionBridge.itemId(drop).endsWith("_ore") && !ToolBridge.oreStack(drop)) return drops;
-                for(var m:Materials.ALL) if(Materials.isOre(VersionBridge.itemId(drop),m.name()) || VersionBridge.itemTag(drop,"ores/"+m.name())) {found=m.name();break;}
-                if(found!=null) {dropIterator.remove();dusts.add(Content.stack(found+"_dust"));}
+            boolean crushed = false;
+            for (var iterator = drops.listIterator(); iterator.hasNext();) {
+                String dust = ToolBridge.crushingDust(iterator.next());
+                if (dust != null) {
+                    iterator.set(Content.stack(dust));
+                    crushed = true;
+                }
             }
-            drops.addAll(dusts);if(!dusts.isEmpty()) {VersionBridge.modSound(player,"crusher_impact",0.8F,1.2F);it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,5,3,false,5,Vec3.ZERO);}
+            if (crushed) {
+                VersionBridge.modSound(player,"crusher_impact",0.8F,1.2F);
+                it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,5,3,false,5,Vec3.ZERO);
+            }
         } else if(tool && metal.equals("ignatius") && Math.random()<(fortune+1)/4F) {
             for(int i=0;i<drops.size();i++) {ItemStack smelt=VersionBridge.smelt(level,drops.get(i));if(!smelt.isEmpty()) {smelt.setCount(drops.get(i).getCount());drops.set(i,smelt);}}
             it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,10,2,true,3,new Vec3(0,.02,0),new Vec3(.03125,0,.03125));

@@ -14,8 +14,7 @@ import java.util.*;
 /** Client-only observations of already loaded chunks; never requests server ore data. */
 public final class DetectorDisplay {
     public record Ore(BlockPos pos,int color) {}
-    private static List<Ore> ores=List.of();
-    private static final boolean[] lights=new boolean[3];
+    private static final OreDetectorScan detectorScan = new OreDetectorScan();
     private static long ticks;
     private static double previous,previousUsed;
     private static int colorIndex;
@@ -27,9 +26,12 @@ public final class DetectorDisplay {
     private static long gogglesTicks,nextRedstoneScan,nextPaletteRefresh;
     public static void tick() {
         var mc=Minecraft.getInstance();var player=mc.player;
-        Arrays.fill(lights,false);ores=List.of();
+
         tickGoggles(mc);
-        if(player==null || mc.level==null || mc.isPaused()) return;
+        if (player == null || mc.level == null || mc.isPaused()) {
+            detectorScan.clear();
+            return;
+        }
         ticks++;
         double factor=(Math.sin(Math.toRadians(ticks)*6)+1)*0.5;
         double used=factor-previous>=0?factor:1-factor;
@@ -40,30 +42,21 @@ public final class DetectorDisplay {
         // Preserve the source's offhand preference when both hands hold one.
         for(var hand:InteractionHand.values()) if(GadgetLogic.is(player.getItemInHand(hand),"ore_detector")) detector=player.getItemInHand(hand);
         var metals=GadgetLogic.detectorMetals(detector);
-        if(metals.isEmpty() || VersionBridge.cooldown(player,detector)<=0.2F) return;
-        var found=new ArrayList<Ore>();BlockPos origin=player.blockPosition();
-        for(BlockPos pos:BlockPos.betweenClosed(origin.offset(-8,-8,-8),origin.offset(8,8,8))) {
-            if(!mc.level.hasChunkAt(pos)) continue;
-            var state=mc.level.getBlockState(pos);String id=BuiltInRegistries.BLOCK.getKey(state.getBlock()).toString();
-            boolean added=false;
-            for(int i=0;i<metals.size();i++) {
-                String metal=metals.get(i);
-                if(Materials.isOre(id,metal) || VersionBridge.itemTag(new ItemStack(state.getBlock()),"ores/"+metal)) {
-                    lights[i]=true;if(!added) {found.add(new Ore(pos.immutable(),Materials.BY_NAME.get(metal).color()));added=true;}
-                }
-            }
+        if (metals.isEmpty() || VersionBridge.cooldown(player,detector) <= 0.2F) {
+            detectorScan.clear();
+            return;
         }
-        ores=List.copyOf(found);
-        if(mc.level.getGameTime()%10==5) for(int i=0;i<3;i++) if(lights[i])
+        detectorScan.update(mc.level, player.blockPosition(), metals, ticks);
+        if(mc.level.getGameTime()%10==5) for(int i=0;i<3;i++) if(detectorScan.lit(i))
             player.playSound(it.hurts.metallurgy_reforged.content.Content.SOUND_MAP.get("metal_detector_beep_"+(i+1)).get(),1,1);
     }
-    public static List<Ore> ores() {return ores;}
+    public static List<Ore> ores() {return detectorScan.ores();}
     public static int tint(ItemStack stack,int index) {
         var metals=GadgetLogic.detectorMetals(stack);
         if(index<0 || index>=metals.size()) return -1;
         int rgb=Materials.BY_NAME.get(metals.get(index)).color();
         var mc=Minecraft.getInstance();
-        if(mc.player!=null && (mc.player.getMainHandItem()==stack || mc.player.getOffhandItem()==stack) && lights[index] && mc.level!=null && mc.level.getGameTime()%10>4) rgb^=0xffffff;
+        if(mc.player!=null && (mc.player.getMainHandItem()==stack || mc.player.getOffhandItem()==stack) && detectorScan.lit(index) && mc.level!=null && mc.level.getGameTime()%10>4) rgb^=0xffffff;
         return 0xff000000|rgb;
     }
     private static boolean gogglesActive(Minecraft mc) {

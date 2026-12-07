@@ -14,7 +14,21 @@ import net.neoforged.neoforge.event.level.BlockEvent;
 /** Native harvesting boundary. Real destruction is separate from loot queries. */
 public final class ToolBridge {
     public static boolean same(ItemStack first,ItemStack second) {return ItemStack.isSameItemSameComponents(first,second);}
-    public static boolean oreStack(ItemStack stack) {return stack.getTags().anyMatch(t->t.location().getPath().startsWith("ores/"));}
+    public static String crushingDust(ItemStack stack) {
+        String own = it.hurts.metallurgy_reforged.material.Materials.oreMetal(VersionBridge.itemId(stack));
+        if (own != null && availableDust(own + "_dust")) return own + "_dust";
+        return stack.getTags().map(tag -> tag.location())
+                .filter(id -> id.getNamespace().equals("forge") || id.getNamespace().equals("c"))
+                .map(id -> id.getPath())
+                .filter(path -> path.startsWith("ores/") || path.startsWith("raw_materials/"))
+                .map(path -> path.substring(path.indexOf('/') + 1) + "_dust")
+                .filter(ToolBridge::availableDust).sorted().findFirst().orElse(null);
+    }
+
+    private static boolean availableDust(String path) {
+        return it.hurts.metallurgy_reforged.content.Content.ITEM_MAP.containsKey(path)
+                && it.hurts.metallurgy_reforged.config.ContentAvailability.enabled("metallurgy:" + path);
+    }
     public static boolean oreBlock(BlockState state) {return state.getTags().anyMatch(t->t.location().getPath().startsWith("ores/"));}
     public static int fortune(Player player,ItemStack stack) { return EnchantmentHelper.getItemEnchantmentLevel(player.level().registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).getOrThrow(Enchantments.FORTUNE),stack); }
     public static int required(BlockState state) {
