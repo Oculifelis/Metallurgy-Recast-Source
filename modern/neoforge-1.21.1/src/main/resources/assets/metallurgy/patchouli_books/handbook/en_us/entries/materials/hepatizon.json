@@ -34,7 +34,7 @@
     {
       "type": "patchouli:text",
       "title": "Armor: Cloak & Dagger",
-      "text": "Grants behaviour invisibility outside of a certain radius depending on how much armor you're wearing."
+      "text": "Hides you from mobs outside of a certain radius depending on how much armor you're wearing."
     }
   ]
 }

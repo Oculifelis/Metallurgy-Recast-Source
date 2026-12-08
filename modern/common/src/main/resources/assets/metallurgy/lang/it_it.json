@@ -1477,7 +1477,7 @@
   "tooltip.metallurgy.effect.haderoth_weapon.tooltip": "§fBecomes active only after Metamorph.<NL>§7Builds up bonus damage when continually killing mobs of the same type.<NL><NL>§8Bonus damage per kill: +1.0<NL>Maximum bonus damage: +12.0",
   "tooltip.metallurgy.effect.haderoth_all.tooltip": "After breaking once, the item is replaced with a new and better version of itself.<NL>Along with significantly higher durability, the second generation gains bonuses depending on the item type:<NL> Armor: higher protection and toughness values, \"Adaptability\" effect becomes active.<NL> Weapons: higher damage,  \"Apex\" effect becomes active.<NL> Tools: higher efficiency when breaking blocks.",
   "tooltip.metallurgy.effect.hepatizon_weapon.tooltip": "When attacking you have a chance to rob the enemy of some of their equipment.",
-  "tooltip.metallurgy.effect.hepatizon_armor.tooltip": "Grants behaviour invisibility outside of a certain radius depending on how much armor you're wearing.",
+  "tooltip.metallurgy.effect.hepatizon_armor.tooltip": "Hides you from mobs outside of a certain radius depending on how much armor you're wearing.",
   "tooltip.metallurgy.effect.ignatius_tool.tooltip": "Auto-smelts block drops if they can be smelted.<NL>Auto-smelt chance is based on the Fortune enchantment",
   "tooltip.metallurgy.effect.ignatius_weapon.tooltip": "Auto-smelts entity loot if they can be smelted.<NL>Auto-smelt chance is based on the Fortune enchantment",
   "tooltip.metallurgy.effect.ignatius_armor.tooltip": "Fire and lava heals you proportionally to the damage it would otherwise deal, but water and rain damages you as if it were lava and fire; <NL>The effect of Fire Protection is inverted, to protect water damage.",
