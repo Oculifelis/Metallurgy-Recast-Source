@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:ore_detector"
+    }
+  ],
   "type": "metallurgy:ore_detector_shapeless",
   "category": "misc"
 }

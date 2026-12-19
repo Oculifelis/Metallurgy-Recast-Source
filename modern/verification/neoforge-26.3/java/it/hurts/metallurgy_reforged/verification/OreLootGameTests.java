@@ -54,7 +54,8 @@ public final class OreLootGameTests {
             else if (silkSelf && plainSelf) fails.add(entry.getKey() + " drops itself without Silk Touch");
         }
         System.out.println("ORELOOT ores=" + ores + " silk_alternatives=" + silkOres + " fails=" + fails.size() + " " + fails.stream().limit(8).toList());
-        helper.assertTrue(silkOres >= 45, "Silk Touch alternatives work on the metal ores (" + silkOres + ")");
+        // 44 metal ores; copper ore became vanilla copper on 26.x.
+        helper.assertTrue(silkOres >= 44, "Silk Touch alternatives work on the metal ores (" + silkOres + ")");
         helper.assertTrue(fails.isEmpty(), "Ores drop their item without Silk Touch: " + fails.stream().limit(5).toList());
         helper.succeed();
     }

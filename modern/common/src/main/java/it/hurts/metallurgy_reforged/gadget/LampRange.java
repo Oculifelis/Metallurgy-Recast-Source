@@ -19,7 +19,7 @@ public final class LampRange {
     }
     public static synchronized void unloaded(ServerLevel level,ChunkAccess chunk) {var chunks=LEVELS.get(level);if(chunks!=null) chunks.remove(key(chunk.getPos().getMinBlockX()>>4,chunk.getPos().getMinBlockZ()>>4));}
     public static synchronized void loaded(ServerLevel level,ChunkAccess chunk) {
-        var lamp=Content.BLOCK_MAP.get("phosphorus_lamp").get();var sections=chunk.getSections();
+        if(!it.hurts.metallurgy_reforged.config.ContentAvailability.registered("phosphorus_lamp")) return;var lamp=Content.BLOCK_MAP.get("phosphorus_lamp").get();var sections=chunk.getSections();
         for(int i=0;i<sections.length;i++) {
             var section=sections[i];if(section==null || !section.maybeHas(state->state.is(lamp))) continue;
             int bottom=chunk.getSectionYFromSectionIndex(i)<<4;
@@ -28,7 +28,7 @@ public final class LampRange {
         }
     }
     public static synchronized boolean near(ServerLevel level,BlockPos target) {
-        var chunks=LEVELS.get(level);if(chunks==null) return false;var lamp=Content.BLOCK_MAP.get("phosphorus_lamp").get();
+        if(!it.hurts.metallurgy_reforged.config.ContentAvailability.registered("phosphorus_lamp")) return false;var chunks=LEVELS.get(level);if(chunks==null) return false;var lamp=Content.BLOCK_MAP.get("phosphorus_lamp").get();
         for(int x=(target.getX()-8)>>4;x<=(target.getX()+8)>>4;x++) for(int z=(target.getZ()-8)>>4;z<=(target.getZ()+8)>>4;z++) {
             var positions=chunks.get(key(x,z));if(positions==null) continue;
             var it=positions.iterator();while(it.hasNext()) {

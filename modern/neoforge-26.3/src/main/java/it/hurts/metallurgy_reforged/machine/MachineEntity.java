@@ -39,9 +39,9 @@ public final class MachineEntity extends RandomizableContainerBlockEntity implem
         if(slot<fuelSlot() && !ItemStack.isSameItemSameComponents(previous,stack)) progress=0;
         super.setItem(slot,stack);
     }
-    @Override public int[] getSlotsForFace(Direction side) { return side==Direction.UP?(alloy?new int[]{0,1}:new int[]{0}):side==Direction.DOWN?(alloy?new int[]{3}:new int[]{2,3,4}):new int[]{fuelSlot()}; }
+    @Override public int[] getSlotsForFace(Direction side) { return side==Direction.UP?(alloy?new int[]{0,1}:new int[]{0}):side==Direction.DOWN?(alloy?new int[]{3,2}:new int[]{2,3,4,1}):new int[]{fuelSlot()}; }
     @Override public boolean canPlaceItemThroughFace(int slot,ItemStack stack,Direction direction) { return canPlaceItem(slot,stack); }
-    @Override public boolean canTakeItemThroughFace(int slot,ItemStack stack,Direction direction) { return slot>=firstOutput(); }
+    @Override public boolean canTakeItemThroughFace(int slot,ItemStack stack,Direction direction) { return slot>=firstOutput() || slot==fuelSlot() && direction==Direction.DOWN && stack.is(Items.BUCKET); }
     @Override public boolean canPlaceItem(int slot,ItemStack stack) {
         if(slot>=firstOutput()) return false;
         if(slot==fuelSlot()) return MachineBridge.fuel(level,stack,this)>0 || stack.is(Items.BUCKET)&&!getItem(slot).is(Items.BUCKET);

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:platinum_chest"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {

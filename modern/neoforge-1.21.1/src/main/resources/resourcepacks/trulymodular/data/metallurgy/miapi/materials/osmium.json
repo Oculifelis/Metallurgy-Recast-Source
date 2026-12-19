@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:osmium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:osmium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 4,
+  "density": 4.6,
+  "flexibility": 1,
+  "durability": 80,
+  "enchantability": 8,
+  "mining_speed": 2,
+  "mining_level": "metallurgy:incorrect_for_level_0",
+  "tier": 1,
+  "armor_durability": 5,
+  "toughness": 3.5,
+  "color": "737496",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:osmium_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:osmium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:osmium_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:osmium_block",
+      "value": 9.0
+    }
+  ]
+}

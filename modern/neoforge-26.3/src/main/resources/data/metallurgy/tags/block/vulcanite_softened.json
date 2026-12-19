@@ -94,7 +94,6 @@
     "metallurgy:carmot_ore",
     "metallurgy:deepslate_carmot_ore",
     "metallurgy:ceruclase_ore",
-    "metallurgy:copper_ore",
     "metallurgy:deep_iron_ore",
     "metallurgy:deepslate_deep_iron_ore",
     "metallurgy:eximite_ore",
@@ -136,8 +135,14 @@
     "metallurgy:deepslate_phosphorite_ore",
     "metallurgy:tar_ore",
     "metallurgy:potash_ore",
-    "metallurgy:road_block",
-    "metallurgy:striped_road_block",
+    {
+      "id": "metallurgy:road_block",
+      "required": false
+    },
+    {
+      "id": "metallurgy:striped_road_block",
+      "required": false
+    },
     "metallurgy:bitumen_block",
     "metallurgy:sulfur_block",
     "metallurgy:charcoal_block"

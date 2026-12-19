@@ -39,7 +39,7 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
     @Override public boolean canTakeItemThroughFace(int slot,ItemStack stack,Direction side) { return slot==1; }
     @Override public boolean canPlaceItem(int slot,ItemStack stack) {
         if(slot==1) return MachineBridge.fuel(level,stack)>0;
-        var recipe=ProcessingAccess.chamber(level,stack,false);return recipe!=null&&getItem(0).getCount()<recipe.amounts().get(0);
+        return getItem(0).getCount()<ProcessingAccess.chamberLimit(level,stack);
     }
     public boolean insert(Player player,InteractionHand hand,Direction face) {
         if(face==null) return false;
@@ -47,7 +47,7 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
         int slot=face==Direction.UP?0:1;if(face==Direction.DOWN) return false;
         ItemStack stored=getItem(slot);int limit;
         if(!stored.isEmpty() && !ItemStack.isSameItemSameTags(stored,incoming)) return false;
-        if(slot==0) { var recipe=ProcessingAccess.chamber(level,incoming,false);if(recipe==null) return false;limit=recipe.amounts().get(0); }
+        if(slot==0) { limit=ProcessingAccess.chamberLimit(level,incoming);if(limit<=0) return false; }
         else { if(MachineBridge.fuel(level,incoming)<=0) return false;limit=incoming.getMaxStackSize(); }
         int amount=Math.min(incoming.getCount(),limit-stored.getCount());if(amount<=0) return false;
         ItemStack inserted=incoming.split(amount);if(stored.isEmpty()) items.set(slot,inserted);else stored.grow(amount);
@@ -62,7 +62,8 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
         if(level instanceof ServerLevel server && !effect.isEmpty()) for(UUID id:affected) {
             Player player=server.getServer().getPlayerList().getPlayer(id);
             if(player==null) player=server.getPlayerByUUID(id);
-            if(player!=null) VersionBridge.removeBuff(player,effect);
+            // Leave a stronger or longer effect the player got elsewhere.
+            if(player!=null && VersionBridge.amplifier(player,effect)==0 && VersionBridge.duration(player,effect)<=fullDuration) VersionBridge.removeBuff(player,effect);
         }
         affected.clear();setChanged();
     }

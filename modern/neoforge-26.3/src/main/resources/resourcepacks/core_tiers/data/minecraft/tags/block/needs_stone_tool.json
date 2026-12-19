@@ -1,20 +1,47 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:alloyer",
+    {
+      "id": "metallurgy:alloyer",
+      "required": false
+    },
     "metallurgy:bitumen_block",
-    "metallurgy:brass_chest",
+    {
+      "id": "metallurgy:brass_chest",
+      "required": false
+    },
     "metallurgy:charcoal_block",
-    "metallurgy:crusher",
-    "metallurgy:electrum_chest",
+    {
+      "id": "metallurgy:crusher",
+      "required": false
+    },
+    {
+      "id": "metallurgy:electrum_chest",
+      "required": false
+    },
     "metallurgy:phosphorite_ore",
     "metallurgy:deepslate_phosphorite_ore",
-    "metallurgy:phosphorus_lamp",
-    "metallurgy:platinum_chest",
+    {
+      "id": "metallurgy:phosphorus_lamp",
+      "required": false
+    },
+    {
+      "id": "metallurgy:platinum_chest",
+      "required": false
+    },
     "metallurgy:potash_ore",
-    "metallurgy:rubracium_chest",
-    "metallurgy:silver_chest",
-    "metallurgy:sublimation_chamber",
+    {
+      "id": "metallurgy:rubracium_chest",
+      "required": false
+    },
+    {
+      "id": "metallurgy:silver_chest",
+      "required": false
+    },
+    {
+      "id": "metallurgy:sublimation_chamber",
+      "required": false
+    },
     "metallurgy:sulfur_block",
     "metallurgy:sulfur_ore",
     "metallurgy:deepslate_sulfur_ore",

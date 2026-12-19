@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:etherium_goggles",
       "title": "Etherium Goggles",
-      "text": "Wear Etherium Goggles in the head slot to reveal the supported redstone-related overlays. They help inspect circuitry without replacing the blocks or changing their stored state."
+      "text": "Wear Etherium Goggles in the head slot to reveal the supported redstone-related overlays. They help inspect circuitry without replacing the blocks or changing their stored state.",
+      "flag": "metallurgy:etherium_goggles"
     },
     {
       "type": "patchouli:text",
@@ -15,10 +16,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/etherium_goggles"
+      "recipe": "metallurgy:legacy/gadget/etherium_goggles",
+      "flag": "metallurgy:etherium_goggles"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:etherium_goggles": 2
-  }
+  },
+  "flag": "metallurgy:etherium_goggles"
 }

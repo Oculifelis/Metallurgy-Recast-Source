@@ -136,8 +136,14 @@
     "metallurgy:deepslate_phosphorite_ore",
     "metallurgy:tar_ore",
     "metallurgy:potash_ore",
-    "metallurgy:road_block",
-    "metallurgy:striped_road_block",
+    {
+      "id": "metallurgy:road_block",
+      "required": false
+    },
+    {
+      "id": "metallurgy:striped_road_block",
+      "required": false
+    },
     "metallurgy:bitumen_block",
     "metallurgy:sulfur_block",
     "metallurgy:charcoal_block"

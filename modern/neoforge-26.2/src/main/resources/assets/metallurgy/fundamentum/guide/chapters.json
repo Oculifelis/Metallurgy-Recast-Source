@@ -1,0 +1,54 @@
+{
+  "title": "Metallurgy Handbook",
+  "icon": "metallurgy:crusher",
+  "chapters": [
+    {
+      "id": "equipment",
+      "title": "Tools and Armor",
+      "order": 4,
+      "icon": "metallurgy:amordrine_sword"
+    },
+    {
+      "id": "fluids",
+      "title": "Fluids and Resources",
+      "order": 6,
+      "icon": "metallurgy:adamantine_bucket"
+    },
+    {
+      "id": "gadgets",
+      "title": "Gadgets and Defenses",
+      "order": 5,
+      "icon": "metallurgy:ore_detector"
+    },
+    {
+      "id": "getting_started",
+      "title": "Getting Started",
+      "order": 0,
+      "icon": "minecraft:copper_ingot"
+    },
+    {
+      "id": "integrations",
+      "title": "Installed Integrations",
+      "order": 7,
+      "icon": "metallurgy:electrum_ingot"
+    },
+    {
+      "id": "machines",
+      "title": "The Workshop",
+      "order": 2,
+      "icon": "metallurgy:alloyer"
+    },
+    {
+      "id": "materials",
+      "title": "Materials",
+      "order": 1,
+      "icon": "metallurgy:tartarite_ingot"
+    },
+    {
+      "id": "storage",
+      "title": "Metal Chests",
+      "order": 3,
+      "icon": "metallurgy:brass_chest"
+    }
+  ]
+}

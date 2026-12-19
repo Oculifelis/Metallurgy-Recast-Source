@@ -117,7 +117,7 @@ public final class ThaumaturgeCompat {
         Content.item("void_buckler", () -> new MetallurgyShieldItem("void_buckler", Content.properties("void_buckler").durability(800).enchantable(22).rarity(Rarity.UNCOMMON)));
 
         // Finger caps and circuit inlays for Caster's Gauntlet, only when it is installed.
-        if (net.neoforged.fml.ModList.get().isLoaded("casters_gauntlet")) CastersGauntletCompat.register(bus);
+        if (net.neoforged.fml.ModList.get().isLoaded("casters_gauntlet") && it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("casters_gauntlet")) CastersGauntletCompat.register(bus);
         CAPS.register(bus);
         RODS.register(bus);
         bus.addListener(ThaumaturgeCompat::components);
@@ -154,7 +154,7 @@ public final class ThaumaturgeCompat {
 
     /** Etherium Goggles count as Goggles of Revealing; their 5% discount comes from attributes below. */
     private static void components(ModifyDefaultComponentsEvent event) {
-        event.modify(Content.ITEM_MAP.get("etherium_goggles").get(), builder -> builder.set(TTDataComponents.GOGGLES_UPGRADE.get(), Unit.INSTANCE));
+        if (Content.ITEM_MAP.containsKey("etherium_goggles")) event.modify(Content.ITEM_MAP.get("etherium_goggles").get(), builder -> builder.set(TTDataComponents.GOGGLES_UPGRADE.get(), Unit.INSTANCE));
     }
 
     private static void attributes(ItemAttributeModifierEvent event) {
@@ -185,7 +185,7 @@ public final class ThaumaturgeCompat {
         var inventory = player.getInventory();
         for (int i = 0; i < inventory.getContainerSize(); i++) {
             ItemStack stack = inventory.getItem(i);
-            if (stack.isDamaged() && (stack.is(Content.ITEM_MAP.get("void_gauntlet").get()) || stack.is(Content.ITEM_MAP.get("void_buckler").get())))
+            if (stack.isDamaged() && (it.hurts.metallurgy_reforged.gadget.GadgetLogic.is(stack,"void_gauntlet") || it.hurts.metallurgy_reforged.gadget.GadgetLogic.is(stack,"void_buckler")))
                 stack.setDamageValue(stack.getDamageValue() - 1);
         }
     }

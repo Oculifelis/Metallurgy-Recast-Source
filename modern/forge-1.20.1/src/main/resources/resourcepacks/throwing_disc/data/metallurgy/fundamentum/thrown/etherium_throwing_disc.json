@@ -1,0 +1,14 @@
+{
+  "item": "metallurgy:etherium_throwing_disc",
+  "damage": 13.6,
+  "gravity": 0,
+  "pierce": -1,
+  "returns": {
+    "range": 14,
+    "bounces": 4,
+    "bounce_speedup": 1.1,
+    "hits_on_return": true
+  },
+  "spin": "flat",
+  "spin_speed": 30
+}

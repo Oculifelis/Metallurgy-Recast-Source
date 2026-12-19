@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Metallurgy textures for vanilla copper tools and armor",
+    "min_format": [
+      65,
+      0
+    ],
+    "max_format": [
+      999,
+      0
+    ]
+  }
+}

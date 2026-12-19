@@ -2,9 +2,11 @@ package it.hurts.metallurgy_reforged.config;
 
 /** Keep registry IDs stable for saves while disabling acquisition of a content category. */
 public final class ContentAvailability {
+    /** False when the feature family behind this path is off, so its ID does not exist at all. */
+    public static boolean registered(String path) {return FeaturesConfig.on(FeaturesConfig.feature(path));}
     public static boolean enabled(String id) {
         if(!id.startsWith("metallurgy:")) return true;
-        String path=id.substring(11);var blocks=RegistrationConfig.categoryBlocks;var items=RegistrationConfig.categoryItems;
+        String path=id.substring(11);if(!registered(path)) return false;var blocks=RegistrationConfig.categoryBlocks;var items=RegistrationConfig.categoryItems;
         if(path.endsWith("_nugget")) return items.enableMetalNuggets;
         if(path.endsWith("_dust") && !java.util.Set.of("gold_dust","iron_dust","sulfur_dust","thermite_dust").contains(path)) return items.enableMetalDusts;
         if(path.endsWith("_sword")) return items.enableMetalSwords;

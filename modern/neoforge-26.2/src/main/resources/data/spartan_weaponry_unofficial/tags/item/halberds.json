@@ -45,10 +45,6 @@
       "required": false
     },
     {
-      "id": "metallurgy:halberd_copper",
-      "required": false
-    },
-    {
       "id": "metallurgy:halberd_damascus_steel",
       "required": false
     },

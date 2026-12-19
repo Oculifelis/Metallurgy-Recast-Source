@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:electrum_magnet",
       "title": "Electrum Magnet",
-      "text": "Sneak-use cycles Off, Metals Only, All Items, then Off. Carry an active magnet to pull nearby dropped items toward your feet. Metals Only accepts recognized ingots, dusts, ores, and Metallurgy material items."
+      "text": "Sneak-use cycles Off, Metals Only, All Items, then Off. Carry an active magnet to pull nearby dropped items toward your feet. Metals Only accepts recognized ingots, dusts, ores, and Metallurgy material items.",
+      "flag": "metallurgy:electrum_magnet"
     },
     {
       "type": "patchouli:text",
@@ -15,10 +16,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/electrum_magnet"
+      "recipe": "metallurgy:legacy/gadget/electrum_magnet",
+      "flag": "metallurgy:electrum_magnet"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:electrum_magnet": 2
-  }
+  },
+  "flag": "metallurgy:electrum_magnet"
 }

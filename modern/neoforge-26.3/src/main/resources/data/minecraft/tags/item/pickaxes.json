@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:rubracium_gauntlet",
+    {
+      "id": "metallurgy:rubracium_gauntlet",
+      "required": false
+    },
     "metallurgy:adamantine_pickaxe",
     "metallurgy:amordrine_pickaxe",
     "metallurgy:angmallen_pickaxe",
@@ -13,7 +16,6 @@
     "metallurgy:carmot_pickaxe",
     "metallurgy:celenegil_pickaxe",
     "metallurgy:ceruclase_pickaxe",
-    "metallurgy:copper_pickaxe",
     "metallurgy:damascus_steel_pickaxe",
     "metallurgy:deep_iron_pickaxe",
     "metallurgy:desichalkos_pickaxe",

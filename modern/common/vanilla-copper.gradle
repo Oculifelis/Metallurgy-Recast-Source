@@ -1,0 +1,13 @@
+// Minecraft 26.x has copper gear of its own, so the art and names of Metallurgy copper stay
+// out of these jars. Copper dust is the one item that remains.
+processResources {
+    exclude { entry ->
+        entry.path ==~ '(?!.*/copper_dust\\.)assets/metallurgy/(blockstates|models|textures/(blocks|items|models/armor|trims)|textures/block)/(.*/)?(molten_)?copper(_[a-z0-9_]+)?\\.(json|png|png\\.mcmeta)'
+    }
+    filesMatching('assets/metallurgy/lang/*.json') {
+        filteringCharset = 'UTF-8'
+        filter { line ->
+            line ==~ '\\s*"((item|block)\\.metallurgy\\.([a-z_]+_copper|copper_(?!dust")[a-z_]+)|fluid\\.copper|fluid(_type)?\\.metallurgy\\.copper|material\\.metallurgy:ingotCopper)":.*' ? null : line
+        }
+    }
+}

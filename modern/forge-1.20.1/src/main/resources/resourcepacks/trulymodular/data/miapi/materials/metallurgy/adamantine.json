@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_adamantine",
+  "translation": "miapi.material.metallurgy_adamantine",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:adamantine_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 8.0,
+  "density": 4.6,
+  "flexibility": 1,
+  "durability": 2943,
+  "enchantability": 22,
+  "mining_speed": 10.5,
+  "mining_level": 6,
+  "armor_durability_offset": -1407,
+  "color": "C62C29",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:adamantine_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:adamantine_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:adamantine_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:adamantine_block",
+      "value": 9.0
+    }
+  ]
+}

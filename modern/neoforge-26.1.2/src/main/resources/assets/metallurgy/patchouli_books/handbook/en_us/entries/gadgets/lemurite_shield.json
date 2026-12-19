@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:lemurite_shield",
       "title": "Lemurite Shield",
-      "text": "Using the Lemurite Shield hides its wearer, armor, and held equipment from view and suppresses ordinary target acquisition. It has 256 durability and can remain active for up to ten seconds."
+      "text": "Using the Lemurite Shield hides its wearer, armor, and held equipment from view and suppresses ordinary target acquisition. It has 256 durability and can remain active for up to ten seconds.",
+      "flag": "metallurgy:shields"
     },
     {
       "type": "patchouli:text",
@@ -15,10 +16,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/lemurite_shield"
+      "recipe": "metallurgy:legacy/gadget/lemurite_shield",
+      "flag": "metallurgy:shields"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:lemurite_shield": 2
-  }
+  },
+  "flag": "metallurgy:shields"
 }

@@ -1,0 +1,57 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:midasium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:midasium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.6,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 89,
+  "enchantability": 28,
+  "mining_speed": 7.0,
+  "mining_level": "metallurgy:incorrect_for_level_4",
+  "tier": 5,
+  "armor_durability": 14,
+  "toughness": 2.0,
+  "color": "FFBD45",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:midasium_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "tool": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:midasium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:midasium_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:midasium_block",
+      "value": 9.0
+    }
+  ]
+}

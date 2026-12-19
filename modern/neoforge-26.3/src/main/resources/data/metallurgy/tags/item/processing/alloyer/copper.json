@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:copper_ingot",
     "metallurgy:copper_dust",
     {
       "id": "#forge:ingots/copper",

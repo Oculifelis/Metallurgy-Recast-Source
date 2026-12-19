@@ -1,11 +1,26 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:lemurite_shield",
-    "metallurgy:zinc_buckler",
-    "metallurgy:vulcanite_buckler",
-    "metallurgy:ceruclase_shield",
-    "metallurgy:orichalcum_buckler",
+    {
+      "id": "metallurgy:lemurite_shield",
+      "required": false
+    },
+    {
+      "id": "metallurgy:zinc_buckler",
+      "required": false
+    },
+    {
+      "id": "metallurgy:vulcanite_buckler",
+      "required": false
+    },
+    {
+      "id": "metallurgy:ceruclase_shield",
+      "required": false
+    },
+    {
+      "id": "metallurgy:orichalcum_buckler",
+      "required": false
+    },
     {
       "id": "metallurgy:thaumium_buckler",
       "required": false

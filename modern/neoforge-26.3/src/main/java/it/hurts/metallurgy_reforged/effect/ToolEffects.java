@@ -146,7 +146,12 @@ public final class ToolEffects {
                 it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,5,3,false,5,Vec3.ZERO);
             }
         } else if(tool && metal.equals("ignatius") && Math.random()<(fortune+1)/4F) {
-            for(int i=0;i<drops.size();i++) {ItemStack smelt=VersionBridge.smelt(level,drops.get(i));if(!smelt.isEmpty()) {smelt.setCount(drops.get(i).getCount());drops.set(i,smelt);}}
+            int smeltable=drops.size();
+            for(int i=0;i<smeltable;i++) {ItemStack smelt=VersionBridge.smelt(level,drops.get(i));if(!smelt.isEmpty()) {
+                int total=smelt.getCount()*drops.get(i).getCount(),max=Math.max(1,smelt.getMaxStackSize());
+                smelt.setCount(Math.min(total,max));drops.set(i,smelt);
+                for(int left=total-max;left>0;left-=max) drops.add(smelt.copyWithCount(Math.min(left,max)));
+            }}
             it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,10,2,true,3,new Vec3(0,.02,0),new Vec3(.03125,0,.03125));
         } else if(tool && metal.equals("midasium") && drops.stream().noneMatch(d->d.getItem() instanceof BlockItem || d.getItem()==block.getBlock().asItem()) && Math.random()<=(fortune+1)*0.3F) {
             List<ItemStack> compact=new ArrayList<>();
@@ -161,8 +166,8 @@ public final class ToolEffects {
         } else if(hoe && metal.equals("prometheum")) {
             boolean changed=false;
             if(block.getBlock() instanceof CropBlock || block.is(Blocks.MELON)) {
-                // Preserve the original precedence: (count + random < .5) ?1:2.
-                for(ItemStack drop:drops) if(Math.random()<0.5) {drop.setCount(drop.getCount()+Math.random()<0.5?1:2);changed=true;it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,20,1,true,6,Vec3.ZERO);}
+                // Each drop that wins the roll grows by one or two.
+                for(ItemStack drop:drops) if(Math.random()<0.5) {drop.grow(Math.random()<0.5?1:2);changed=true;it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,20,1,true,6,Vec3.ZERO);}
             } else if(block.is(BlockTags.LEAVES) || ToolBridge.grass(block)) {
                 for(int i=0;i<4;i++) {List<ItemStack> extra=Block.getDrops(block,level,pos,blockEntity,player,used);for(ItemStack drop:extra) {drops.add(drop);changed=true;}}
             }

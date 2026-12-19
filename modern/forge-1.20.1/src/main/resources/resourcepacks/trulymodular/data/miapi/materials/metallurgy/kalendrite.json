@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_kalendrite",
+  "translation": "miapi.material.metallurgy_kalendrite",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:kalendrite_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 7.0,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 212,
+  "enchantability": 19,
+  "mining_speed": 8.1,
+  "mining_level": 4,
+  "armor_durability_offset": 28,
+  "color": "E381EA",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:kalendrite_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:kalendrite_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:kalendrite_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:kalendrite_block",
+      "value": 9.0
+    }
+  ]
+}

@@ -55,7 +55,7 @@ public final class CapArtPack extends AbstractPackResources {
 
     @SubscribeEvent
     public static void addPack(AddPackFindersEvent event) {
-        if (event.getPackType() != PackType.CLIENT_RESOURCES || !ModList.get().isLoaded("thaumaturge")) return;
+        if (event.getPackType() != PackType.CLIENT_RESOURCES || !ModList.get().isLoaded("thaumaturge") || !it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeIntegration) return;
         PackLocationInfo location = new PackLocationInfo("metallurgy:thaumaturge_caps", Component.literal("Metallurgy wand caps"),
                 PackSource.BUILT_IN, Optional.empty());
         Pack.ResourcesSupplier resources = new Pack.ResourcesSupplier() {
@@ -77,7 +77,7 @@ public final class CapArtPack extends AbstractPackResources {
                 Map<String, byte[]> made = CapRecolour.build(path -> read(thaumaturge, path), path -> read(metallurgy, path),
                         thaumaturge.containsFile(CapRecolour.THAUM + "item/wand_cap_thaumium.png.mcmeta")
                                 ? thaumaturge.readFile(CapRecolour.THAUM + "item/wand_cap_thaumium.png.mcmeta") : null);
-                if (ModList.get().isLoaded("casters_gauntlet")) {
+                if (ModList.get().isLoaded("casters_gauntlet") && it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("casters_gauntlet")) {
                     JarContents gauntlet = ModList.get().getModFileById("casters_gauntlet").getFile().getContents();
                     CapRecolour.buildGauntlet(path -> read(gauntlet, path), path -> read(metallurgy, path), made);
                 }
@@ -101,7 +101,7 @@ public final class CapArtPack extends AbstractPackResources {
     private static synchronized Map<String, byte[]> gauntletAssets() {
         if (gauntletAssets == null) {
             Map<String, byte[]> found = new java.util.LinkedHashMap<>();
-            if (ModList.get().isLoaded("casters_gauntlet")) {
+            if (ModList.get().isLoaded("casters_gauntlet") && it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("casters_gauntlet")) {
                 JarContents metallurgy = ModList.get().getModFileById("metallurgy").getFile().getContents();
                 List<String> ids = new java.util.ArrayList<>();
                 for (Map.Entry<String, ThaumaturgeCompat.CapSpec> entry : ThaumaturgeCompat.CAP_SPECS.entrySet()) {

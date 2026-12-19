@@ -1,0 +1,57 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:carmot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:carmot_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 4.4,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 414,
+  "enchantability": 7,
+  "mining_speed": 4.9,
+  "mining_level": "metallurgy:incorrect_for_level_5",
+  "tier": 5,
+  "armor_durability": 19,
+  "toughness": 1.0,
+  "color": "C39C69",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:carmot_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "tool": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:carmot_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:carmot_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:carmot_block",
+      "value": 9.0
+    }
+  ]
+}

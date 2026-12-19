@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_hepatizon",
+  "translation": "miapi.material.metallurgy_hepatizon",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:hepatizon_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 7.2,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 761,
+  "enchantability": 29,
+  "mining_speed": 7.2,
+  "mining_level": 3,
+  "armor_durability_offset": -313,
+  "color": "D54B72",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:hepatizon_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:hepatizon_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:hepatizon_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:hepatizon_block",
+      "value": 9.0
+    }
+  ]
+}

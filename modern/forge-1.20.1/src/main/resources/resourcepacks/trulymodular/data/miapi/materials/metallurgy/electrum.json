@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_electrum",
+  "translation": "miapi.material.metallurgy_electrum",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:electrum_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.7,
+  "density": 2.8,
+  "flexibility": 2,
+  "durability": 366,
+  "enchantability": 17,
+  "mining_speed": 7.9,
+  "mining_level": 2,
+  "armor_durability_offset": 146,
+  "color": "EFEF57",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:electrum_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:electrum_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:electrum_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:electrum_block",
+      "value": 9.0
+    }
+  ]
+}

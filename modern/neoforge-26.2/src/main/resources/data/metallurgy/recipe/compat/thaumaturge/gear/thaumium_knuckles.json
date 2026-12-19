@@ -7,6 +7,10 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "thaumaturge"
+    },
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:thaumium_knuckles"
     }
   ],
   "type": "thaumaturge:arcane_workbench_shaped",

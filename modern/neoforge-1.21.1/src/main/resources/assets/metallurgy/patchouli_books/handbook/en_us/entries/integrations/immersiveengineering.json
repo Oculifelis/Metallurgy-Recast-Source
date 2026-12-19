@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:crusher",
       "title": "Immersive Engineering",
-      "text": "A supported External Heater can warm the Metallurgy Crusher or Alloyer. It spends the heater's energy budget and requires a valid recipe and output room to add useful processing progress."
+      "text": "A supported External Heater can warm the Metallurgy Crusher or Alloyer. It spends the heater's energy budget and requires a valid recipe and output room to add useful processing progress.",
+      "flag": "metallurgy:crusher"
     },
     {
       "type": "patchouli:text",

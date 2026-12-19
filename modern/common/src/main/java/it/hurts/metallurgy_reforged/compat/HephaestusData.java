@@ -12,7 +12,7 @@ public final class HephaestusData {
     /** Hephaestus HarvestTier ordinals for Metallurgy harvest levels0-6 (ordinal4 is gold). */
     private static final int[] TIERS={0,1,2,3,5,6,7};
     public static boolean enabled(String name) {
-        return GeneralConfig.tiCIntegration && Materials.BY_NAME.containsKey(name) && !Arrays.asList(GeneralConfig.tinkerMaterialsBlacklist).contains(name);
+        return it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("hephaestus") && Materials.BY_NAME.containsKey(name) && !Arrays.asList(GeneralConfig.tinkerMaterialsBlacklist).contains(name);
     }
     public static boolean accept(String path) {
         String name=null;

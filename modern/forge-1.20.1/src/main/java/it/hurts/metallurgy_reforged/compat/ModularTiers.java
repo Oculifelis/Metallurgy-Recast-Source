@@ -22,8 +22,8 @@ public final class ModularTiers {
     public static void register() {
         if (registered) return;
         registered = true;
-        boolean tetra = ModList.get().isLoaded("tetra");
-        if (!tetra && !ModList.get().isLoaded("silentgear") && !ModList.get().isLoaded("tconstruct")) return;
+        boolean tetra = it.hurts.metallurgy_reforged.config.GeneralConfig.tetraIntegration && ModList.get().isLoaded("tetra");
+        if (!tetra && !(it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("silentgear") && ModList.get().isLoaded("silentgear")) && !(it.hurts.metallurgy_reforged.config.GeneralConfig.tiCIntegration && ModList.get().isLoaded("tconstruct"))) return;
         Object previous = Tiers.NETHERITE;
         for (int level = 5; level <= 7; level++) {
             ResourceLocation id = new ResourceLocation("metallurgy", "level_" + level);

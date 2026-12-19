@@ -1,7 +1,7 @@
 package it.hurts.metallurgy_reforged.verification;
 
 import com.mojang.authlib.GameProfile;
-import it.hurts.metallurgy_reforged.content.Content;
+import it.hurts.metallurgy_reforged.content.*;
 import it.hurts.metallurgy_reforged.inventory.*;
 import it.hurts.metallurgy_reforged.material.Materials;
 import it.hurts.metallurgy_reforged.effect.*;
@@ -31,7 +31,7 @@ import java.util.UUID;
 
 public final class CoreGameTests {
     public static void materialStatsAndRegistrations(GameTestHelper helper) {
-        helper.assertTrue(Materials.ALL.size()==49,"All49 original material definitions");
+        helper.assertTrue(Materials.ALL.size()==48,"All48 materials that are not vanilla metals");
         int tools=0,armor=0;
         for(Materials.Definition material:Materials.ALL) {
             helper.assertTrue(!Content.stack(material.name()+"_ingot").isEmpty(),material.name()+" ingot exists");
@@ -46,7 +46,27 @@ public final class CoreGameTests {
                 helper.assertTrue((int)TestAttributes.amount(chest,EquipmentSlot.CHEST,Attributes.ARMOR)==material.defense(2),material.name()+" chestplate defense");
             }
         }
-        helper.assertTrue(tools==39 && armor==41,"Original tool/armor set counts");
+        helper.assertTrue(tools==38 && armor==40,"Original tool/armor set counts");
+        helper.succeed();
+    }
+
+    /** Ids saved by older versions load as the vanilla copper things. */
+    public static void oldCopperIdsLoadAsVanilla(GameTestHelper helper) {
+        var ops=helper.getLevel().registryAccess().createSerializationContext(net.minecraft.nbt.NbtOps.INSTANCE);
+        Content.BLOCK_MAP.keySet().forEach(name->helper.assertTrue(!name.contains("copper"),"No copper block left: "+name));
+        Content.ITEM_MAP.keySet().forEach(name->helper.assertTrue(!name.contains("copper") || name.equals("copper_dust"),"No copper item but the dust: "+name));
+        OldCopper.ITEMS.forEach((old,current)->{
+            CompoundTag saved=new CompoundTag();saved.putString("id","metallurgy:"+old);saved.putInt("count",3);
+            ItemStack loaded=ItemStack.CODEC.parse(ops,saved).getOrThrow();
+            helper.assertTrue(loaded.getCount()==3 && net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(loaded.getItem()).toString().equals(current),old+" loads as "+current);
+        });
+        OldCopper.BLOCKS.forEach((old,current)->{
+            CompoundTag saved=new CompoundTag();saved.putString("Name","metallurgy:"+old);
+            var loaded=net.minecraft.world.level.block.state.BlockState.CODEC.parse(ops,saved).getOrThrow();
+            helper.assertTrue(net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(loaded.getBlock()).toString().equals(current),old+" block loads as "+current);
+        });
+        OldCopper.FLUIDS.forEach((old,current)->helper.assertTrue(net.minecraft.core.registries.BuiltInRegistries.FLUID.getKey(net.minecraft.core.registries.BuiltInRegistries.FLUID.getValue(net.minecraft.resources.Identifier.fromNamespaceAndPath("metallurgy",old))).toString().equals(current),old+" fluid loads as "+current));
+        helper.assertTrue(!Content.stack("copper_dust").isEmpty(),"Copper dust stays");
         helper.succeed();
     }
 
@@ -179,12 +199,13 @@ public final class CoreGameTests {
         level.setBlockAndUpdate(crusherPos,Content.BLOCK_MAP.get("crusher").get().defaultBlockState());
         level.setBlockAndUpdate(alloyPos,Content.BLOCK_MAP.get("alloyer").get().defaultBlockState());
         MachineEntity crusher=(MachineEntity)level.getBlockEntity(crusherPos),alloyer=(MachineEntity)level.getBlockEntity(alloyPos);
-        crusher.setItem(0,Content.stack("copper_ore"));crusher.setItem(1,new ItemStack(Items.COAL));
-        ItemStack copper=Content.stack("copper_ingot");copper.setCount(3);
+        crusher.setItem(0,new ItemStack(Items.COPPER_ORE));crusher.setItem(1,new ItemStack(Items.COAL));
+        ItemStack copper=new ItemStack(Items.COPPER_INGOT);copper.setCount(3);
         alloyer.setItem(0,Content.stack("tin_ingot"));alloyer.setItem(1,copper);alloyer.setItem(2,new ItemStack(Items.COAL));
         var top=new TestTransferHandler(level.getCapability(Capabilities.Item.BLOCK,crusherPos,Direction.UP));
         var bottom=new TestTransferHandler(level.getCapability(Capabilities.Item.BLOCK,crusherPos,Direction.DOWN));
-        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==3,"Crusher top/bottom automation slot sets");
+        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==4,"Crusher top/bottom automation slot sets");
+        helper.assertTrue(crusher.canTakeItemThroughFace(1,new ItemStack(Items.BUCKET),Direction.DOWN) && !crusher.canTakeItemThroughFace(1,new ItemStack(Items.COAL),Direction.DOWN),"Bottom takes only an empty bucket from the fuel slot");
         helper.assertTrue(!top.insertItem(0,new ItemStack(Items.DIAMOND),true).isEmpty(),"Top refuses non-crushable input");
         helper.assertTrue(bottom.insertItem(0,Content.stack("copper_dust"),true).getCount()==1,"Output refuses automation insertion");
         helper.runAfterDelay(145,()->{
@@ -203,7 +224,7 @@ public final class CoreGameTests {
         BlockPos pos=helper.absolutePos(new BlockPos(3,2,3));
         level.setBlockAndUpdate(pos,Content.BLOCK_MAP.get("crusher").get().defaultBlockState());
         MachineEntity crusher=(MachineEntity)level.getBlockEntity(pos);
-        crusher.setItem(0,Content.stack("copper_ore"));crusher.setItem(1,Content.stack("ignatius_fuel"));
+        crusher.setItem(0,new ItemStack(Items.COPPER_ORE));crusher.setItem(1,Content.stack("ignatius_fuel"));
         helper.assertTrue(level.recipeAccess().byKey(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.RECIPE,net.minecraft.resources.Identifier.fromNamespaceAndPath("metallurgy","legacy/block/crusher"))).isPresent(),"Converted original crusher crafting recipe loaded");
         helper.assertTrue(level.recipeAccess().byKey(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.RECIPE,net.minecraft.resources.Identifier.fromNamespaceAndPath("metallurgy","smelting/tartarite_dust"))).isPresent(),"Original metal dust smelting loaded");
         helper.runAfterDelay(49,()->{
@@ -223,7 +244,7 @@ public final class CoreGameTests {
             grid.clearContent();ItemStack input=Content.stack("tartarite_"+form);input.setDamageValue(20);
             input.set(net.minecraft.core.component.DataComponents.CUSTOM_NAME,net.minecraft.network.chat.Component.literal("Retained name"));
             grid.setItem(4,input);grid.setItem(1,Content.stack("amordrine_block"));
-            grid.setItem(3,Content.stack("copper_block"));grid.setItem(5,Content.stack("steel_block"));grid.setItem(7,Content.stack("bronze_block"));
+            grid.setItem(3,new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(net.minecraft.resources.Identifier.withDefaultNamespace("copper_block"))));grid.setItem(5,Content.stack("steel_block"));grid.setItem(7,Content.stack("bronze_block"));
             var recipe=helper.getLevel().recipeAccess().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING,grid.asCraftInput(),helper.getLevel());
             helper.assertTrue(recipe.isPresent(),"Native Paragon recipe matches "+form);
             ItemStack output=recipe.get().value().assemble(grid.asCraftInput());
@@ -554,6 +575,8 @@ public final class CoreGameTests {
         zombie.getAttribute(Attributes.ARMOR).setBaseValue(0);
         zombie.setHealth(50);zombie.setNoAi(true);zombie.setNoGravity(true);
         zombie.setItemSlot(EquipmentSlot.HEAD,new ItemStack(Items.CARVED_PUMPKIN)); // Zero armor; prevents random daylight damage in delayed assertions.
+        // Skip the random spawn gear: Black Steel armour or weapons would cut the damage the tests measure.
+        try(State state=VersionBridge.entity(zombie)) { state.flag("spawn_equipment_tried",true); }
         level.addFreshEntity(zombie);
         return zombie;
     }
@@ -596,7 +619,21 @@ public final class CoreGameTests {
     }
     private static Player player(ServerLevel level) { return FakePlayerFactory.get(level,new GameProfile(UUID.randomUUID(),"MetalTest")); }
     private static net.minecraft.server.level.ServerPlayer chamberPlayer(GameTestHelper helper) {
-        return helper.makeMockServerPlayerInLevel();
+        if(!net.neoforged.fml.ModList.get().isLoaded("curios")) return helper.makeMockServerPlayerInLevel();
+        // Mock players never negotiate mod channels, and Curios (pulled in by Fundamentum) sends its sync packet
+        // while the player list adds them. Same mock player, joined to the level only, with packets dropped.
+        ServerLevel level=helper.getLevel();
+        var cookie=net.minecraft.server.network.CommonListenerCookie.createInitial(new GameProfile(UUID.randomUUID(),"test-mock-player"),false);
+        net.minecraft.server.level.ServerPlayer p=new net.minecraft.server.level.ServerPlayer(level.getServer(),level,cookie.gameProfile(),cookie.clientInformation()) {
+            @Override public net.minecraft.world.level.GameType gameMode() { return net.minecraft.world.level.GameType.CREATIVE; }
+        };
+        var connection=new net.minecraft.network.Connection(net.minecraft.network.protocol.PacketFlow.SERVERBOUND);
+        new io.netty.channel.embedded.EmbeddedChannel(connection);
+        new net.minecraft.server.network.ServerGamePacketListenerImpl(level.getServer(),connection,p,cookie) {
+            @Override public void send(net.minecraft.network.protocol.Packet<?> packet,@org.jetbrains.annotations.Nullable io.netty.channel.ChannelFutureListener listener) {}
+        };
+        level.addNewPlayer(p);
+        return p;
     }
     private static void close(GameTestHelper helper,float actual,float expected,String label) { helper.assertTrue(Math.abs(actual-expected)<0.001F,label+" expected"+expected+" actual"+actual); }
 }

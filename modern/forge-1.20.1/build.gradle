@@ -3,6 +3,16 @@ buildscript {
     dependencies { classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT' }
 }
 plugins { id 'java'; id 'net.minecraftforge.gradle' version '6.0.54' }
+
+// Finds a file in this checkout's folder or the nearest parent folder that has it (sibling projects,
+// shared libs). A property set on the command line or in gradle.properties still wins.
+def nearby = { String rel ->
+    for (def d = projectDir; d != null; d = d.parentFile) {
+        def f = new File(d, rel)
+        if (f.exists()) return f
+    }
+    return new File(projectDir.parentFile, rel)
+}
 apply plugin: 'org.spongepowered.mixin'
 minecraft {
     mappings channel: 'official', version: '1.20.1'
@@ -17,7 +27,7 @@ repositories { maven { url = 'https://api.modrinth.com/maven'; content { include
 dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'; annotationProcessor 'org.spongepowered:mixin:0.8.5:processor' }
 tasks.named('jar').configure { finalizedBy 'reobfJar' }
 
-version = '1.4.13.2'
+version = '1.4.14'
 group = 'it.hurts.metallurgy_reforged'
 base { archivesName = 'metallurgy-recast-1.20.1-forge' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -44,6 +54,7 @@ dependencies {
     compileOnly fg.deobf('slimeknights.tconstruct:TConstruct:1.20.1-3.12.1.237')
     compileOnly fg.deobf('slimeknights.mantle:Mantle:1.20.1-1.11.115')
     compileOnly fg.deobf('maven.modrinth:spartan-weaponry:4U6gwadt')
+    compileOnly fg.deobf('maven.modrinth:modular-item-api:W9uZWbXR')
 }
 
 // Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
@@ -52,3 +63,22 @@ afterEvaluate {
     def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
     if (releaseJar != null) releaseJar.archiveFileName.set("metallurgy-${project.minecraft_version}-${releaseVersion}.jar")
 }
+
+repositories {
+    maven {
+        url = uri(providers.gradleProperty("fundamentumRepo").getOrElse(nearby("Fundamentum/repo").path))
+        content { includeGroup "com.fundamentum" }
+    }
+}
+dependencies {
+    implementation fg.deobf("com.fundamentum:fundamentum-forge:1.20.1-2.6.0")
+}
+
+// Fundamentum's published pom pulls Curios into the dev runtime.
+repositories {
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+}
+dependencies { runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:5.14.1+1.20.1") }

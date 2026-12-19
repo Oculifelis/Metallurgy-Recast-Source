@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:mithril"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:mithril_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 8.5,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 1111,
+  "enchantability": 18,
+  "mining_speed": 9.0,
+  "mining_level": "metallurgy:incorrect_for_level_5",
+  "tier": 5,
+  "armor_durability": 21,
+  "toughness": 2.0,
+  "color": "69D3BE",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:mithril_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:mithril_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:mithril_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:mithril_block",
+      "value": 9.0
+    }
+  ]
+}

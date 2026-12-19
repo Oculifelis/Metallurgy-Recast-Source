@@ -8,7 +8,7 @@ import net.minecraft.world.entity.player.Player;
 import java.util.*;
 public final class CompanionArmor {
     public static void damaged(LivingEntity owner,DamageSource source) {
-        int level=EquipmentEffects.armorLevel(owner,"damascus_steel");
+        if(Content.PIER_KNIGHT==null) return;int level=EquipmentEffects.armorLevel(owner,"damascus_steel");
         if(level==0 || !(source.getEntity() instanceof LivingEntity attacker) || !(owner.level() instanceof ServerLevel world)) return;
         var randomPiece=owner.getItemBySlot(EquipmentEffects.ARMOR_SLOTS.get(owner.getRandom().nextInt(4)));
         if(owner instanceof Player player && VersionBridge.cooldown(player,randomPiece)!=0) return;

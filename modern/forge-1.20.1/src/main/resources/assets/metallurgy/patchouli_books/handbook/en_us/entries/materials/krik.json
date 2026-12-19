@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:krik_ingot",
       "title": "Making Krik",
-      "text": "Make this alloy in an Alloyer:$(br2)1 Lutetium + 1 Osmium = 2 Krik"
+      "text": "Make this alloy in an Alloyer:$(br2)1 Lutetium + 1 Osmium = 2 Krik$(br2)Or with netherite:$(br)1 Lutetium + 1 Netherite Scrap = 2 Krik"
     },
     {
       "type": "patchouli:text",

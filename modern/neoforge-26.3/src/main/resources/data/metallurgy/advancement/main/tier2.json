@@ -2,8 +2,10 @@
   "parent": "metallurgy:main/root",
   "display": {
     "icon": {
-      "nbt": "{\"tier_showcase\": 0.3}",
-      "id": "metallurgy:copper_pickaxe"
+      "components": {
+        "minecraft:custom_data": "{\"tier_showcase\": 0.3}"
+      },
+      "id": "minecraft:copper_pickaxe"
     },
     "frame": "goal",
     "title": {

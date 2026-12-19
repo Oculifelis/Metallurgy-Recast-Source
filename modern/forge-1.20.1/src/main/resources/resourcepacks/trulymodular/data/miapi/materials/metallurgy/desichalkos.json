@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_desichalkos",
+  "translation": "miapi.material.metallurgy_desichalkos",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:desichalkos_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 6.7,
+  "density": 4.6,
+  "flexibility": 1,
+  "durability": 2232,
+  "enchantability": 21,
+  "mining_speed": 10.0,
+  "mining_level": 6,
+  "armor_durability_offset": -440,
+  "color": "8159DD",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:desichalkos_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:desichalkos_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:desichalkos_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:desichalkos_block",
+      "value": 9.0
+    }
+  ]
+}

@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:zinc_buckler",
       "title": "Zinc Buckler",
-      "text": "A quick defensive option with 396 durability. Hold use to block for up to two seconds. Releasing, timing out, or taking a blocked hit starts a 1.5-second cooldown."
+      "text": "A quick defensive option with 396 durability. Hold use to block for up to two seconds. Releasing, timing out, or taking a blocked hit starts a 1.5-second cooldown.",
+      "flag": "metallurgy:shields"
     },
     {
       "type": "patchouli:text",
@@ -15,10 +16,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/zinc_buckler"
+      "recipe": "metallurgy:legacy/gadget/zinc_buckler",
+      "flag": "metallurgy:shields"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:zinc_buckler": 2
-  }
+  },
+  "flag": "metallurgy:shields"
 }

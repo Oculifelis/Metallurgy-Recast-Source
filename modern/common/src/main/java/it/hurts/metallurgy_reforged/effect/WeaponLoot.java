@@ -12,6 +12,8 @@ import java.util.*;
 public final class WeaponLoot {
     public static void apply(LivingEntity victim,DamageSource source,Collection<ItemEntity> drops) {
         if(!(victim.level() instanceof ServerLevel level)) return;
+        // Player death drops are the player's own inventory, never bonus loot.
+        if(victim instanceof net.minecraft.world.entity.player.Player) return;
         LivingEntity direct=source.getDirectEntity() instanceof LivingEntity living?living:null;
         LivingEntity owner=source.getEntity() instanceof LivingEntity living?living:null;
         if(owner!=null && EquipmentEffects.weapon(owner).equals("eximite") && level.dimension()==Level.END) {
@@ -21,10 +23,16 @@ public final class WeaponLoot {
         int looting=VersionBridge.looting(direct);
         String metal=EquipmentEffects.weapon(direct);
         if(metal.equals("ignatius") && Math.random()<(looting+1)/4F) {
+            List<ItemEntity> extra=new ArrayList<>();
             for(ItemEntity drop:drops) {
                 ItemStack input=drop.getItem(),result=VersionBridge.smelt(level,input);
-                if(!result.isEmpty()) { result.setCount(input.getCount());drop.setItem(result); }
+                if(!result.isEmpty()) {
+                    int total=result.getCount()*input.getCount(),max=Math.max(1,result.getMaxStackSize());
+                    result.setCount(Math.min(total,max));drop.setItem(result);
+                    for(int left=total-max;left>0;left-=max) extra.add(new ItemEntity(level,drop.getX(),drop.getY(),drop.getZ(),result.copyWithCount(Math.min(left,max))));
+                }
             }
+            drops.addAll(extra);
             it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,victim.blockPosition(),metal,15,2,true,3,new net.minecraft.world.phys.Vec3(0,.04,0),new net.minecraft.world.phys.Vec3(.03125,0,.03125));
         } else if(metal.equals("midasium") && Math.random()<=(looting+1)*0.3F) {
             List<ItemStack> equipment=new ArrayList<>();

@@ -124,7 +124,7 @@ public final class AllEquipmentEffects {
             ItemStack stack=iterator.next().getItem();if(!equipment(stack)) continue;
             String metal=EquipmentEffects.enabledMaterial(stack,EquipmentEffects.Category.ALL);
             if(metal.equals("sanguinite")) iterator.remove();
-            else if(!keep && metal.equals("amordrine")) { player.getInventory().add(stack);iterator.remove(); }
+            else if(!keep && metal.equals("amordrine")) { player.getInventory().add(stack);if(stack.isEmpty()) iterator.remove(); }
         }
     }
     public static void clone(Player original,Player replacement,boolean death) {

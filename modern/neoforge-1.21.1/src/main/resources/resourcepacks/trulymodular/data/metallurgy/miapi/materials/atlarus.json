@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:atlarus"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:atlarus_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 8.0,
+  "density": 4.6,
+  "flexibility": 1,
+  "durability": 1750,
+  "enchantability": 22,
+  "mining_speed": 11.0,
+  "mining_level": "metallurgy:incorrect_for_level_6",
+  "tier": 5,
+  "armor_durability": 55,
+  "toughness": 3.3,
+  "color": "F2CB59",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:atlarus_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:atlarus_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:atlarus_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:atlarus_block",
+      "value": 9.0
+    }
+  ]
+}

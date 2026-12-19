@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:crusher",
       "title": "A Small Metal Workshop",
-      "text": "A practical order is Furnace, Crusher, Alloyer, then Sublimation Chamber. Keep separate chests for ores, dusts, and ingots so it is easy to see what an alloy needs."
+      "text": "A practical order is Furnace, Crusher, Alloyer, then Sublimation Chamber. Keep separate chests for ores, dusts, and ingots so it is easy to see what an alloy needs.",
+      "flag": "metallurgy:crusher"
     },
     {
       "type": "patchouli:text",

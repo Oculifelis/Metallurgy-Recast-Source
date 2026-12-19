@@ -15,7 +15,7 @@ public final class ExternalHeat {
             catch(ReflectiveOperationException exception) {throw new IllegalStateException("Unsupported Immersive Engineering external heater API",exception);}
         }
     }
-    public static Object capability() {return ModList.get().isLoaded("immersiveengineering")?Binding.CAPABILITY:null;}
+    public static Object capability() {return ModList.get().isLoaded("immersiveengineering") && it.hurts.metallurgy_reforged.config.GeneralConfig.immersiveEngineeringIntegration?Binding.CAPABILITY:null;}
     public static Object wrap(MachineEntity machine) {
         if(capability()==null) return null;
         return Proxy.newProxyInstance(Binding.TYPE.getClassLoader(),new Class<?>[]{Binding.TYPE},(proxy,method,args)->switch(method.getName()) {

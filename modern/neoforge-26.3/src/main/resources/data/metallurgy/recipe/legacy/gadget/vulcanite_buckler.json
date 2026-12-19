@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:vulcanite_buckler"
+    },
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:flint_and_vulcanite"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "FV ",
@@ -13,11 +23,5 @@
   "result": {
     "id": "metallurgy:vulcanite_buckler",
     "count": 1
-  },
-  "neoforge:conditions": [
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:vulcanite_buckler"
-    }
-  ]
+  }
 }

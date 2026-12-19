@@ -11,14 +11,15 @@ public final class OptionalPacks {
     public static void register(net.neoforged.bus.api.IEventBus bus) {bus.addListener(OptionalPacks::packs);}
     private static void packs(AddPackFindersEvent event) {
         if(event.getPackType()==PackType.CLIENT_RESOURCES) {
+            if(GeneralConfig.vanillaCopperTextures) clientPack(event,"vanilla_copper");
             if(GeneralConfig.spartanWeaponryIntegration && ModList.get().isLoaded(it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.SPARTAN)) clientPack(event,"spartan");
             return;
         }
         if(event.getPackType()!=PackType.SERVER_DATA) return;
         pack(event,"core_tiers");
-        if(ModList.get().isLoaded("enderio")) pack(event,"enderio");
-        if(GeneralConfig.silentGemsIntegration && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
-        if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("hephaestus")) pack(event,"hephaestus");
+        if(GeneralConfig.enderIOIntegration && ModList.get().isLoaded("enderio")) pack(event,"enderio");
+        if(it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("silentgear") && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
+        if(it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("hephaestus") && ModList.get().isLoaded("hephaestus")) pack(event,"hephaestus");
         if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("tconstruct")) pack(event,"tconstruct");
         // Above Thaumaturge, because it replaces some of Thaumaturge's own recipes.
         if(GeneralConfig.thaumaturgeIntegration && ModList.get().isLoaded("thaumaturge")) pack(event,"thaumaturge",Pack.Position.TOP);

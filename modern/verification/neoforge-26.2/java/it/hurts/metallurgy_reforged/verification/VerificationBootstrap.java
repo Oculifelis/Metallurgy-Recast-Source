@@ -10,6 +10,7 @@ public final class VerificationBootstrap {
     @SubscribeEvent public static void register(RegisterEvent event) {
         event.register(Registries.TEST_FUNCTION,helper->{
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","materialstatsandregistrations"),CoreGameTests::materialStatsAndRegistrations);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","oldcopperidsloadasvanilla"),CoreGameTests::oldCopperIdsLoadAsVanilla);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","chestpersistenceautomationandshiftclick"),CoreGameTests::chestPersistenceAutomationAndShiftClick);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","brokenchestdropsinventoryonce"),CoreGameTests::brokenChestDropsInventoryOnce);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","divinegraceownershipregression"),CoreGameTests::divineGraceOwnershipRegression);

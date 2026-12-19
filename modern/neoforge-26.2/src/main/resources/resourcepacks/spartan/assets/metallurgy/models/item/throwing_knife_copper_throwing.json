@@ -1,6 +1,0 @@
-{
-  "parent": "spartan_weaponry_unofficial:item/base/throwing_knife_throwing",
-  "textures": {
-    "layer0": "metallurgy:item/spartan/copper/throwing_knife"
-  }
-}

@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:sublimation_chamber",
       "title": "Sublimation Chamber",
-      "text": "The Sublimation Chamber turns a batch of metal into a timed area effect. Right-click the top with the required metal blocks and a side with furnace fuel. The selected effect, remaining metal, fuel, and active time are shown near the crosshair while"
+      "text": "The Sublimation Chamber turns a batch of metal into a timed area effect. Right-click the top with the required metal blocks and a side with furnace fuel. The selected effect, remaining metal, fuel, and active time are shown near the crosshair while",
+      "flag": "metallurgy:sublimation_chamber"
     },
     {
       "type": "patchouli:text",
@@ -107,10 +108,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/sublimation_chamber"
+      "recipe": "metallurgy:legacy/block/sublimation_chamber",
+      "flag": "metallurgy:sublimation_chamber"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:sublimation_chamber": 18
-  }
+  },
+  "flag": "metallurgy:sublimation_chamber"
 }

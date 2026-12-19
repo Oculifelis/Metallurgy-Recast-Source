@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:rubracium_gauntlet",
+    {
+      "id": "metallurgy:rubracium_gauntlet",
+      "required": false
+    },
     "metallurgy:adamantine_pickaxe",
     "metallurgy:amordrine_pickaxe",
     "metallurgy:angmallen_pickaxe",

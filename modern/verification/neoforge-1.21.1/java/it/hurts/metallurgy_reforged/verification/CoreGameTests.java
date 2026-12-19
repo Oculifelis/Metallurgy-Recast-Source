@@ -192,7 +192,8 @@ public final class CoreGameTests {
         alloyer.setItem(0,Content.stack("tin_ingot"));alloyer.setItem(1,copper);alloyer.setItem(2,new ItemStack(Items.COAL));
         var top=level.getCapability(Capabilities.ItemHandler.BLOCK,crusherPos,Direction.UP);
         var bottom=level.getCapability(Capabilities.ItemHandler.BLOCK,crusherPos,Direction.DOWN);
-        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==3,"Crusher top/bottom automation slot sets");
+        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==4,"Crusher top/bottom automation slot sets");
+        helper.assertTrue(crusher.canTakeItemThroughFace(1,new ItemStack(Items.BUCKET),Direction.DOWN) && !crusher.canTakeItemThroughFace(1,new ItemStack(Items.COAL),Direction.DOWN),"Bottom takes only an empty bucket from the fuel slot");
         helper.assertTrue(!top.insertItem(0,new ItemStack(Items.DIAMOND),true).isEmpty(),"Top refuses non-crushable input");
         helper.assertTrue(bottom.insertItem(0,Content.stack("copper_dust"),true).getCount()==1,"Output refuses automation insertion");
         helper.runAfterDelay(145,()->{
@@ -584,6 +585,8 @@ public final class CoreGameTests {
         zombie.getAttribute(Attributes.ARMOR).setBaseValue(0);
         zombie.setHealth(50);zombie.setNoAi(true);zombie.setNoGravity(true);
         zombie.setItemSlot(EquipmentSlot.HEAD,new ItemStack(Items.CARVED_PUMPKIN)); // Zero armor; prevents random daylight damage in delayed assertions.
+        // Skip the random spawn gear: Black Steel armour or weapons would cut the damage the tests measure.
+        try(State state=VersionBridge.entity(zombie)) { state.flag("spawn_equipment_tried",true); }
         level.addFreshEntity(zombie);
         return zombie;
     }

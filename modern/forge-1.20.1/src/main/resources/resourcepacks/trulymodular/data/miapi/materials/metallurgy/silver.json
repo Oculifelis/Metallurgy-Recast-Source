@@ -1,0 +1,47 @@
+{
+  "key": "metallurgy_silver",
+  "translation": "miapi.material.metallurgy_silver",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:silver_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 6.4,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 75,
+  "enchantability": 19,
+  "mining_speed": 11.2,
+  "mining_level": 2,
+  "armor_durability_offset": 53,
+  "color": "CDD3D3",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:silver_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "handheld": {
+      "smite_damage": "2"
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:silver_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:silver_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:silver_block",
+      "value": 9.0
+    }
+  ]
+}

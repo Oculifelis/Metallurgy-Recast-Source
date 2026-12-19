@@ -30,6 +30,12 @@ public final class ProcessingAccess {
         return false;
     }
     public static boolean pair(Level level,ItemStack first,ItemStack second) {return entries(level).stream().anyMatch(e->e.definition.kind().equals("alloyer") && e.definition.orientation(first,second,false)!=0);}
+    /** Largest batch any chamber recipe takes of this item, 0 when none does. */
+    public static int chamberLimit(Level level,ItemStack stack) {
+        int limit=0;
+        for(var entry:entries(level)) {var d=entry.definition;if(d.kind().equals("chamber") && d.orientation(stack,ItemStack.EMPTY,false)!=0) limit=Math.max(limit,d.amounts().get(0));}
+        return limit;
+    }
     public static ProcessingDefinition chamber(Level level,ItemStack stack,boolean exact) {
         for(var entry:entries(level)) {var d=entry.definition;if(d.kind().equals("chamber") && d.orientation(stack,ItemStack.EMPTY,exact)!=0) return d;}
         return null;

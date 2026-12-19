@@ -10,6 +10,6 @@ import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 
 @EventBusSubscriber(modid="metallurgy",bus=EventBusSubscriber.Bus.MOD,value=Dist.CLIENT)
 public final class ClientSetup {
-    @SubscribeEvent public static void setup(RegisterMenuScreensEvent event) { event.register(Content.CHEST_MENU.get(),ChestScreen::new);event.register(Content.MACHINE_MENU.get(),MachineScreen::new); }
-    @SubscribeEvent public static void renderers(EntityRenderersEvent.RegisterRenderers event) { event.registerBlockEntityRenderer(Content.CHEST_ENTITY.get(),ChestRenderer::new);event.registerBlockEntityRenderer(Content.CHAMBER_ENTITY.get(),ChamberRenderer::new);event.registerEntityRenderer(Content.PIER_KNIGHT.get(),PierKnightRenderer::new);event.registerEntityRenderer(Content.VULCANITE_TNT_ENTITY.get(),VulcaniteTntRenderer::new); }
+    @SubscribeEvent public static void setup(RegisterMenuScreensEvent event) { if(Content.CHEST_MENU!=null) event.register(Content.CHEST_MENU.get(),ChestScreen::new);if(Content.MACHINE_MENU!=null) event.register(Content.MACHINE_MENU.get(),MachineScreen::new); }
+    @SubscribeEvent public static void renderers(EntityRenderersEvent.RegisterRenderers event) { if(Content.CHEST_ENTITY!=null) event.registerBlockEntityRenderer(Content.CHEST_ENTITY.get(),ChestRenderer::new);if(Content.CHAMBER_ENTITY!=null) event.registerBlockEntityRenderer(Content.CHAMBER_ENTITY.get(),ChamberRenderer::new);if(Content.PIER_KNIGHT!=null) event.registerEntityRenderer(Content.PIER_KNIGHT.get(),PierKnightRenderer::new);if(Content.VULCANITE_TNT_ENTITY!=null) event.registerEntityRenderer(Content.VULCANITE_TNT_ENTITY.get(),VulcaniteTntRenderer::new); }
 }

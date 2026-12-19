@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:brass"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:brass_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 6.2,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 895,
+  "enchantability": 8,
+  "mining_speed": 6.8,
+  "mining_level": "metallurgy:incorrect_for_level_2",
+  "tier": 3,
+  "armor_durability": 14,
+  "toughness": 3.0,
+  "color": "CDAA3A",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:brass_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:brass_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:brass_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:brass_block",
+      "value": 9.0
+    }
+  ]
+}

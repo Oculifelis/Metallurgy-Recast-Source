@@ -1,4 +1,19 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "metallurgy:content_enabled",
+          "content": "metallurgy:thaumium_buckler"
+        },
+        {
+          "type": "metallurgy:content_enabled",
+          "content": "metallurgy:thaumium_knuckles"
+        }
+      ]
+    }
+  ],
   "category": "metallurgy:metallurgy",
   "name": "research.metallurgy.thaumium_gadgets.title",
   "parents": [

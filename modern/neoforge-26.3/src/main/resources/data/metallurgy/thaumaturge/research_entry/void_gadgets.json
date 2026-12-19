@@ -1,4 +1,19 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "metallurgy:content_enabled",
+          "content": "metallurgy:void_buckler"
+        },
+        {
+          "type": "metallurgy:content_enabled",
+          "content": "metallurgy:void_gauntlet"
+        }
+      ]
+    }
+  ],
   "category": "metallurgy:metallurgy",
   "name": "research.metallurgy.void_gadgets.title",
   "parents": [

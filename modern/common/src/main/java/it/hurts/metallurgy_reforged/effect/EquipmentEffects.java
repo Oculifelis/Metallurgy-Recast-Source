@@ -71,6 +71,8 @@ public final class EquipmentEffects {
         for(EquipmentSlot slot:ARMOR_SLOT_ARRAY) if(!armorMetal(entity.getItemBySlot(slot)).isEmpty()) return true;
         return false;
     }
+    /** Pieces worn, ignoring this installation's effect roster. The client uses it to send requests; the server checks its own roster. */
+    public static int wornArmorLevel(LivingEntity entity,String metal) { return rawArmorLevel(entity,metal); }
     private static int rawArmorLevel(LivingEntity entity,String metal) {
         int count=0;
         for(EquipmentSlot slot:ARMOR_SLOT_ARRAY) {

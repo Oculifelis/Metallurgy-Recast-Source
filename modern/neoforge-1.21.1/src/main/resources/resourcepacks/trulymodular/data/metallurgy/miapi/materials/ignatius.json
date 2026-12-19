@@ -1,0 +1,51 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:ignatius"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:ignatius_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.4,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 84,
+  "enchantability": 11,
+  "mining_speed": 4.0,
+  "mining_level": "metallurgy:incorrect_for_level_4",
+  "tier": 5,
+  "armor_durability": 5,
+  "toughness": 0.0,
+  "color": "FD9663",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:ignatius_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "default": {
+      "immolate": "1",
+      "fire_proof": true
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:ignatius_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:ignatius_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:ignatius_block",
+      "value": 9.0
+    }
+  ]
+}

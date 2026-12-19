@@ -11,6 +11,7 @@ public final class VerificationBootstrap {
         event.register(Registries.TEST_FUNCTION,helper->{
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","nativecookingfuelconfiguration"),CoreGameTests::nativeCookingFuelConfiguration);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","materialstatsandregistrations"),CoreGameTests::materialStatsAndRegistrations);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","oldcopperidsloadasvanilla"),CoreGameTests::oldCopperIdsLoadAsVanilla);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","chestpersistenceautomationandshiftclick"),CoreGameTests::chestPersistenceAutomationAndShiftClick);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","brokenchestdropsinventoryonce"),CoreGameTests::brokenChestDropsInventoryOnce);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","divinegraceownershipregression"),CoreGameTests::divineGraceOwnershipRegression);

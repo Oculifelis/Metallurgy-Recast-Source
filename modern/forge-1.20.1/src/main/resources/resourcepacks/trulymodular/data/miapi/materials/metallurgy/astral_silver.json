@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_astral_silver",
+  "translation": "miapi.material.metallurgy_astral_silver",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:astral_silver_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.8,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 523,
+  "enchantability": 36,
+  "mining_speed": 8.5,
+  "mining_level": 3,
+  "armor_durability_offset": -283,
+  "color": "1D52A3",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:astral_silver_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:astral_silver_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:astral_silver_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:astral_silver_block",
+      "value": 9.0
+    }
+  ]
+}

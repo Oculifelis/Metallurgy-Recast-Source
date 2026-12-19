@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:shadow_iron"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:shadow_iron_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 8.9,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 118,
+  "enchantability": 9,
+  "mining_speed": 6.4,
+  "mining_level": "metallurgy:incorrect_for_level_4",
+  "tier": 5,
+  "armor_durability": 17,
+  "toughness": 0.0,
+  "color": "806C72",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:shadow_iron_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:shadow_iron_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:shadow_iron_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:shadow_iron_block",
+      "value": 9.0
+    }
+  ]
+}

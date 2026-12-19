@@ -10,13 +10,18 @@ public final class Materials {
     public record Definition(String name, float hardness, float blastResistance, int oreLevel,
                              int color, JsonObject armor, JsonObject tool, JsonObject original) {
         public boolean hasArmor() { return armor != null; }
+        public int oreLight() { return oreLevel >= 5 && it.hurts.metallurgy_reforged.config.GeneralConfig.enableOreLight ? 5 : 0; }
         public boolean hasTools() { return tool != null; }
         public float tool(String key, float fallback) { return number(tool, key, fallback); }
         public float armor(String key, float fallback) { return number(armor, key, fallback); }
         public int defense(int index) { return armor.getAsJsonArray("damage_reduction").get(index).getAsInt(); }
     }
 
+    /** Metals Minecraft itself provides on this version. Only their dust is registered. */
+    public static final Set<String> VANILLA;
+    /** Every metal Metallurgy provides items for. */
     public static final List<Definition> ALL;
+    /** Every known metal, vanilla ones included. */
     public static final Map<String, Definition> BY_NAME;
     static {
         List<Definition> entries = new ArrayList<>();
@@ -34,12 +39,23 @@ public final class Materials {
         } catch (IOException | RuntimeException exception) {
             throw new ExceptionInInitializerError(exception);
         }
-        ALL = List.copyOf(entries);
+        VANILLA = vanilla();
+        ALL = entries.stream().filter(entry -> !VANILLA.contains(entry.name())).toList();
         Map<String, Definition> map = new LinkedHashMap<>();
-        for (Definition value : ALL) {
+        for (Definition value : entries) {
             if (map.put(value.name(), value) != null) throw new IllegalStateException("Duplicate material " + value.name());
         }
         BY_NAME = Collections.unmodifiableMap(map);
+    }
+    private static Set<String> vanilla() {
+        try (InputStream stream = Materials.class.getResourceAsStream("/assets/metallurgy/vanilla_metals.json")) {
+            if (stream == null) return Set.of();
+            Set<String> names = new HashSet<>();
+            for (JsonElement name : JsonParser.parseReader(new InputStreamReader(stream, StandardCharsets.UTF_8)).getAsJsonArray()) names.add(name.getAsString());
+            return Set.copyOf(names);
+        } catch (IOException exception) {
+            throw new ExceptionInInitializerError(exception);
+        }
     }
 
     /** Metals that also have a deepslate ore, metallurgy:deepslate_<metal>_ore. */

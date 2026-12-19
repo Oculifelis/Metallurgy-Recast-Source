@@ -19,7 +19,7 @@ public final class JeiCrafting {
     private static final List<String> FORMS=List.of("sword","pickaxe","axe","shovel","hoe","helmet","chestplate","leggings","boots");
     private static boolean rule(String kind) {return !it.hurts.metallurgy_reforged.client.ProcessingClient.craftingRule(kind).isEmpty();}
     public static void subtypes(ISubtypeRegistration registration) {
-        List<String> items=new ArrayList<>();items.add("ore_detector");for(String form:FORMS) items.add("tartarite_"+form);
+        List<String> items=new ArrayList<>();if(it.hurts.metallurgy_reforged.config.ContentAvailability.registered("ore_detector")) items.add("ore_detector");for(String form:FORMS) items.add("tartarite_"+form);
         for(String id:items) registration.registerSubtypeInterpreter(Content.ITEM_MAP.get(id).get(),new ISubtypeInterpreter<ItemStack>() {
             @Override public Object getSubtypeData(ItemStack stack,UidContext context) {String value=subtype(stack);return value.isEmpty()?null:value;}
         });
@@ -32,11 +32,11 @@ public final class JeiCrafting {
     private static net.minecraft.world.item.crafting.display.SlotDisplay display(ItemStack stack) {return new net.minecraft.world.item.crafting.display.SlotDisplay.ItemStackSlotDisplay(net.minecraft.world.item.ItemStackTemplate.fromNonEmptyStack(stack));}
     public static void recipes(IRecipeRegistration registration) {
         List<RecipeHolder<CraftingRecipe>> recipes=new ArrayList<>();
-        var metals=Materials.ALL.stream().filter(m->m.oreLevel()>=0).toList();
-        if(rule("detector") && metals.size()>=3) {
+        var metals=Materials.BY_NAME.values().stream().filter(m->m.oreLevel()>=0).toList();
+        if(it.hurts.metallurgy_reforged.config.ContentAvailability.registered("ore_detector") && rule("detector") && metals.size()>=3) {
             for(int count=1;count<=3;count++) for(int offset=0;offset<metals.size();offset++) {
                 var inputs=new ArrayList<ItemStack>();inputs.add(Content.stack("ore_detector"));
-                for(int n=0;n<count;n++) inputs.add(Content.stack(metals.get((offset+n)%metals.size()).name()+"_ingot"));
+                for(int n=0;n<count;n++) inputs.add(Content.shared(metals.get((offset+n)%metals.size()).name(),"ingot"));
                 var programmed=DetectorCrafting.assemble(inputs);if(programmed.isEmpty()) continue;
                 var builder=registration.getVanillaRecipeFactory().createShapedRecipeBuilder(CraftingBookCategory.MISC,display(programmed));
                 define(builder,'D',inputs.get(0));define(builder,'I',inputs.get(1));builder.pattern("DI");
@@ -48,9 +48,9 @@ public final class JeiCrafting {
             }
             registration.addItemStackInfo(Content.stack("ore_detector"),Component.translatable("jei.metallurgy.detector_programming"));
         }
-        if(rule("paragon")) for(var metal:Materials.ALL) {
+        if(rule("paragon")) for(var metal:Materials.BY_NAME.values()) {
             if(metal.name().equals("tartarite") || !metal.hasTools() && !metal.hasArmor() || !ContentAvailability.enabled("metallurgy:"+metal.name()+"_block")) continue;
-            var block=Content.stack(metal.name()+"_block");
+            var block=Content.shared(metal.name(),"block");
             for(String form:FORMS) {
                 var equipment=Content.stack("tartarite_"+form);if(!ContentAvailability.enabled(VersionBridge.itemId(equipment))) continue;
                 List<ItemStack> grid=List.of(ItemStack.EMPTY,block,ItemStack.EMPTY,block,equipment,block,ItemStack.EMPTY,block,ItemStack.EMPTY);

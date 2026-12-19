@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:electrum_chest"
+    {
+      "id": "metallurgy:electrum_chest",
+      "required": false
+    }
   ]
 }

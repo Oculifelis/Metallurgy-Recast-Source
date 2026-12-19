@@ -7,7 +7,8 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:ore_detector",
       "title": "Ore Detector",
-      "text": "Craft an empty Ore Detector with one to three nonalloy metal ingots to program it. Its three lights follow the chosen metals. Craft the detector by itself to clear its program before choosing new materials."
+      "text": "Craft an empty Ore Detector with one to three nonalloy metal ingots to program it. Its three lights follow the chosen metals. Craft the detector by itself to clear its program before choosing new materials.",
+      "flag": "metallurgy:ore_detector"
     },
     {
       "type": "patchouli:text",
@@ -19,10 +20,12 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/ore_detector"
+      "recipe": "metallurgy:legacy/gadget/ore_detector",
+      "flag": "metallurgy:ore_detector"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:ore_detector": 3
-  }
+  },
+  "flag": "metallurgy:ore_detector"
 }

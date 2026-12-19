@@ -1,0 +1,47 @@
+{
+  "key": "metallurgy_angmallen",
+  "translation": "miapi.material.metallurgy_angmallen",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:angmallen_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.7,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 164,
+  "enchantability": 32,
+  "mining_speed": 7.2,
+  "mining_level": 2,
+  "armor_durability_offset": -36,
+  "color": "C9B080",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:angmallen_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "tool": {
+      "fortune": "1"
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:angmallen_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:angmallen_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:angmallen_block",
+      "value": 9.0
+    }
+  ]
+}

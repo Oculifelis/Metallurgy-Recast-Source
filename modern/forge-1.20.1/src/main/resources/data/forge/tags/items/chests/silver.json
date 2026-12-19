@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:silver_chest"
+    {
+      "id": "metallurgy:silver_chest",
+      "required": false
+    }
   ]
 }

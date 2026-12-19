@@ -26,8 +26,10 @@ public final class JeiPlugin implements IModPlugin {
     public record View(String id,String source,String kind,List<List<ItemStack>> inputs,ItemStack output,String effect,int duration,float xp) {}
     private static final Map<String,RecipeType<View>> TYPES=Map.of("crusher",RecipeType.create("metallurgy","crusher",View.class),"alloyer",RecipeType.create("metallurgy","alloyer",View.class),"chamber",RecipeType.create("metallurgy","sublimation_chamber",View.class));
     @Override public ResourceLocation getPluginUid() {return ResourceLocation.fromNamespaceAndPath("metallurgy","native_recipes");}
+    /** Machines that are switched on. Empty when the JEI switch is off. */
+    private static final List<String> KINDS=it.hurts.metallurgy_reforged.config.GeneralConfig.jeiIntegration?java.util.stream.Stream.of("crusher","alloyer","chamber").filter(kind->it.hurts.metallurgy_reforged.config.ContentAvailability.registered(kind.equals("chamber")?"sublimation_chamber":kind)).toList():List.of();
     @Override public void registerItemSubtypes(ISubtypeRegistration registration) {JeiCrafting.subtypes(registration);}
-    @Override public void registerCategories(IRecipeCategoryRegistration registration) {for(String kind:List.of("crusher","alloyer","chamber")) registration.addRecipeCategories(new Category(kind,registration.getJeiHelpers().getGuiHelper()));}
+    @Override public void registerCategories(IRecipeCategoryRegistration registration) {for(String kind:KINDS) registration.addRecipeCategories(new Category(kind,registration.getJeiHelpers().getGuiHelper()));}
     public static List<View> views() {
         var result=new ArrayList<View>();var level=Minecraft.getInstance().level;if(level==null) return result;
         for(var entry:ProcessingAccess.entries(level)) {
@@ -44,10 +46,11 @@ public final class JeiPlugin implements IModPlugin {
         result.sort(Comparator.comparing(View::id));return result;
     }
     @Override public void registerRecipes(IRecipeRegistration registration) {
+        if(!it.hurts.metallurgy_reforged.config.GeneralConfig.jeiIntegration) return;
         JeiCrafting.recipes(registration);
-        var views=views();for(var kind:TYPES.keySet()) registration.addRecipes(TYPES.get(kind),views.stream().filter(v->v.kind.equals(kind)).toList());
+        var views=views();for(var kind:KINDS) registration.addRecipes(TYPES.get(kind),views.stream().filter(v->v.kind.equals(kind)).toList());
         for(String id:List.of("tar_ore","tar","bitumen")) registration.addItemStackInfo(Content.stack(id),Component.translatable("description.jei_compat.tar_processing"));
-        registration.addItemStackInfo(Content.stack("lemurite_shield"),Component.translatable("description.jei_compat.invisibility_shield"));
+        if(it.hurts.metallurgy_reforged.config.ContentAvailability.registered("lemurite_shield")) registration.addItemStackInfo(Content.stack("lemurite_shield"),Component.translatable("description.jei_compat.invisibility_shield"));
         registration.addItemStackInfo(Content.stack("thermite_dust"),Component.translatable("description.jei_compat.thermite"));
         fluidInfo(registration,registration.getJeiHelpers().getPlatformFluidHelper());
         registration.addItemStackInfo(List.of(Content.stack("krik_helmet"),Content.stack("krik_chestplate"),Content.stack("krik_leggings"),Content.stack("krik_boots")),Component.translatable("description.jei_compat.krik_armor"));
@@ -56,9 +59,9 @@ public final class JeiPlugin implements IModPlugin {
         var fluid=it.hurts.metallurgy_reforged.fluid.FluidContent.ENTRIES.get("molten_thermite").still.get();
         registration.addIngredientInfo(helper.create(fluid.builtInRegistryHolder(),1000),helper.getFluidIngredientType(),Component.translatable("description.jei_compat.thermite"));
     }
-    @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {for(String kind:TYPES.keySet()) registration.addRecipeCatalyst(Content.stack(kind.equals("chamber")?"sublimation_chamber":kind),TYPES.get(kind));}
+    @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {for(String kind:KINDS) registration.addRecipeCatalyst(Content.stack(kind.equals("chamber")?"sublimation_chamber":kind),TYPES.get(kind));}
     @Override public void registerRecipeTransferHandlers(IRecipeTransferRegistration registration) {
-        for(String kind:List.of("crusher","alloyer")) registration.addRecipeTransferHandler(new IRecipeTransferInfo<MachineMenu,View>() {
+        for(String kind:List.of("crusher","alloyer")) if(KINDS.contains(kind)) registration.addRecipeTransferHandler(new IRecipeTransferInfo<MachineMenu,View>() {
             @Override public Class<MachineMenu> getContainerClass() {return MachineMenu.class;}
             @Override public Optional<MenuType<MachineMenu>> getMenuType() {return Optional.of(Content.MACHINE_MENU.get());}
             @Override public RecipeType<View> getRecipeType() {return TYPES.get(kind);}
@@ -71,7 +74,7 @@ public final class JeiPlugin implements IModPlugin {
     @Override public void registerGuiHandlers(IGuiHandlerRegistration registration) {
         registration.addGuiContainerHandler(it.hurts.metallurgy_reforged.client.MachineScreen.class,new mezz.jei.api.gui.handlers.IGuiContainerHandler<it.hurts.metallurgy_reforged.client.MachineScreen>() {
             @Override public Collection<mezz.jei.api.gui.handlers.IGuiClickableArea> getGuiClickableAreas(it.hurts.metallurgy_reforged.client.MachineScreen screen,double x,double y) {
-                boolean alloy=screen.getMenu().alloy;return List.of(mezz.jei.api.gui.handlers.IGuiClickableArea.createBasic(alloy?40:93,32,7,33,TYPES.get(alloy?"alloyer":"crusher")));
+                boolean alloy=screen.getMenu().alloy;if(!KINDS.contains(alloy?"alloyer":"crusher")) return List.of();return List.of(mezz.jei.api.gui.handlers.IGuiClickableArea.createBasic(alloy?40:93,32,7,33,TYPES.get(alloy?"alloyer":"crusher")));
             }
         });
     }

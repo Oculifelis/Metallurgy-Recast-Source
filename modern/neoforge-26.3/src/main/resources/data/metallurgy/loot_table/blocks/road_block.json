@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:road_block"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {

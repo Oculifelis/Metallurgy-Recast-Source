@@ -1,0 +1,50 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:sanguinite"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:sanguinite_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 11.0,
+  "density": 3.8,
+  "flexibility": 0,
+  "durability": 666,
+  "enchantability": 25,
+  "mining_speed": 11.0,
+  "mining_level": "metallurgy:incorrect_for_level_5",
+  "tier": 5,
+  "armor_durability": 175,
+  "toughness": 4.0,
+  "color": "C34F4F",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:sanguinite_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "properties": {
+    "default": {
+      "leeching": "4"
+    }
+  },
+  "items": [
+    {
+      "item": "metallurgy:sanguinite_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:sanguinite_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:sanguinite_block",
+      "value": 9.0
+    }
+  ]
+}

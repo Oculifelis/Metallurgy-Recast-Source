@@ -2,7 +2,9 @@
   "parent": "metallurgy:main/tier2",
   "display": {
     "icon": {
-      "nbt": "{\"tier_showcase\": 0.3}",
+      "components": {
+        "minecraft:custom_data": "{\"tier_showcase\": 0.3}"
+      },
       "id": "metallurgy:black_steel_pickaxe"
     },
     "frame": "goal",

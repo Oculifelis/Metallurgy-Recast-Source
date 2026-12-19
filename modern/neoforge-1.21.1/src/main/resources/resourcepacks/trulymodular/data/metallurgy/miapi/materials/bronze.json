@@ -1,0 +1,45 @@
+{
+  "translation": {
+    "translate": "miapi.material.metallurgy:bronze"
+  },
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:bronze_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 5.2,
+  "density": 4.6,
+  "flexibility": 1,
+  "durability": 224,
+  "enchantability": 16,
+  "mining_speed": 7.0,
+  "mining_level": "metallurgy:incorrect_for_level_2",
+  "tier": 3,
+  "armor_durability": 25,
+  "toughness": 1.0,
+  "color": "CB8B4B",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:bronze_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:bronze_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:bronze_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:bronze_block",
+      "value": 9.0
+    }
+  ]
+}

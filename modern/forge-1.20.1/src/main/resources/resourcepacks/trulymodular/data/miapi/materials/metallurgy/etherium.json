@@ -1,0 +1,42 @@
+{
+  "key": "metallurgy_etherium",
+  "translation": "miapi.material.metallurgy_etherium",
+  "icon": {
+    "type": "item",
+    "item": "metallurgy:etherium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "hardness": 9.0,
+  "density": 2.8,
+  "flexibility": 3,
+  "durability": 2056,
+  "enchantability": 30,
+  "mining_speed": 16.0,
+  "mining_level": 6,
+  "armor_durability_offset": 2312,
+  "color": "A6C69B",
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "metallurgy:etherium_ingot"
+  },
+  "textures": [
+    "metallic",
+    "bright"
+  ],
+  "items": [
+    {
+      "item": "metallurgy:etherium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "metallurgy:etherium_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "metallurgy:etherium_block",
+      "value": 9.0
+    }
+  ]
+}
