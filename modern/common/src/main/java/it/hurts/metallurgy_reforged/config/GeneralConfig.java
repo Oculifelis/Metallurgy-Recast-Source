@@ -26,7 +26,7 @@ public class GeneralConfig {
     public static boolean thaumaturgeIntegration = true;
 
     @Config.Name("Unify Metals Shared With Thaumaturge")
-    @Config.Comment("When Thaumaturge is installed, metals both mods have (brass, quicksilver) are made only Thaumaturge's way, so there is one item, not two")
+    @Config.Comment("When Thaumaturge is installed, brass and quicksilver are made only Thaumaturge's way, and Metallurgy's quicksilver turns into Thaumaturge's. Thaumaturge's brass and quicksilver smelt into Metallurgy ingots for Metallurgy gear, and nine drops make Thaumaturge's quicksilver, even when this is off")
     @Config.RequiresMcRestart
     public static boolean thaumaturgeUnifyMetals = true;
 
@@ -103,7 +103,7 @@ public class GeneralConfig {
 	public static boolean enableOreParticles = true;
 
 	@Config.Name("Should High Tier Ore emit light")
-	@Config.Comment("Ore blocks with a harvest level of 5 or more give off light level 5")
+	@Config.Comment("Set this to true to make ore blocks that have a harvest level higher than 5 to emit light [default: false]")
 	@Config.RequiresWorldRestart
 	public static boolean enableOreLight = true;
 
@@ -157,61 +157,6 @@ public class GeneralConfig {
 	@Config.Name("Spartan Weaponry Integration")
 	@Config.Comment("Set to false to disable Spartan Weaponry integration (WARNING: integration items use up a lot of IDs!)")
 	public static boolean spartanWeaponryIntegration = true;
-
-	@Config.Name("Silent Gear Integration")
-	@Config.Comment("Set to false to disable the Silent Gear materials. The older Silent's Gems switch also turns them off")
-	@Config.RequiresMcRestart
-	public static boolean silentGearIntegration = true;
-
-	@Config.Name("Hephaestus Integration")
-	@Config.Comment("Set to false to disable the Hephaestus materials and casting. The Tinkers' Construct switch also turns them off")
-	@Config.RequiresMcRestart
-	public static boolean hephaestusIntegration = true;
-
-	@Config.Name("Caster's Gauntlet Integration")
-	@Config.Comment("Set to false to disable the Caster's Gauntlet parts. The Thaumaturge switch also turns them off")
-	@Config.RequiresMcRestart
-	public static boolean castersGauntletIntegration = true;
-
-	@Config.Name("Immersive Engineering Integration")
-	@Config.Comment("Set to false to stop the External Heater from heating Metallurgy machines")
-	@Config.RequiresMcRestart
-	public static boolean immersiveEngineeringIntegration = true;
-
-	@Config.Name("Ender IO Integration")
-	@Config.Comment("Set to false to disable the Ender IO alloy smelting and grinding recipes")
-	@Config.RequiresMcRestart
-	public static boolean enderIOIntegration = true;
-
-	@Config.Name("Mekanism Integration")
-	@Config.Comment("Set to false to disable the Mekanism recipes")
-	@Config.RequiresMcRestart
-	public static boolean mekanismIntegration = true;
-
-	@Config.Name("Thermal Integration")
-	@Config.Comment("Set to false to disable the Thermal machine recipes")
-	@Config.RequiresMcRestart
-	public static boolean thermalIntegration = true;
-
-	@Config.Name("JEI Integration")
-	@Config.Comment("Set to false to hide the machine recipe pages in Just Enough Items")
-	@Config.RequiresMcRestart
-	public static boolean jeiIntegration = true;
-
-	@Config.Name("Throwing Disc Integration")
-	@Config.Comment("Set to false to disable the Metallurgy discs for Throwing Disc")
-	@Config.RequiresMcRestart
-	public static boolean throwingDiscIntegration = true;
-
-	@Config.Name("Truly Modular Integration")
-	@Config.Comment("Set to false to disable the Metallurgy materials for Truly Modular")
-	@Config.RequiresMcRestart
-	public static boolean trulyModularIntegration = true;
-
-	@Config.Name("Vanilla Copper Textures")
-	@Config.Comment("Minecraft 26 and newer only: gives vanilla copper tools and armor the Metallurgy copper look")
-	@Config.RequiresMcRestart
-	public static boolean vanillaCopperTextures = true;
 
 	// Runtime loading is handled by ConfigFiles; original field names remain stable.
 	

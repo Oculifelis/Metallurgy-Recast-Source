@@ -32,8 +32,8 @@ import java.util.function.Supplier;
 
 public final class Content {
     public static final DeferredRegister<EntityType<?>> ENTITIES=DeferredRegister.create(Registries.ENTITY_TYPE,"metallurgy");
-    public static final Supplier<EntityType<PierKnight>> PIER_KNIGHT=!on("pierknight")?null:ENTITIES.register("pierknight",()->EntityType.Builder.of(PierKnight::new,MobCategory.CREATURE).sized(0.6F,1.8F).clientTrackingRange(10).updateInterval(3).build("metallurgy:pierknight"));
-    public static final Supplier<EntityType<it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt>> VULCANITE_TNT_ENTITY=!on("metallurgy_primed_tnt")?null:ENTITIES.register("metallurgy_primed_tnt",()->EntityType.Builder.<it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt>of(it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt::new,MobCategory.MISC).sized(0.98F,0.98F).clientTrackingRange(4).updateInterval(1).build("metallurgy:metallurgy_primed_tnt"));
+    public static final Supplier<EntityType<PierKnight>> PIER_KNIGHT=ENTITIES.register("pierknight",()->EntityType.Builder.of(PierKnight::new,MobCategory.CREATURE).sized(0.6F,1.8F).clientTrackingRange(10).updateInterval(3).build("metallurgy:pierknight"));
+    public static final Supplier<EntityType<it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt>> VULCANITE_TNT_ENTITY=ENTITIES.register("metallurgy_primed_tnt",()->EntityType.Builder.<it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt>of(it.hurts.metallurgy_reforged.entity.VulcanitePrimedTnt::new,MobCategory.MISC).sized(0.98F,0.98F).clientTrackingRange(4).updateInterval(1).build("metallurgy:metallurgy_primed_tnt"));
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, "metallurgy");
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Registries.BLOCK, "metallurgy");
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES = DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, "metallurgy");
@@ -45,7 +45,7 @@ public final class Content {
     public static final Supplier<Feature<net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration>> TAR_LAKE=FEATURES.register("tar_lake",TarLakeFeature::new);
     public static final DeferredRegister<RecipeSerializer<?>> RECIPE_SERIALIZERS=DeferredRegister.create(Registries.RECIPE_SERIALIZER,"metallurgy");
     public static final Supplier<RecipeSerializer<ParagonRecipe>> PARAGON_RECIPE=RECIPE_SERIALIZERS.register("tartarite_paragon_shaped",()->new SimpleCraftingRecipeSerializer<>(ParagonRecipe::new));
-    public static final Supplier<RecipeSerializer<it.hurts.metallurgy_reforged.recipe.DetectorRecipe>> DETECTOR_RECIPE=!on("ore_detector_shapeless")?null:RECIPE_SERIALIZERS.register("ore_detector_shapeless",()->new SimpleCraftingRecipeSerializer<>(it.hurts.metallurgy_reforged.recipe.DetectorRecipe::new));
+    public static final Supplier<RecipeSerializer<it.hurts.metallurgy_reforged.recipe.DetectorRecipe>> DETECTOR_RECIPE=RECIPE_SERIALIZERS.register("ore_detector_shapeless",()->new SimpleCraftingRecipeSerializer<>(it.hurts.metallurgy_reforged.recipe.DetectorRecipe::new));
     public static final DeferredRegister<SoundEvent> SOUNDS=DeferredRegister.create(Registries.SOUND_EVENT,"metallurgy");
     public static final Map<String,Supplier<SoundEvent>> SOUND_MAP=new LinkedHashMap<>();
     public static final Supplier<BlockEntityType<MachineEntity>> MACHINE_ENTITY;
@@ -58,7 +58,7 @@ public final class Content {
     public static final Supplier<MenuType<MetalChestMenu>> CHEST_MENU;
 
     static {
-        for(String sound:List.of("alloyer_ambience","alloyer_impact","alloyer_windup","crusher_ambience","crusher_impact","crusher_windup","sublimation_chamber_ambience","sublimation_chamber_windup","metal_detector_beep_1","metal_detector_beep_2","metal_detector_beep_3","metal_detector_ping")) if(on(sound)) SOUND_MAP.put(sound,SOUNDS.register(sound,()->SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("metallurgy",sound))));
+        for(String sound:List.of("alloyer_ambience","alloyer_impact","alloyer_windup","crusher_ambience","crusher_impact","crusher_windup","sublimation_chamber_ambience","sublimation_chamber_windup","metal_detector_beep_1","metal_detector_beep_2","metal_detector_beep_3","metal_detector_ping")) SOUND_MAP.put(sound,SOUNDS.register(sound,()->SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("metallurgy",sound))));
         for(String id:List.of("gold_dust","iron_dust","bitumen","tar","potash","sulfur_dust","thermite_dust","ignatius_fuel","phosphorus")) item(id,()->new Item(new Item.Properties()));
         item("potash_fertilizer",()->new it.hurts.metallurgy_reforged.gadget.PotashFertilizerItem(new Item.Properties()));
         item("etherium_goggles",()->new it.hurts.metallurgy_reforged.gadget.GogglesItem(new Item.Properties()));
@@ -71,12 +71,12 @@ public final class Content {
             item(id,()->new it.hurts.metallurgy_reforged.gadget.GadgetItem(id,id.equals("brass_knuckles")?new Item.Properties().durability(250):id.equals("rubracium_gauntlet")?new Item.Properties().durability(it.hurts.metallurgy_reforged.config.GadgetsConfig.Gauntlet.gauntletMaxDamage):id.equals("ore_detector")?new Item.Properties().stacksTo(1):new Item.Properties()));
         for(String id:List.of("lemurite_shield","zinc_buckler","vulcanite_buckler","ceruclase_shield","orichalcum_buckler"))
             item(id,()->new it.hurts.metallurgy_reforged.gadget.MetallurgyShieldItem(id,new Item.Properties().durability(switch(id) {case "lemurite_shield"->256;case "zinc_buckler"->396;case "vulcanite_buckler"->662;case "ceruclase_shield"->500;default->413;})));
-        if(on("ice_shield")) BLOCK_MAP.put("ice_shield",BLOCKS.register("ice_shield",()->new it.hurts.metallurgy_reforged.gadget.IceShieldBlock(BlockBehaviour.Properties.of().strength(0.5F,1200).friction(0.98F).noOcclusion().noLootTable().sound(SoundType.GLASS))));
+        BLOCK_MAP.put("ice_shield",BLOCKS.register("ice_shield",()->new it.hurts.metallurgy_reforged.gadget.IceShieldBlock(BlockBehaviour.Properties.of().strength(0.5F,1200).friction(0.98F).noOcclusion().noLootTable().sound(SoundType.GLASS))));
         for(String id:List.of("crusher","alloyer")) block(id,()->new MachineBlock(id.equals("alloyer"),BlockBehaviour.Properties.of().strength(6,4.8F).requiresCorrectToolForDrops().noOcclusion().sound(SoundType.METAL)));
-        MACHINE_ENTITY=!on("processing_machine")?null:BLOCK_ENTITIES.register("processing_machine",()->BlockEntityType.Builder.of(MachineEntity::new,java.util.stream.Stream.of("crusher","alloyer").filter(Content::on).map(id->BLOCK_MAP.get(id).get()).toArray(Block[]::new)).build(null));
+        MACHINE_ENTITY=BLOCK_ENTITIES.register("processing_machine",()->BlockEntityType.Builder.of(MachineEntity::new,BLOCK_MAP.get("crusher").get(),BLOCK_MAP.get("alloyer").get()).build(null));
         block("sublimation_chamber",()->new ChamberBlock(BlockBehaviour.Properties.of().strength(6,4.8F).requiresCorrectToolForDrops().noOcclusion().sound(SoundType.METAL).lightLevel(state->state.getValue(ChamberBlock.LIT)?8:0)));
-        CHAMBER_ENTITY=!on("sublimation_chamber")?null:BLOCK_ENTITIES.register("sublimation_chamber",()->BlockEntityType.Builder.of(ChamberEntity::new,BLOCK_MAP.get("sublimation_chamber").get()).build(null));
-        MACHINE_MENU=!on("processing_machine")?null:MENUS.register("processing_machine",()->IMenuTypeExtension.create(MachineMenu::fromNetwork));
+        CHAMBER_ENTITY=BLOCK_ENTITIES.register("sublimation_chamber",()->BlockEntityType.Builder.of(ChamberEntity::new,BLOCK_MAP.get("sublimation_chamber").get()).build(null));
+        MACHINE_MENU=MENUS.register("processing_machine",()->IMenuTypeExtension.create(MachineMenu::fromNetwork));
         for (Materials.Definition material : Materials.ALL) {
             String name = material.name();
             for (String form : List.of("ingot", "dust", "nugget")) item(name + "_" + form, () -> new Item(new Item.Properties()));
@@ -122,9 +122,9 @@ public final class Content {
         CHEST_SIZES.put("rubracium", 90); CHEST_SIZES.put("platinum", 108);
         CHEST_SIZES.forEach((metal, slots) -> block(metal + "_chest", () -> new MetalChestBlock(slots,
             BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(6,10.8F).requiresCorrectToolForDrops().sound(SoundType.METAL).noOcclusion())));
-        CHEST_ENTITY=!on("metal_chest")?null:BLOCK_ENTITIES.register("metal_chest", () -> BlockEntityType.Builder.of(MetalChestEntity::new,
+        CHEST_ENTITY = BLOCK_ENTITIES.register("metal_chest", () -> BlockEntityType.Builder.of(MetalChestEntity::new,
             CHEST_SIZES.keySet().stream().map(m -> BLOCK_MAP.get(m + "_chest").get()).toArray(Block[]::new)).build(null));
-        CHEST_MENU=!on("metal_chest")?null:MENUS.register("metal_chest", () -> IMenuTypeExtension.create(MetalChestMenu::fromNetwork));
+        CHEST_MENU = MENUS.register("metal_chest", () -> IMenuTypeExtension.create(MetalChestMenu::fromNetwork));
         TABS.register("metallurgy", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.metallurgy"))
             .icon(() -> stack("tartarite_ingot")).displayItems((parameters, output) -> ITEM_MAP.forEach((id,item) -> {if(it.hurts.metallurgy_reforged.config.ContentAvailability.enabled("metallurgy:"+id)) output.accept(item.get());})).build());
     }
@@ -134,15 +134,13 @@ public final class Content {
         ENTITIES.register(bus);bus.addListener(Content::entityAttributes);
         FEATURES.register(bus);RECIPE_SERIALIZERS.register(bus);SOUNDS.register(bus); ITEMS.register(bus); BLOCKS.register(bus); BLOCK_ENTITIES.register(bus); MENUS.register(bus); TABS.register(bus); ARMOR.register(bus);
     }
-    private static void entityAttributes(net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent event) {if(PIER_KNIGHT!=null) event.put(PIER_KNIGHT.get(),PierKnight.attributes().build()); }
+    private static void entityAttributes(net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent event) { event.put(PIER_KNIGHT.get(),PierKnight.attributes().build()); }
 
-    /** False when the config turns this feature off: nothing is registered and the item and block helpers return null. */
-    private static boolean on(String path) { return it.hurts.metallurgy_reforged.config.ContentAvailability.registered(path); }
-    public static Supplier<Item> item(String id, Supplier<Item> factory) {if(!on(id)) return null;
+    public static Supplier<Item> item(String id, Supplier<Item> factory) {
         Supplier<Item> result = ITEMS.register(id, factory); ITEM_MAP.put(id, result); return result;
     }
 
-    public static Supplier<Block> block(String id, Supplier<Block> factory) {if(!on(id)) return null;
+    public static Supplier<Block> block(String id, Supplier<Block> factory) {
         Supplier<Block> result = BLOCKS.register(id, factory); BLOCK_MAP.put(id, result);
         item(id, () -> id.endsWith("_chest") ? new MetalChestItem(result.get(), new Item.Properties()) : id.endsWith("_ore") ? new LockedOreItem(result.get(), new Item.Properties()) : new BlockItem(result.get(), new Item.Properties())); return result;
     }
@@ -162,8 +160,8 @@ public final class Content {
         private final int requiredLevel;
         private final Materials.Definition material;
         MetalOre(Materials.Definition data, boolean deepslate) {
-            super(deepslate ? BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(data.hardness()*1.5F, data.blastResistance()*0.6F).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE).lightLevel(state -> data.oreLight())
-                : BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(data.hardness(), data.blastResistance()*0.6F).requiresCorrectToolForDrops().lightLevel(state -> data.oreLight()));
+            super(deepslate ? BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(data.hardness()*1.5F, data.blastResistance()*0.6F).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)
+                : BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(data.hardness(), data.blastResistance()*0.6F).requiresCorrectToolForDrops());
             requiredLevel = data.oreLevel();material=data;
         }
         @Override public void animateTick(BlockState state,net.minecraft.world.level.Level world,BlockPos pos,net.minecraft.util.RandomSource random) {it.hurts.metallurgy_reforged.client.OreParticles.block(world,pos,random,material);}

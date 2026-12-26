@@ -10,7 +10,6 @@ import net.neoforged.neoforge.transfer.item.VanillaContainerWrapper;
 public final class Metallurgy {
     public Metallurgy(IEventBus bus) {
         it.hurts.metallurgy_reforged.config.ConfigBootstrap.initialize();
-        if(net.neoforged.fml.ModList.get().isLoaded("patchouli")) it.hurts.metallurgy_reforged.compat.HandbookFlags.apply();
         it.hurts.metallurgy_reforged.config.ContentCondition.register(bus);
         it.hurts.metallurgy_reforged.config.IntegrationCondition.register(bus);
         it.hurts.metallurgy_reforged.recipe.ProcessingRegistration.register(bus);
@@ -18,9 +17,9 @@ public final class Metallurgy {
         it.hurts.metallurgy_reforged.advancement.Advancements.register(bus);
         it.hurts.metallurgy_reforged.compat.OptionalPacks.register(bus);
         Content.register(bus);
-        if(net.neoforged.fml.ModList.get().isLoaded("hephaestus_tools") && it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("hephaestus"))
+        if(net.neoforged.fml.ModList.get().isLoaded("hephaestus_tools"))
             it.hurts.metallurgy_reforged.compat.hephaestus.HephaestusTraits.register(bus);
-        if(net.neoforged.fml.ModList.get().isLoaded("thaumaturge") && it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeIntegration)
+        if(net.neoforged.fml.ModList.get().isLoaded("thaumaturge"))
             it.hurts.metallurgy_reforged.compat.thaumaturge.ThaumaturgeCompat.register(bus);
         if(net.neoforged.fml.ModList.get().isLoaded(it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.SPARTAN) && it.hurts.metallurgy_reforged.config.GeneralConfig.spartanWeaponryIntegration)
             it.hurts.metallurgy_reforged.compat.spartan.SpartanIntegration.register(bus);
@@ -43,8 +42,8 @@ public final class Metallurgy {
             event.registerItem(Capabilities.Fluid.ITEM,
                 (stack,access)->new net.neoforged.neoforge.transfer.fluid.BucketResourceHandler(access),entry.bucket.get());
         }
-        if(Content.CHEST_ENTITY!=null) event.registerBlockEntity(Capabilities.Item.BLOCK,Content.CHEST_ENTITY.get(),(chest,side)->VanillaContainerWrapper.of(chest));
-        if(Content.MACHINE_ENTITY!=null) event.registerBlockEntity(Capabilities.Item.BLOCK,Content.MACHINE_ENTITY.get(),(machine,side)->new net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper(machine,side));
-        if(Content.CHAMBER_ENTITY!=null) event.registerBlockEntity(Capabilities.Item.BLOCK,Content.CHAMBER_ENTITY.get(),(machine,side)->new net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper(machine,side));
+        event.registerBlockEntity(Capabilities.Item.BLOCK,Content.CHEST_ENTITY.get(),(chest,side)->VanillaContainerWrapper.of(chest));
+        event.registerBlockEntity(Capabilities.Item.BLOCK,Content.MACHINE_ENTITY.get(),(machine,side)->new net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper(machine,side));
+        event.registerBlockEntity(Capabilities.Item.BLOCK,Content.CHAMBER_ENTITY.get(),(machine,side)->new net.neoforged.neoforge.transfer.item.WorldlyContainerWrapper(machine,side));
     }
 }

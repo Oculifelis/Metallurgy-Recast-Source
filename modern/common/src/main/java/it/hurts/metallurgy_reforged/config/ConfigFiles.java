@@ -9,7 +9,7 @@ import java.util.*;
 /** Restart-scoped JSON config, loaded before content registration. Existing user files are never reset. */
 public final class ConfigFiles {
     private static final Gson GSON=new GsonBuilder().setPrettyPrinting().create();
-    private static final List<Class<?>> ROOTS=java.util.stream.Stream.of(GeneralConfig.class,RegistrationConfig.class,FeaturesConfig.class,EffectsRosterConfig.class,EffectTweaksConfig.class,GadgetsConfig.class,WorldGenerationConfig.class).flatMap(type->type.isAnnotationPresent(Config.class)?java.util.stream.Stream.of(type):Arrays.stream(type.getDeclaredClasses()).filter(child->child.isAnnotationPresent(Config.class))).toList();
+    private static final List<Class<?>> ROOTS=java.util.stream.Stream.of(GeneralConfig.class,RegistrationConfig.class,EffectsRosterConfig.class,EffectTweaksConfig.class,GadgetsConfig.class,WorldGenerationConfig.class).flatMap(type->type.isAnnotationPresent(Config.class)?java.util.stream.Stream.of(type):Arrays.stream(type.getDeclaredClasses()).filter(child->child.isAnnotationPresent(Config.class))).toList();
     private static Map<String,Boolean> effects=Map.of();
     private static Path directory;
     public static Path folder() {if(directory==null) throw new IllegalStateException("Metallurgy config is not initialized");return directory;}

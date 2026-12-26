@@ -8,8 +8,8 @@ import net.minecraft.world.entity.player.Player;
 import java.util.*;
 public final class CompanionArmor {
     public static void damaged(LivingEntity owner,DamageSource source) {
-        if(Content.PIER_KNIGHT==null) return;int level=EquipmentEffects.armorLevel(owner,"damascus_steel");
-        if(level==0 || !(source.getEntity() instanceof LivingEntity attacker) || !(owner.level() instanceof ServerLevel world)) return;
+        int level=EquipmentEffects.armorLevel(owner,"damascus_steel");
+        if(level==0 || !(source.getEntity() instanceof LivingEntity attacker) || attacker==owner || !(owner.level() instanceof ServerLevel world)) return;
         var randomPiece=owner.getItemBySlot(EquipmentEffects.ARMOR_SLOTS.get(owner.getRandom().nextInt(4)));
         if(owner instanceof Player player && VersionBridge.cooldown(player,randomPiece)!=0) return;
         try(State state=VersionBridge.entity(owner)) {
@@ -24,7 +24,7 @@ public final class CompanionArmor {
     public static void released(PierKnight knight,LivingEntity owner) {
         if(owner==null) return;boolean owned=false;
         try(State state=VersionBridge.entity(owner)) { owned=state.string("pier_uuid").equals(knight.getUUID().toString());if(owned) state.remove("pier_uuid"); }
-        if(owned && owner instanceof Player player) for(String form:List.of("helmet","chestplate","leggings","boots")) VersionBridge.cooldown(player,Content.stack("damascus_steel_"+form),200);
+        if(owned && owner instanceof Player player) EquipmentEffects.cooldownArmor(player,"damascus_steel",200);
     }
     public static void cleanup(Player owner) {
         if(!(owner.level() instanceof ServerLevel world)) return;

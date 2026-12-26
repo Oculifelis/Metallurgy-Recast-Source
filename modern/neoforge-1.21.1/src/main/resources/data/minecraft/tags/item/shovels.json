@@ -1,10 +1,7 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "metallurgy:rubracium_gauntlet",
-      "required": false
-    },
+    "metallurgy:rubracium_gauntlet",
     "metallurgy:adamantine_shovel",
     "metallurgy:amordrine_shovel",
     "metallurgy:angmallen_shovel",

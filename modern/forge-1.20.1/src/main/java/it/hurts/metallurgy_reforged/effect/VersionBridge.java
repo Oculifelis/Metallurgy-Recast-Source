@@ -38,9 +38,12 @@ public final class VersionBridge {
         net.minecraft.world.item.enchantment.EnchantmentHelper.doPostHurtEffects(living,actor);net.minecraft.world.item.enchantment.EnchantmentHelper.doPostDamageEffects(actor,living);actor.setLastHurtMob(living);return true;
     }
     public static void reviveCorpse(LivingEntity entity) { ((it.hurts.metallurgy_reforged.mixin.LivingAccess)entity).metallurgy$dead(false); }
-    public static void corpseLoot(LivingEntity entity,DamageSource source) {
-        if(entity.level() instanceof ServerLevel level && level.getGameRules().getBoolean(net.minecraft.world.level.GameRules.RULE_DOMOBLOOT))
-            ((it.hurts.metallurgy_reforged.mixin.LivingAccess)entity).metallurgy$loot(source,true);
+    /** The game drops these on death without taking them off the mob. Worn equipment is already cleared by the game. */
+    public static void emptyCargo(LivingEntity entity) {
+        if(entity instanceof net.minecraft.world.entity.animal.horse.AbstractHorse horse) ((it.hurts.metallurgy_reforged.mixin.HorseAccess)horse).metallurgy$inventory().clearContent();
+        else if(entity instanceof net.minecraft.world.entity.monster.EnderMan enderman) enderman.setCarriedBlock(null);
+        else if(entity instanceof net.minecraft.world.entity.animal.Pig) ((it.hurts.metallurgy_reforged.mixin.PigAccess)entity).metallurgy$steering().setSaddle(false);
+        else if(entity instanceof net.minecraft.world.entity.monster.Strider) ((it.hurts.metallurgy_reforged.mixin.StriderAccess)entity).metallurgy$steering().setSaddle(false);
     }
     public static void step(Player player,boolean active) {
         try(State state=entity(player)) {
@@ -53,7 +56,7 @@ public final class VersionBridge {
             }
         }
     }
-    public static State stack(ItemStack stack) { return new Bag(stack.hasTag()?stack.getTag():new CompoundTag(),tag->stack.setTag(tag)); }
+    public static State stack(ItemStack stack) { return new Bag(stack.hasTag()?stack.getTag():new CompoundTag(),tag->{ if(!tag.isEmpty()) stack.setTag(tag);else if(stack.getTag()!=null) stack.setTag(null); }); }
     public static State entity(Entity entity) {
         CompoundTag root=entity.getPersistentData();
         CompoundTag value=root.getCompound("metallurgy_effects");
@@ -94,8 +97,10 @@ public final class VersionBridge {
     public static void drop(LivingEntity entity,ItemStack stack) { entity.spawnAtLocation(stack,entity.getBbHeight()/2); }
     public static float cooldown(Player player,ItemStack stack) { return player.getCooldowns().getCooldownPercent(stack.getItem(),0); }
     public static void cooldown(Player player,ItemStack stack,int ticks) { player.getCooldowns().addCooldown(stack.getItem(),ticks); }
-    public static void damageHeld(LivingEntity entity,int damage) { entity.getMainHandItem().hurtAndBreak(damage,entity,owner->owner.broadcastBreakEvent(EquipmentSlot.MAINHAND)); }
-    public static void damageStack(LivingEntity entity,ItemStack stack,int damage) { stack.hurtAndBreak(damage,entity,owner->owner.broadcastBreakEvent(EquipmentSlot.MAINHAND)); }
+    /** Never more than the item can take. With Unbreaking the game rolls once per point here, so a huge hit would hold up the server. */
+    private static int wear(ItemStack stack,int damage) { return Math.min(damage,stack.getMaxDamage()); }
+    public static void damageHeld(LivingEntity entity,int damage) { ItemStack held=entity.getMainHandItem();held.hurtAndBreak(wear(held,damage),entity,owner->owner.broadcastBreakEvent(EquipmentSlot.MAINHAND)); }
+    public static void damageStack(LivingEntity entity,ItemStack stack,int damage) { EquipmentSlot slot=EquipmentEffects.slotOf(entity,stack);stack.hurtAndBreak(wear(stack,damage),entity,owner->owner.broadcastBreakEvent(slot)); }
     public static int enchantmentCount(ItemStack stack) { return stack.getEnchantmentTags().size(); }
     public static void unbreakable(ItemStack stack) { if(!stack.getOrCreateTag().contains("Unbreakable")) stack.getOrCreateTag().putBoolean("Unbreakable",true); }
     public static int nutrition(ItemStack stack,LivingEntity entity) { var food=stack.getFoodProperties(entity);return food==null?-1:food.getNutrition(); }
@@ -159,6 +164,8 @@ public final class VersionBridge {
     }
     public static boolean itemTag(ItemStack stack,String path) { return stack.is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM,new ResourceLocation("forge",path))); }
     public static boolean day(Entity entity) { return entity.level().isDay(); }
+    /** Krik armor holds its wearer in the air, which a server without flight would kick for. */
+    public static void hovering(net.minecraft.server.level.ServerPlayer player) { if(player.connection!=null) ((it.hurts.metallurgy_reforged.mixin.FlightAccess)player.connection).metallurgy$aboveGround(0); }
     public static void velocity(Entity entity) {
         entity.hurtMarked=true;
         if(entity instanceof ServerPlayer player && player.connection!=null) player.connection.send(new net.minecraft.network.protocol.game.ClientboundSetEntityMotionPacket(entity));
@@ -178,10 +185,12 @@ public final class VersionBridge {
             && net.minecraftforge.common.ForgeHooks.onBlockBreakEvent(player.level(),server.gameMode.getGameModeForPlayer(),server,pos)>=0)
             player.level().destroyBlock(pos,true,player);
     }
-    public static void directDamage(LivingEntity target,DamageSource source,float amount) {
+    /** Damage past armor and absorption, returned as what is left for the game to deal. */
+    public static float trueDamage(LivingEntity target,DamageSource source,float amount) {
         target.getCombatTracker().recordDamage(source,amount);
         target.setHealth(target.getHealth()-amount);target.setAbsorptionAmount(Math.max(0,target.getAbsorptionAmount()-amount));
         // The enclosing native hurt pipeline owns death dispatch after this hook.
+        return 0;
     }
     public static int looting(LivingEntity entity) { return net.minecraft.world.item.enchantment.EnchantmentHelper.getMobLooting(entity); }
     public static ItemStack smelt(ServerLevel level,ItemStack input) {
@@ -251,7 +260,8 @@ public final class VersionBridge {
         public void decimal(String key,float value) { tag.putFloat(key,value);dirty=true; }
         public void doubleValue(String key,double value) { tag.putDouble(key,value);dirty=true; }
         public void flag(String key,boolean value) { tag.putBoolean(key,value);dirty=true; }
-        public void remove(String key) { tag.remove(key);dirty=true; }
+        // Only a real change is saved. An empty tag counts as one so that a leftover empty tag is taken off the item.
+        public void remove(String key) { if(tag.contains(key) || tag.isEmpty()) { tag.remove(key);dirty=true; } }
         public void close() { if(dirty) save.accept(tag); }
     }
     private VersionBridge() {}

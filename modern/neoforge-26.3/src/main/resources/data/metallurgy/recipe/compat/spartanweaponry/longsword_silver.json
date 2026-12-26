@@ -7,6 +7,13 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "spartanweaponry"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:registered",
+        "value": "spartan_weaponry_unofficial:silver_longsword"
+      }
     }
   ],
   "type": "minecraft:crafting_shaped",

@@ -47,7 +47,7 @@ public final class ToolEffects {
             case "astral_silver" -> player.level().dimension()!=Level.OVERWORLD && held.getDestroySpeed(block)>1?original*2:current;
             case "deep_iron" -> player.isUnderWater()?original*3:current;
             case "electrum" -> {try(State state=VersionBridge.stack(held)) {yield state.flag("voltage_control")?original*4:current;}}
-            case "quicksilver" -> harvest?original*block.getDestroySpeed(player.level(),pos)/2:current;
+            case "quicksilver" -> harvest && block.getDestroySpeed(player.level(),pos)>0?original*block.getDestroySpeed(player.level(),pos)/2:current;
             case "ceruclase" -> {if(harvest && matchingTool(held,block)) {VersionBridge.award(player,"challenges/low_temperatures");yield 100;}yield current;}
             case "sanguinite" -> {
                 boolean cooling=VersionBridge.cooldown(player,held)>0;
@@ -135,9 +135,11 @@ public final class ToolEffects {
         } else if(pick && metal.equals("oureclase")) {
             boolean crushed = false;
             for (var iterator = drops.listIterator(); iterator.hasNext();) {
-                String dust = ToolBridge.crushingDust(iterator.next());
+                ItemStack raw = iterator.next();
+                String dust = ToolBridge.crushingDust(raw);
                 if (dust != null) {
-                    iterator.set(Content.stack(dust));
+                    // One dust for each raw ore, so what Fortune adds is kept.
+                    iterator.set(Content.stack(dust).copyWithCount(raw.getCount()));
                     crushed = true;
                 }
             }
@@ -146,12 +148,7 @@ public final class ToolEffects {
                 it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,5,3,false,5,Vec3.ZERO);
             }
         } else if(tool && metal.equals("ignatius") && Math.random()<(fortune+1)/4F) {
-            int smeltable=drops.size();
-            for(int i=0;i<smeltable;i++) {ItemStack smelt=VersionBridge.smelt(level,drops.get(i));if(!smelt.isEmpty()) {
-                int total=smelt.getCount()*drops.get(i).getCount(),max=Math.max(1,smelt.getMaxStackSize());
-                smelt.setCount(Math.min(total,max));drops.set(i,smelt);
-                for(int left=total-max;left>0;left-=max) drops.add(smelt.copyWithCount(Math.min(left,max)));
-            }}
+            for(int i=0;i<drops.size();i++) {ItemStack smelt=VersionBridge.smelt(level,drops.get(i));if(!smelt.isEmpty()) {smelt.setCount(drops.get(i).getCount());drops.set(i,smelt);}}
             it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,10,2,true,3,new Vec3(0,.02,0),new Vec3(.03125,0,.03125));
         } else if(tool && metal.equals("midasium") && drops.stream().noneMatch(d->d.getItem() instanceof BlockItem || d.getItem()==block.getBlock().asItem()) && Math.random()<=(fortune+1)*0.3F) {
             List<ItemStack> compact=new ArrayList<>();
@@ -167,9 +164,9 @@ public final class ToolEffects {
             boolean changed=false;
             if(block.getBlock() instanceof CropBlock || block.is(Blocks.MELON)) {
                 // Each drop that wins the roll grows by one or two.
-                for(ItemStack drop:drops) if(Math.random()<0.5) {drop.grow(Math.random()<0.5?1:2);changed=true;it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,20,1,true,6,Vec3.ZERO);}
+                for(ItemStack drop:drops) if((block.getBlock() instanceof CropBlock || drop.getItem()!=block.getBlock().asItem()) && Math.random()<0.5) {drop.grow(Math.random()<0.5?1:2);changed=true;it.hurts.metallurgy_reforged.visual.EffectParticles.block(level,pos,metal,20,1,true,6,Vec3.ZERO);}
             } else if(block.is(BlockTags.LEAVES) || ToolBridge.grass(block)) {
-                for(int i=0;i<4;i++) {List<ItemStack> extra=Block.getDrops(block,level,pos,blockEntity,player,used);for(ItemStack drop:extra) {drops.add(drop);changed=true;}}
+                for(int i=0;i<4;i++) {List<ItemStack> extra=Block.getDrops(block,level,pos,blockEntity,player,used);for(ItemStack drop:extra) if(drop.getItem()!=block.getBlock().asItem()) {drops.add(drop);changed=true;}}
             }
             if(changed) VersionBridge.damageStack(player,held,1);
         }

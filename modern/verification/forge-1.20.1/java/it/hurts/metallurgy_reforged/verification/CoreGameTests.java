@@ -192,8 +192,7 @@ public final class CoreGameTests {
         alloyer.setItem(0,Content.stack("tin_ingot"));alloyer.setItem(1,copper);alloyer.setItem(2,new ItemStack(Items.COAL));
         var top=crusher.getCapability(ForgeCapabilities.ITEM_HANDLER,Direction.UP).orElseThrow(()->new IllegalStateException("Top handler"));
         var bottom=crusher.getCapability(ForgeCapabilities.ITEM_HANDLER,Direction.DOWN).orElseThrow(()->new IllegalStateException("Bottom handler"));
-        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==4,"Crusher top/bottom automation slot sets");
-        helper.assertTrue(crusher.canTakeItemThroughFace(1,new ItemStack(Items.BUCKET),Direction.DOWN) && !crusher.canTakeItemThroughFace(1,new ItemStack(Items.COAL),Direction.DOWN),"Bottom takes only an empty bucket from the fuel slot");
+        helper.assertTrue(top.getSlots()==1 && bottom.getSlots()==3,"Crusher top/bottom automation slot sets");
         helper.assertTrue(!top.insertItem(0,new ItemStack(Items.DIAMOND),true).isEmpty(),"Top refuses non-crushable input");
         helper.assertTrue(bottom.insertItem(0,Content.stack("copper_dust"),true).getCount()==1,"Output refuses automation insertion");
         helper.runAfterDelay(145,()->{

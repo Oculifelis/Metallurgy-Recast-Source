@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:silver_chest"
-    }
-  ],
   "type": "minecraft:block",
   "pools": [
     {

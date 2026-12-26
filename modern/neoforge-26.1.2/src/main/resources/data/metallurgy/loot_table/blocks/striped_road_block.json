@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:striped_road_block"
-    }
-  ],
   "type": "minecraft:block",
   "pools": [
     {

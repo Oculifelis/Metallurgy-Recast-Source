@@ -1,5 +1,41 @@
 {
   "values": {
+    "metallurgy:copper_ingot": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 5
+        }
+      ]
+    },
+    "metallurgy:copper_nugget": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 1
+        }
+      ]
+    },
     "metallurgy:copper_dust": {
       "neoforge:conditions": [
         {
@@ -19,6 +55,28 @@
         {
           "aspect": "thaumaturge:perditio",
           "amount": 1
+        }
+      ]
+    },
+    "metallurgy:copper_block": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 15
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 5
         }
       ]
     },
@@ -6707,10 +6765,6 @@
         {
           "type": "metallurgy:integration_enabled",
           "integration": "thaumaturge"
-        },
-        {
-          "type": "metallurgy:content_enabled",
-          "content": "metallurgy:potash_fertilizer"
         }
       ],
       "neoforge:value": [
@@ -6919,6 +6973,32 @@
         {
           "aspect": "thaumaturge:tenebrae",
           "amount": 3
+        }
+      ]
+    },
+    "metallurgy:copper_bucket": {
+      "neoforge:conditions": [
+        {
+          "type": "metallurgy:integration_enabled",
+          "integration": "thaumaturge"
+        }
+      ],
+      "neoforge:value": [
+        {
+          "aspect": "thaumaturge:vacuos",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 13
+        },
+        {
+          "aspect": "thaumaturge:permutatio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
         }
       ]
     },

@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:greatsword_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:greatsword_damascus_steel",
       "required": false
     },

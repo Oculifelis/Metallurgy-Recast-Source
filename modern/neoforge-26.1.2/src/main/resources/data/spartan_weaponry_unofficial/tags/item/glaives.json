@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:glaive_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:glaive_damascus_steel",
       "required": false
     },

@@ -39,7 +39,7 @@ public final class WeaponDamage {
                 }
                 case "carmot" -> { if(owner instanceof Player player) WeaponLifecycle.hurt(player,target,amount); }
                 case "desichalkos" -> {
-                    VersionBridge.directDamage(target,source,amount);it.hurts.metallurgy_reforged.visual.EffectParticles.weapon(target,metal,30,2);amount=0;
+                    amount=VersionBridge.trueDamage(target,source,amount);it.hurts.metallurgy_reforged.visual.EffectParticles.weapon(target,metal,30,2);
                 }
             }
         }
@@ -60,7 +60,7 @@ public final class WeaponDamage {
                 case "hepatizon" -> {
                     if(target.getRandom().nextInt(8)==0) {
                         List<EquipmentSlot> slots=new ArrayList<>();
-                        for(EquipmentSlot slot:EquipmentSlot.values()) if(!target.getItemBySlot(slot).isEmpty()) slots.add(slot);
+                        if(!(target instanceof it.hurts.metallurgy_reforged.entity.PierKnight)) for(EquipmentSlot slot:EquipmentSlot.values()) if(!target.getItemBySlot(slot).isEmpty() && !shownTrade(target,slot)) slots.add(slot);
                         if(!slots.isEmpty()) {
                             EquipmentSlot slot=slots.get(target.getRandom().nextInt(slots.size()));
                             ItemStack dropped=target.getItemBySlot(slot);target.setItemSlot(slot,ItemStack.EMPTY);
@@ -92,6 +92,11 @@ public final class WeaponDamage {
         return amount;
     }
 
+    /** A villager holds a copy of the trade it is offering, which is not an item it owns. */
+    private static boolean shownTrade(LivingEntity target,EquipmentSlot slot) { return slot==EquipmentSlot.MAINHAND && VersionBridge.entityId(target).equals("minecraft:villager"); }
+    public static boolean trueDamage(DamageSource source) {
+        return source.getEntity() instanceof LivingEntity owner && EquipmentEffects.weapon(owner).equals("desichalkos");
+    }
     public record FinalDamage(float amount,boolean cancelled) {}
     public static FinalDamage afterArmor(LivingEntity target,DamageSource source,float amount) {
         LivingEntity owner=source.getEntity() instanceof LivingEntity living?living:null;
@@ -136,7 +141,7 @@ public final class WeaponDamage {
                 data.string("killed_type",type);
             }
         } else if(metal.equals("sanguinite") && owner instanceof Player player) {
-            player.getFoodData().setFoodLevel(player.getFoodData().getFoodLevel()+Math.round(target.getMaxHealth()/5));
+            int food=player.getFoodData().getFoodLevel();player.getFoodData().setFoodLevel(Math.max(food,Math.min(20,food+Math.round(target.getMaxHealth()/5))));
             VersionBridge.buff(player,"hunger",80,0);
         }
     }

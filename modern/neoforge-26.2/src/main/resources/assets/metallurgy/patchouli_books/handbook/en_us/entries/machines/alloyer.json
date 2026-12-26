@@ -7,8 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:alloyer",
       "title": "Alloyer",
-      "text": "Put the two alloy ingredients in the Alloyer's two input slots and add furnace fuel. Both ingredient amounts must be available, and the result must fit in the output slot. Swapping the two input slots is allowed.",
-      "flag": "metallurgy:alloyer"
+      "text": "Put the two alloy ingredients in the Alloyer's two input slots and add furnace fuel. Both ingredient amounts must be available, and the result must fit in the output slot. Swapping the two input slots is allowed."
     },
     {
       "type": "patchouli:text",
@@ -20,12 +19,10 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/alloyer",
-      "flag": "metallurgy:alloyer"
+      "recipe": "metallurgy:legacy/block/alloyer"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:alloyer": 3
-  },
-  "flag": "metallurgy:alloyer"
+  }
 }

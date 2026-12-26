@@ -7,7 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:etherium_ingot",
       "title": "Making Etherium",
-      "text": "Make this alloy in an Alloyer:$(br2)1 Sanguinite + 1 Alduorite = 2 Etherium$(br2)Or with netherite:$(br)1 Alduorite + 1 Netherite Scrap = 2 Etherium"
+      "text": "Make this alloy in an Alloyer:$(br2)1 Sanguinite + 1 Alduorite = 2 Etherium"
     },
     {
       "type": "patchouli:text",

@@ -1,5 +1,4 @@
 package it.hurts.metallurgy_reforged.effect;
-import it.hurts.metallurgy_reforged.content.Content;
 import it.hurts.metallurgy_reforged.material.Materials;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
@@ -84,7 +83,7 @@ public final class ArmorEffects {
         if(!EquipmentEffects.material(piece).equals("adamantine")) return false;
         entity.setItemSlot(slot,ItemStack.EMPTY);entity.setHealth(1);
         VersionBridge.sound(entity,"item.totem.use",1,1);VersionBridge.buff(entity,"regeneration",500,2);VersionBridge.buff(entity,"absorption",60,1);
-        if(entity instanceof Player player) for(String form:List.of("helmet","chestplate","leggings","boots")) VersionBridge.cooldown(player,Content.stack("adamantine_"+form),100);
+        if(entity instanceof Player player) { EquipmentEffects.cooldownArmor(player,"adamantine",100);VersionBridge.cooldown(player,piece,100); }
         VersionBridge.award(entity,"challenges/loyal_friends");VersionBridge.totem(entity,piece);
         return true;
     }
@@ -199,7 +198,7 @@ public final class ArmorEffects {
         if(count>0 && entity.tickCount%10==0 && entity.isSprinting()) {
             Vec3 origin=Vec3.atLowerCornerOf(entity.blockPosition());
             var nearby=level.getEntities(entity,new AABB(origin,origin).inflate(3));
-            for(Entity other:nearby) if(other instanceof LivingEntity target) {
+            for(Entity other:nearby) if(other instanceof LivingEntity target && EquipmentEffects.mayHurt(entity,target)) {
                 VersionBridge.hit(target,target.damageSources().flyIntoWall(),count*2-2);
                 Vec3 direction=entity.position().subtract(target.position()).normalize();target.knockback(0.4F+0.4F/3*(count-1),direction.x,direction.z);
             }

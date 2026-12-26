@@ -7,8 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:crusher",
       "title": "Crusher",
-      "text": "Place the input in the Crusher's input slot and a valid furnace fuel in its fuel slot. Crushing metal ore normally gives two dusts; smelt those dusts to recover ingots. A full output slot stops processing.",
-      "flag": "metallurgy:crusher"
+      "text": "Place the input in the Crusher's input slot and a valid furnace fuel in its fuel slot. Crushing metal ore normally gives two dusts; smelt those dusts to recover ingots. A full output slot stops processing."
     },
     {
       "type": "patchouli:text",
@@ -20,12 +19,10 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/crusher",
-      "flag": "metallurgy:crusher"
+      "recipe": "metallurgy:legacy/block/crusher"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:crusher": 3
-  },
-  "flag": "metallurgy:crusher"
+  }
 }

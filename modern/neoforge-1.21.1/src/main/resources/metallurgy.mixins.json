@@ -6,7 +6,10 @@
   "mixins": [
     "LiquidBlockMixin",
     "LivingArmorMixin",
-    "LivingAccess"
+    "LivingAccess",
+    "ItemAccess",
+    "FlightAccess", "PigAccess", "StriderAccess",
+    "RolledDropsMixin"
   ],
   "injectors": {
     "defaultRequire": 1

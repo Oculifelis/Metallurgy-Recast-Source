@@ -10,6 +10,10 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.common.util.BlockSnapshot;
 
 public final class GadgetBridge {
+    /** Items that are only for show (32767 means never picked up) or that another mod asks magnets to leave alone. */
+    public static boolean fixed(net.minecraft.world.entity.item.ItemEntity item) {
+        return ((it.hurts.metallurgy_reforged.mixin.ItemAccess)item).metallurgy$pickupDelay()==32767 || item.getPersistentData().contains("PreventRemoteMovement");
+    }
     public static boolean marked(Entity entity,String key) {return entity.getPersistentData().getCompound("metallurgy_effects").contains(key);}
     public static String ingotMetal(ItemStack stack) {
         String id=VersionBridge.itemId(stack);

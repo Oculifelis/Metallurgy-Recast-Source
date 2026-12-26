@@ -2,8 +2,14 @@
   "type": "minecraft:smelting",
   "ingredient": "metallurgy:copper_dust",
   "result": {
-    "id": "minecraft:copper_ingot"
+    "id": "metallurgy:copper_ingot"
   },
   "experience": 0.6,
-  "cookingtime": 200
+  "cookingtime": 200,
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:copper_ingot"
+    }
+  ]
 }

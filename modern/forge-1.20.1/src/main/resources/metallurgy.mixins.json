@@ -7,6 +7,9 @@
     "LiquidBlockMixin",
     "LivingArmorMixin",
     "LivingAccess",
+    "ItemAccess",
+    "FlightAccess", "HorseAccess", "PigAccess", "StriderAccess",
+    "RolledDropsMixin",
     "BlockLootMixin",
     "VulcaniteExplosionMixin",
     "TinkerArmorMenuMixin"

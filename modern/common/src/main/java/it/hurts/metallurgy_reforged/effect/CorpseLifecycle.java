@@ -2,7 +2,6 @@ package it.hurts.metallurgy_reforged.effect;
 import it.hurts.metallurgy_reforged.network.ArmorNetwork;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.damagesource.DamageSource;
 /** Sanguinite keeps the actual slain mob and its behavior, rather than spawning a
  * generic replacement. Native player respawn remains owned by Minecraft. */
 public final class CorpseLifecycle {
@@ -21,13 +20,12 @@ public final class CorpseLifecycle {
         else {
             entity.setHealth(entity.getMaxHealth()*0.4F);entity.deathTime=0;VersionBridge.reviveCorpse(entity);
             try(State state=VersionBridge.entity(entity)) { state.integer("corpse_state",2); }
-            if(!VersionBridge.client(entity)) ArmorNetwork.corpse(entity,2);
+            if(!VersionBridge.client(entity)) {
+                // Its cargo, saddle or carried block already dropped with the first death, so it must not drop them again.
+                VersionBridge.emptyCargo(entity);ArmorNetwork.corpse(entity,2);
+            }
         }
         return true;
-    }
-    public static void death(LivingEntity entity,DamageSource source) {
-        if(!(entity instanceof Mob)) return;
-        try(State state=VersionBridge.entity(entity)) { if(state.integer("corpse_state")==2) VersionBridge.corpseLoot(entity,source); }
     }
     public static void applyClient(Player viewer,int entityId,int stage) {
         if(stage<1 || stage>2) return;

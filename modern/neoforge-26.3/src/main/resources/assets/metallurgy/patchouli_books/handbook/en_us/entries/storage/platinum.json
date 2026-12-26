@@ -7,17 +7,14 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:platinum_chest",
       "title": "Platinum Chest",
-      "text": "This tier holds 108 slots. Its full inventory is available to normal chest interactions, hoppers, and compatible item pipes. Use the recipe below to build this storage tier.",
-      "flag": "metallurgy:metal_chests"
+      "text": "This tier holds 108 slots. Its full inventory is available to normal chest interactions, hoppers, and compatible item pipes. Use the recipe below to build this storage tier."
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:platinum_chest",
-      "flag": "metallurgy:metal_chests"
+      "recipe": "metallurgy:platinum_chest"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:platinum_chest": 1
-  },
-  "flag": "metallurgy:metal_chests"
+  }
 }

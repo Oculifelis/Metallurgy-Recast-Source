@@ -7,6 +7,12 @@
     "id": "hephaestus:molten_copper"
   },
   "result": {
-    "id": "minecraft:copper_nugget"
-  }
+    "id": "metallurgy:copper_nugget"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:copper_nugget"
+    }
+  ]
 }

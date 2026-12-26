@@ -68,7 +68,7 @@ public final class MachineRecipes {
         // Source always matched known recipes by OreDictionary. The switch only
         // controls automatic additional recipes, not known-metal equivalence.
         boolean tags=true;
-        for(var metal:Materials.BY_NAME.values()) {
+        for(var metal:Materials.ALL) {
             String name=metal.name(),id=VersionBridge.itemId(input);
             if(metal.oreLevel()>=0 && (Materials.isOre(id,name) || tags && VersionBridge.itemTag(input,"ores/"+name))) return result(name+"_dust",2,0.75F);
             if(id.equals("minecraft:raw_"+name) || VersionBridge.itemTag(input,"raw_materials/"+name)) return result(name+"_dust",2,0.75F);

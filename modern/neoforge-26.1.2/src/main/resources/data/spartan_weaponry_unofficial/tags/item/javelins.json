@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:javelin_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:javelin_damascus_steel",
       "required": false
     },

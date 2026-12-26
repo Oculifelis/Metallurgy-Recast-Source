@@ -99,7 +99,7 @@ public final class GadgetLogic {
         if(mode!=MagnetMode.OFF) {
             final boolean all=mode==MagnetMode.ALL;
             Vec3 position=player.position();AABB box=new AABB(position.x-6,position.y-6,position.z-6,position.x+6,position.y+6,position.z+6);
-            for(ItemEntity item:player.level().getEntitiesOfClass(ItemEntity.class,box,e->e.isAlive() && (all || GadgetBridge.metal(e.getItem())))) {
+            for(ItemEntity item:player.level().getEntitiesOfClass(ItemEntity.class,box,e->e.isAlive() && !GadgetBridge.fixed(e) && (all || GadgetBridge.metal(e.getItem())))) {
                 item.setNoPickUpDelay();item.setDeltaMovement(position.subtract(item.position()).normalize().scale(0.4));VersionBridge.velocity(item);
             }
         }

@@ -33,6 +33,8 @@ public final class EffectEvents {
     @SubscribeEvent
     public static void hurt(LivingIncomingDamageEvent event) {
         if(event.getEntity().level().isClientSide()) return;
+        // Forge asks after this check, NeoForge before it.
+        if(VersionBridge.ignoredHit(event.getEntity(),event.getSource(),event.getAmount())) return;
         if(ArmorLifecycle.hurt(event.getEntity(),event.getSource(),event.getAmount()) || ArmorEffects.incoming(event.getEntity(),event.getSource(),event.getAmount())) { event.setCanceled(true);return; }
         AllEquipmentEffects.hurt(event.getEntity(),event.getAmount());
         float amount=WeaponDamage.beforeArmor(event.getEntity(),event.getSource(),AllEquipmentEffects.damage(event.getSource(),event.getAmount()));
@@ -59,11 +61,11 @@ public final class EffectEvents {
         ArmorEffects.damaged(event.getEntity(),event.getSource());
         var result=WeaponDamage.afterArmor(event.getEntity(),event.getSource(),event.getNewDamage());
         event.setNewDamage(result.cancelled()?0:result.amount());
+        if(!result.cancelled() && WeaponDamage.trueDamage(event.getSource())) VersionBridge.ignoreProtection(event);
     }
     @SubscribeEvent public static void death(LivingDeathEvent event) {
         if(event.getEntity().level().isClientSide()) return;
         if(ArmorEffects.preventDeath(event.getEntity())) { event.setCanceled(true);return; }
-        CorpseLifecycle.death(event.getEntity(),event.getSource());
         ArmorEffects.death(event.getEntity(),event.getSource());
         WeaponDamage.death(event.getEntity(),event.getSource());
         AllEquipmentEffects.death(event.getEntity(),event.getSource());
@@ -107,7 +109,7 @@ public final class EffectEvents {
         }
         if(!event.getEntity().level().isClientSide() && EquipmentEffects.form(event.getItemStack()).equals("hoe")) AllEquipmentEffects.use(event.getEntity());
     }
-    @SubscribeEvent public static void speed(PlayerEvent.BreakSpeed event) { event.setNewSpeed(ToolEffects.speed(event.getEntity(),event.getState(),event.getPosition().orElse(null),event.getOriginalSpeed(),AllEquipmentEffects.speed(event.getEntity(),event.getOriginalSpeed()))); }
+    @SubscribeEvent public static void speed(PlayerEvent.BreakSpeed event) { event.setNewSpeed(ToolEffects.speed(event.getEntity(),event.getState(),event.getPosition().orElse(null),event.getOriginalSpeed(),AllEquipmentEffects.speed(event.getEntity(),event.getNewSpeed()))); }
     @SubscribeEvent(priority=net.neoforged.bus.api.EventPriority.HIGH)
     public static void soulbound(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event) {
         if(event.getEntity() instanceof net.minecraft.world.entity.player.Player player) AllEquipmentEffects.playerDrops(player,event.getDrops());

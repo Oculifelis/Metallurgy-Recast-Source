@@ -28,31 +28,31 @@ public class RegistrationConfig {
 	public static class CategoryBlocks {
 
 		@Config.Name("Raw Metal Blocks")
-		@Config.Comment("If true raw 3x3 ingot metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them §c(WARNING: these blocks are necessary for Sublimation Chamber recipes to work)")
+		@Config.Comment("If true raw 3x3 ingot metal blocks will be registered §c(WARNING: these blocks are necessary for Sublimation Chamber recipes to work)")
 		public boolean enableRawMetalBlocks = true;
 
 		@Config.Name("Engraved Metal Blocks")
-		@Config.Comment("If true engraved metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true engraved metal blocks will be registered")
 		public boolean enableEngravedMetalBlocks = true;
 
 		@Config.Name("Large Bricks Metal Blocks")
-		@Config.Comment("If true large bricks metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true large bricks metal blocks will be registered")
 		public boolean enableLargeBricksMetalBlocks = true;
 
 		@Config.Name("Bricks Metal Blocks")
-		@Config.Comment("If true bricks metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true bricks metal blocks will be registered")
 		public boolean enableBricksMetalBlocks = true;
 
 		@Config.Name("Crystallized Metal Blocks")
-		@Config.Comment("If true crystal metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true crystal metal blocks will be registered")
 		public boolean enableCrystalMetalBlocks = true;
 
 		@Config.Name("Hazard Metal Blocks")
-		@Config.Comment("If true hazard metal blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true hazard metal blocks will be registered")
 		public boolean enableHazardMetalBlocks = true;
 
 		@Config.Name("Reinforced Glass Blocks")
-		@Config.Comment("If true reinforced glass blocks are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true reinforced glass blocks will be registered")
 		public boolean enableReinforcedGlassBlocks = true;
 
 		@Config.Name("Molten Metal FluidBlocks")
@@ -64,36 +64,36 @@ public class RegistrationConfig {
 	public static class CategoryItems {
 
 		@Config.Name("Metal Nuggets")
-		@Config.Comment("If true metal nuggets are craftable and shown in the creative tab. They stay registered either way, so worlds keep them §c(WARNING: disabling this could break some recipes!)")
+		@Config.Comment("If true metal nuggets will be registered §c(WARNING: disabling this could break some recipes!)")
 		public boolean enableMetalNuggets = true;
 
 		@Config.Name("Metal Dusts")
-		@Config.Comment("If true metal dusts are craftable and shown in the creative tab. They stay registered either way, so worlds keep them §c(WARNING: disabling this will break some recipes!)")
+		@Config.Comment("If true metal dusts will be registered §c(WARNING: disabling this will break some recipes!)")
 		public boolean enableMetalDusts = true;
 
 		@Config.Name("Metal Axes")
-		@Config.Comment("If true axes are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true axes will be registered")
 		public boolean enableMetalAxes = true;
 
 		@Config.Name("Metal Hoes")
-		@Config.Comment("If true hoes are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true hoes will be registered")
 		public boolean enableMetalHoes = true;
 
 		@Config.Name("Metal Pickaxes")
-		@Config.Comment("If true pickaxes are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true pickaxes will be registered")
 		public boolean enableMetalPickaxes = true;
 
 		@Config.Name("Metal Shovels")
-		@Config.Comment("If true shovels are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true shovels will be registered")
 		public boolean enableMetalShovels = true;
 
 		@Config.Name("Metal Swords")
-		@Config.Comment("If true swords are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true swords will be registered")
 		public boolean enableMetalSwords = true;
 
 
 		@Config.Name("Metal Armor Sets")
-		@Config.Comment("If true armor sets are craftable and shown in the creative tab. They stay registered either way, so worlds keep them")
+		@Config.Comment("If true armor sets will be registered")
 		public boolean enableMetalArmorSets = true;
 
 	}

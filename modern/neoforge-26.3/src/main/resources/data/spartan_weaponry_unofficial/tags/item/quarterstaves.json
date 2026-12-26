@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:staff_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:staff_damascus_steel",
       "required": false
     },

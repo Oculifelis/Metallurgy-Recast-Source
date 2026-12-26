@@ -40,7 +40,7 @@ public final class ToolBridge {
         return state.is(net.minecraft.tags.BlockTags.NEEDS_DIAMOND_TOOL)?3:state.is(net.minecraft.tags.BlockTags.NEEDS_IRON_TOOL)?2:state.is(net.minecraft.tags.BlockTags.NEEDS_STONE_TOOL)?1:0;
     }
     public static boolean canHarvest(Player player,BlockPos pos,BlockState state) {
-        return state.getDestroySpeed(player.level(),pos)>=0 && (boostedHarvest(player,state) || player.getMainHandItem().isCorrectToolForDrops(state)
+        return state.getDestroySpeed(player.level(),pos)>=0 && (boostedHarvest(player,state) || plant(state) && !state.requiresCorrectToolForDrops() || player.getMainHandItem().isCorrectToolForDrops(state)
             && (!state.requiresCorrectToolForDrops() || player.getMainHandItem().isCorrectToolForDrops(state)));
     }
     public static boolean plant(BlockState state) { return state.getBlock() instanceof BushBlock; }

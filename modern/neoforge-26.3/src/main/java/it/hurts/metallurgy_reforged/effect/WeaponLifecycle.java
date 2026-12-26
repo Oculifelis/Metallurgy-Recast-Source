@@ -184,7 +184,7 @@ public final class WeaponLifecycle {
                 try(State state=VersionBridge.entity(player)) { targetId=state.string(TARGET);amount=(int)state.decimal(key(timer.id,"damage")); }
                 if(uuidEntity((ServerLevel)player.level(),targetId) instanceof LivingEntity anchor) {
                     Vec3 pos=anchor.position();
-                    for(LivingEntity other:player.level().getEntitiesOfClass(LivingEntity.class,new AABB(pos,pos).inflate(2),e->e!=anchor && anchor.getClass().isInstance(e))) {
+                    for(LivingEntity other:player.level().getEntitiesOfClass(LivingEntity.class,new AABB(pos,pos).inflate(2),e->e!=anchor && anchor.getClass().isInstance(e) && EquipmentEffects.mayHurt(player,e))) {
                         VersionBridge.hit(other,other.damageSources().generic(),amount);it.hurts.metallurgy_reforged.visual.EffectParticles.weapon(other,"carmot",5,1.5F);
                     }
                 }
@@ -231,7 +231,7 @@ public final class WeaponLifecycle {
             case "vulcanite" -> {
                 if(step==timer.steps) {
                     VersionBridge.explode(null,player,player.position().add(0,0.65,0),0.8F);
-                    try(State state=VersionBridge.stack(player.getMainHandItem())) { state.flag("primed",false); }
+                    try(State state=VersionBridge.stack(player.getMainHandItem())) { if(state.flag("primed")) state.flag("primed",false); }
                 }
             }
         }

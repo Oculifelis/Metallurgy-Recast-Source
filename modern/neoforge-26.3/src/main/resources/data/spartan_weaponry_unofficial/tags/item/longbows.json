@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:longbow_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:longbow_damascus_steel",
       "required": false
     },

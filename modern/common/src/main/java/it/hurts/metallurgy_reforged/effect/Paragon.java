@@ -7,11 +7,6 @@ import java.util.List;
  * block selects the absorbed metal; the other three may be different metals. */
 public final class Paragon {
     private record Match(ItemStack equipment,Materials.Definition infused) {}
-    private static String blockMetal(ItemStack block) {
-        String id=VersionBridge.itemId(block);
-        for(String metal:Materials.VANILLA) if(id.equals("minecraft:"+metal+"_block")) return metal;
-        return EquipmentEffects.form(block).equals("block")?EquipmentEffects.baseMetal(block):"";
-    }
     private static Match match(List<ItemStack> grid,int width,int height) {
         if(width<3 || height<3) return null;
         for(int y=0;y<=height-3;y++) for(int x=0;x<=width-3;x++) {
@@ -21,7 +16,7 @@ public final class Paragon {
                 ItemStack item=grid.get(row*width+col);
                 boolean arm=(dx==1 && (dy==0 || dy==2)) || (dy==1 && (dx==0 || dx==2));
                 boolean center=dx==1 && dy==1;
-                if(arm) matches=!blockMetal(item).isEmpty();
+                if(arm) matches=EquipmentEffects.form(item).equals("block")&&!EquipmentEffects.baseMetal(item).isEmpty();
                 else if(center) matches=EquipmentEffects.baseMetal(item).equals("tartarite") && (EquipmentEffects.accepts(item,EquipmentEffects.Category.ALL)||EquipmentEffects.accepts(item,EquipmentEffects.Category.ARMOR));
                 else matches=item.isEmpty();
                 if(!matches) break;
@@ -29,7 +24,7 @@ public final class Paragon {
             if(!matches) continue;
             ItemStack item=grid.get((y+1)*width+x+1);
             try(State state=VersionBridge.stack(item)) { if(state.has("paragon")) continue; }
-            var metal=Materials.BY_NAME.get(blockMetal(grid.get(y*width+x+1)));
+            var metal=Materials.BY_NAME.get(EquipmentEffects.baseMetal(grid.get(y*width+x+1)));
             if(metal==null || metal.name().equals("tartarite") || !metal.hasTools()&&!metal.hasArmor()) continue;
             return new Match(item,metal);
         }

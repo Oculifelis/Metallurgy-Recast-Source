@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:dagger_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:dagger_damascus_steel",
       "required": false
     },

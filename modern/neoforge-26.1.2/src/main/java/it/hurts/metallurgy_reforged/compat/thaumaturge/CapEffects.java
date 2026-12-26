@@ -913,7 +913,10 @@ public final class CapEffects implements ResourceManagerReloadListener {
                     ItemStack wand = heldWand(caster);
                     if (wand.isEmpty()) break;
                     double fraction = fx.d("fraction", 0.5);
-                    state(caster).lastPaid.forEach((primal, spent) -> WandVisHelper.topUpCentivis(wand, primal, (int) Math.round(spent * fraction), true));
+                    // One refund for each cast, so a spell that kills a group never pays back more than it cost.
+                    State st = state(caster);
+                    st.lastPaid.forEach((primal, spent) -> WandVisHelper.topUpCentivis(wand, primal, (int) Math.round(spent * fraction), true));
+                    st.lastPaid = Map.of();
                 }
                 case "explode" -> blast(level, caster, mob.position().add(0, mob.getBbHeight() / 2, 0), (float) fx.d("power", 2));
                 default -> { }
@@ -934,13 +937,7 @@ public final class CapEffects implements ResourceManagerReloadListener {
         for (Fx fx : spec.effects) {
             if (!fx.type.equals("looting")) continue;
             int extra = (int) fx.d("level", 2);
-            event.getDrops().forEach(drop -> {
-                ItemStack stack = drop.getItem();
-                if (stack.getMaxStackSize() > 1) {
-                    stack.grow(random.nextInt(extra + 1));
-                    drop.setItem(stack);
-                }
-            });
+            it.hurts.metallurgy_reforged.effect.ExtraLoot.grow(event.getEntity(), event.getDrops(), () -> random.nextInt(extra + 1));
         }
     }
 

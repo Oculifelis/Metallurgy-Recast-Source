@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "metallurgy:copper_ore",
     {
       "id": "#forge:ores/copper",
       "required": false

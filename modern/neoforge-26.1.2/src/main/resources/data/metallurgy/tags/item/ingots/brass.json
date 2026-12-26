@@ -1,6 +1,10 @@
 {
   "replace": false,
   "values": [
-    "metallurgy:brass_ingot"
+    "metallurgy:brass_ingot",
+    {
+      "id": "thaumaturge:ingot_brass",
+      "required": false
+    }
   ]
 }

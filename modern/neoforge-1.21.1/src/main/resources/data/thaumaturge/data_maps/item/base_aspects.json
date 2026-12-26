@@ -6765,10 +6765,6 @@
         {
           "type": "metallurgy:integration_enabled",
           "integration": "thaumaturge"
-        },
-        {
-          "type": "metallurgy:content_enabled",
-          "content": "metallurgy:potash_fertilizer"
         }
       ],
       "neoforge:value": [

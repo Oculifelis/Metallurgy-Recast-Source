@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:function",
-  "function": "metallurgy:oldcopperidsloadasvanilla",
-  "environment": "minecraft:default",
-  "structure": "metallurgy:empty",
-  "max_ticks": 100,
-  "required": true
-}

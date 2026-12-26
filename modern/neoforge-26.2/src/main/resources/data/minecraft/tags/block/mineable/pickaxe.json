@@ -85,6 +85,13 @@
     "metallurgy:ceruclase_crystals",
     "metallurgy:ceruclase_hazard_block",
     "metallurgy:ceruclase_reinforced_glass",
+    "metallurgy:copper_block",
+    "metallurgy:copper_engraved_block",
+    "metallurgy:copper_large_bricks",
+    "metallurgy:copper_bricks",
+    "metallurgy:copper_crystals",
+    "metallurgy:copper_hazard_block",
+    "metallurgy:copper_reinforced_glass",
     "metallurgy:damascus_steel_block",
     "metallurgy:damascus_steel_engraved_block",
     "metallurgy:damascus_steel_large_bricks",
@@ -346,6 +353,7 @@
     "metallurgy:carmot_ore",
     "metallurgy:deepslate_carmot_ore",
     "metallurgy:ceruclase_ore",
+    "metallurgy:copper_ore",
     "metallurgy:deep_iron_ore",
     "metallurgy:deepslate_deep_iron_ore",
     "metallurgy:eximite_ore",
@@ -381,39 +389,15 @@
     "metallurgy:vyroxeres_ore",
     "metallurgy:zinc_ore",
     "metallurgy:deepslate_zinc_ore",
-    {
-      "id": "metallurgy:brass_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:silver_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:electrum_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:rubracium_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:platinum_chest",
-      "required": false
-    },
+    "metallurgy:brass_chest",
+    "metallurgy:silver_chest",
+    "metallurgy:electrum_chest",
+    "metallurgy:rubracium_chest",
+    "metallurgy:platinum_chest",
     "metallurgy:bimetal_structure_block",
-    {
-      "id": "metallurgy:crusher",
-      "required": false
-    },
-    {
-      "id": "metallurgy:alloyer",
-      "required": false
-    },
-    {
-      "id": "metallurgy:sublimation_chamber",
-      "required": false
-    },
+    "metallurgy:crusher",
+    "metallurgy:alloyer",
+    "metallurgy:sublimation_chamber",
     "metallurgy:sulfur_ore",
     "metallurgy:deepslate_sulfur_ore",
     "metallurgy:phosphorite_ore",
@@ -423,22 +407,10 @@
     "metallurgy:bitumen_block",
     "metallurgy:charcoal_block",
     "metallurgy:sulfur_block",
-    {
-      "id": "metallurgy:phosphorus_lamp",
-      "required": false
-    },
-    {
-      "id": "metallurgy:road_block",
-      "required": false
-    },
-    {
-      "id": "metallurgy:striped_road_block",
-      "required": false
-    },
-    {
-      "id": "metallurgy:vulcanite_tnt",
-      "required": false
-    },
+    "metallurgy:phosphorus_lamp",
+    "metallurgy:road_block",
+    "metallurgy:striped_road_block",
+    "metallurgy:vulcanite_tnt",
     "metallurgy:iron_engraved_block",
     "metallurgy:iron_large_bricks",
     "metallurgy:iron_bricks",
@@ -457,6 +429,7 @@
     "metallurgy:atlarus_raw_block",
     "metallurgy:carmot_raw_block",
     "metallurgy:ceruclase_raw_block",
+    "metallurgy:copper_raw_block",
     "metallurgy:deep_iron_raw_block",
     "metallurgy:eximite_raw_block",
     "metallurgy:ignatius_raw_block",

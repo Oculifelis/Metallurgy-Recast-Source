@@ -7,8 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:phosphorus_lamp",
       "title": "Workshop Fixtures",
-      "text": "Phosphorus Lamps provide configurable workshop lighting and can use their supported floor, wall, or hanging placement. Road Blocks and Striped Road Blocks provide a faster route through a base.",
-      "flag": "metallurgy:phosphorus_lamp"
+      "text": "Phosphorus Lamps provide configurable workshop lighting and can use their supported floor, wall, or hanging placement. Road Blocks and Striped Road Blocks provide a faster route through a base."
     },
     {
       "type": "patchouli:text",
@@ -16,23 +15,19 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/gadget/phosphorus_lamp",
-      "flag": "metallurgy:phosphorus_lamp"
+      "recipe": "metallurgy:legacy/gadget/phosphorus_lamp"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/road",
-      "flag": "metallurgy:road_blocks"
+      "recipe": "metallurgy:legacy/block/road"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/striped_road",
-      "flag": "metallurgy:road_blocks"
+      "recipe": "metallurgy:legacy/block/striped_road"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:legacy/block/vtnt",
-      "flag": "metallurgy:vulcanite_tnt"
+      "recipe": "metallurgy:legacy/block/vtnt"
     }
   ],
   "extra_recipe_mappings": {
@@ -40,6 +35,5 @@
     "metallurgy:road_block": 3,
     "metallurgy:striped_road_block": 4,
     "metallurgy:vulcanite_tnt": 5
-  },
-  "flag": "|metallurgy:phosphorus_lamp,metallurgy:road_blocks,metallurgy:vulcanite_tnt"
+  }
 }

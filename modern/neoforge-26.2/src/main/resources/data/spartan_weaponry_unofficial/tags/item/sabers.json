@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:saber_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:saber_damascus_steel",
       "required": false
     },

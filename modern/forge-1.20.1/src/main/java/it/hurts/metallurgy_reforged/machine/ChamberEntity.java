@@ -17,7 +17,6 @@ import net.minecraft.world.phys.*;
 import net.minecraftforge.common.capabilities.*;
 import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.items.*;
-import net.minecraftforge.items.wrapper.SidedInvWrapper;
 import java.util.*;
 
 /** Original no-menu chamber: exact block batches, fuel-paused effect clock,
@@ -27,7 +26,8 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
     public int fuelTime,activeTime,fullDuration,recipeAmplifier;
     public String effect="";
     private final Set<UUID> affected=new HashSet<>();
-    private final LazyOptional<IItemHandlerModifiable>[] handlers=SidedInvWrapper.create(this,Direction.UP,Direction.DOWN,Direction.NORTH);
+    private final List<LazyOptional<IItemHandlerModifiable>> handlers=List.of(handler(Direction.UP),handler(Direction.DOWN),handler(Direction.NORTH));
+    private LazyOptional<IItemHandlerModifiable> handler(Direction side) { ChamberHandler handler=new ChamberHandler(this,side);return LazyOptional.of(()->handler); }
     public ChamberEntity(BlockPos pos,BlockState state) { super(Content.CHAMBER_ENTITY.get(),pos,state); }
     @Override public int getContainerSize() { return 2; }
     @Override protected NonNullList<ItemStack> getItems() { return items; }
@@ -36,10 +36,13 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
     @Override protected AbstractContainerMenu createMenu(int id,Inventory inventory) { return null; }
     @Override public int[] getSlotsForFace(Direction side) { return side==Direction.UP?new int[]{0}:new int[]{1}; }
     @Override public boolean canPlaceItemThroughFace(int slot,ItemStack stack,Direction side) { return canPlaceItem(slot,stack); }
-    @Override public boolean canTakeItemThroughFace(int slot,ItemStack stack,Direction side) { return slot==1; }
+    /** Fuel stays in. Only what is left of it, such as an empty bucket, comes out. */
+    @Override public boolean canTakeItemThroughFace(int slot,ItemStack stack,Direction side) { return slot==1 && MachineBridge.fuel(level,stack)<=0; }
+    /** How many of this item one batch needs, or 0 when no recipe uses it. */
+    int batch(ItemStack stack) { if(level==null) return 0;var recipe=ProcessingAccess.chamber(level,stack,false);return recipe==null?0:recipe.amounts().get(0); }
     @Override public boolean canPlaceItem(int slot,ItemStack stack) {
         if(slot==1) return MachineBridge.fuel(level,stack)>0;
-        return getItem(0).getCount()<ProcessingAccess.chamberLimit(level,stack);
+        var recipe=ProcessingAccess.chamber(level,stack,false);return recipe!=null&&getItem(0).getCount()<recipe.amounts().get(0);
     }
     public boolean insert(Player player,InteractionHand hand,Direction face) {
         if(face==null) return false;
@@ -47,7 +50,7 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
         int slot=face==Direction.UP?0:1;if(face==Direction.DOWN) return false;
         ItemStack stored=getItem(slot);int limit;
         if(!stored.isEmpty() && !ItemStack.isSameItemSameTags(stored,incoming)) return false;
-        if(slot==0) { limit=ProcessingAccess.chamberLimit(level,incoming);if(limit<=0) return false; }
+        if(slot==0) { var recipe=ProcessingAccess.chamber(level,incoming,false);if(recipe==null) return false;limit=recipe.amounts().get(0); }
         else { if(MachineBridge.fuel(level,incoming)<=0) return false;limit=incoming.getMaxStackSize(); }
         int amount=Math.min(incoming.getCount(),limit-stored.getCount());if(amount<=0) return false;
         ItemStack inserted=incoming.split(amount);if(stored.isEmpty()) items.set(slot,inserted);else stored.grow(amount);
@@ -62,8 +65,7 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
         if(level instanceof ServerLevel server && !effect.isEmpty()) for(UUID id:affected) {
             Player player=server.getServer().getPlayerList().getPlayer(id);
             if(player==null) player=server.getPlayerByUUID(id);
-            // Leave a stronger or longer effect the player got elsewhere.
-            if(player!=null && VersionBridge.amplifier(player,effect)==0 && VersionBridge.duration(player,effect)<=fullDuration) VersionBridge.removeBuff(player,effect);
+            if(player!=null) VersionBridge.removeBuff(player,effect);
         }
         affected.clear();setChanged();
     }
@@ -117,7 +119,7 @@ public final class ChamberEntity extends RandomizableContainerBlockEntity implem
     @Override public CompoundTag getUpdateTag() { return saveWithoutMetadata(); }
     @Override public ClientboundBlockEntityDataPacket getUpdatePacket() { return ClientboundBlockEntityDataPacket.create(this); }
     @Override public <T> LazyOptional<T> getCapability(Capability<T> capability,Direction side) {
-        if(capability==ForgeCapabilities.ITEM_HANDLER && side!=null) return handlers[side==Direction.UP?0:side==Direction.DOWN?1:2].cast();return super.getCapability(capability,side);
+        if(capability==ForgeCapabilities.ITEM_HANDLER && side!=null) return handlers.get(side==Direction.UP?0:side==Direction.DOWN?1:2).cast();return super.getCapability(capability,side);
     }
     @Override public void invalidateCaps() { super.invalidateCaps();for(var handler:handlers) handler.invalidate(); }
 }

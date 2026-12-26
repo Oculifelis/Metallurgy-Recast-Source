@@ -2,9 +2,7 @@
   "parent": "metallurgy:challenges/root",
   "display": {
     "icon": {
-      "components": {
-        "minecraft:custom_data": "{voltage_control:1b}"
-      },
+      "nbt": "{voltage_control:1b}",
       "id": "metallurgy:electrum_pickaxe"
     },
     "title": {

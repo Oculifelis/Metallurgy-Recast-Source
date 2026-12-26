@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:etherium_goggles"
-    }
-  ],
   "category": "metallurgy:metallurgy",
   "name": "research.metallurgy.etherium_goggles.title",
   "parents": [

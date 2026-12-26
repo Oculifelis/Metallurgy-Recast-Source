@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    "#c:storage_blocks/quicksilver"
+    "metallurgy:quicksilver_block"
   ],
   "result": {
     "id": "metallurgy:quicksilver_ingot",
@@ -11,6 +11,22 @@
     {
       "type": "metallurgy:content_enabled",
       "content": "metallurgy:quicksilver_ingot"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:and",
+        "values": [
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "thaumaturge"
+          },
+          {
+            "type": "metallurgy:integration_enabled",
+            "integration": "thaumaturge_unify"
+          }
+        ]
+      }
     }
   ]
 }

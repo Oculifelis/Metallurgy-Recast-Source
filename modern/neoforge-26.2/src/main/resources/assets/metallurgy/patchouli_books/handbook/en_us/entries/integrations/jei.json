@@ -7,8 +7,7 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:ore_detector",
       "title": "Just Enough Items",
-      "text": "JEI supplies searchable Recipes and Uses. Metallurgy adds Crusher, Alloyer, and Sublimation Chamber categories, with ingredient amounts, outputs, and current machine recipes.",
-      "flag": "metallurgy:ore_detector"
+      "text": "JEI supplies searchable Recipes and Uses. Metallurgy adds Crusher, Alloyer, and Sublimation Chamber categories, with ingredient amounts, outputs, and current machine recipes."
     },
     {
       "type": "patchouli:text",

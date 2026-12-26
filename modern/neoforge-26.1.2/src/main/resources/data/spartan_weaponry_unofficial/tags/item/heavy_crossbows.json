@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:crossbow_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:crossbow_damascus_steel",
       "required": false
     },

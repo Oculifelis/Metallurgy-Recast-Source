@@ -51,7 +51,7 @@ public final class CapArtPack extends AbstractPackResources {
 
     @SubscribeEvent
     public static void addPack(AddPackFindersEvent event) {
-        if (event.getPackType() != PackType.CLIENT_RESOURCES || !ModList.get().isLoaded("thaumaturge") || !it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeIntegration) return;
+        if (event.getPackType() != PackType.CLIENT_RESOURCES || !ModList.get().isLoaded("thaumaturge")) return;
         PackLocationInfo location = new PackLocationInfo("metallurgy:thaumaturge_caps", Component.literal("Metallurgy wand caps"),
                 PackSource.BUILT_IN, Optional.empty());
         Pack.ResourcesSupplier resources = new Pack.ResourcesSupplier() {

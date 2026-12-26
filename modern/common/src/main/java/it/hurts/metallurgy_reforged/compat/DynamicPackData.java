@@ -12,8 +12,6 @@ public final class DynamicPackData {
         if(module.equals("hephaestus")) return HephaestusData.transform(path,bytes);
         if(module.equals("core_tiers")) return mining(path,bytes);
         if(module.equals("projecte")) return projecte(bytes);
-        if(module.equals("throwing_disc") && path.startsWith("fundamentum/thrown/")) return disc(path,bytes);
-        if(module.equals("trulymodular")) return modular(path,bytes);
         boolean gear=module.equals("silentgear") && path.startsWith("silentgear_materials/"),tetra=module.equals("tetra") && path.startsWith("materials/metallurgy/");
         if(!gear && !tetra) return bytes;
         String name=path.substring(path.lastIndexOf('/')+1,path.length()-5);var material=Materials.BY_NAME.get(name);if(material==null) return bytes;
@@ -21,35 +19,7 @@ public final class DynamicPackData {
         if(tetra) tetra(data,material);else gear(data,material);
         return data.toString().getBytes(StandardCharsets.UTF_8);
     }
-    private static byte[] disc(String path,byte[] bytes) {
-        var m=Materials.BY_NAME.get(path.substring(path.lastIndexOf('/')+1).replace("_throwing_disc.json",""));if(m==null) return bytes;
-        JsonObject data=JsonParser.parseString(new String(bytes,StandardCharsets.UTF_8)).getAsJsonObject();
-        data.addProperty("damage",Math.min(14,Math.round((4+1.6*m.tool("damage",0))*10)/10.0));
-        return data.toString().getBytes(StandardCharsets.UTF_8);
-    }
-    /** Osmium and lutetium have no tool stats: their tool numbers stay as bundled, only the armor follows the settings. */
-    private static byte[] modular(String path,byte[] bytes) {
-        var m=Materials.BY_NAME.get(path.substring(path.lastIndexOf('/')+1,path.length()-5));if(m==null) return bytes;
-        JsonObject data=JsonParser.parseString(new String(bytes,StandardCharsets.UTF_8)).getAsJsonObject();
-        int armor=m.hasArmor()?(int)m.armor("durability",1):0,durability=m.hasTools()?(int)m.tool("durability",1):armor*16;
-        data.addProperty("durability",durability);data.addProperty("color",String.format("%06X",m.color()&0xFFFFFF));
-        if(m.hasTools()) {
-            int level=(int)m.tool("harvest_level",0);
-            data.addProperty("hardness",rounded(3+m.tool("damage",0)));data.addProperty("mining_speed",rounded(m.tool("efficiency",1)));
-            data.addProperty("enchantability",(int)m.tool("enchantability",0));
-            if(data.has("tier")) {data.addProperty("tier",Math.min(level+1,5));data.addProperty("mining_level","metallurgy:incorrect_for_level_"+level);}
-            else data.addProperty("mining_level",level);
-        } else data.addProperty("enchantability",(int)m.armor("enchantability",0));
-        if(data.has("armor_durability")) {data.addProperty("armor_durability",armor);data.addProperty("toughness",rounded(m.armor("toughness",0)));}
-        if(data.has("armor_durability_offset")) data.addProperty("armor_durability_offset",armor*16-durability);
-        return data.toString().getBytes(StandardCharsets.UTF_8);
-    }
     public static boolean accept(String module,String path) {
-        if(module.equals("features")) {
-            // Forge 1.20.1 cannot put a condition on a loot table, so this pack leaves out the ones whose item is off.
-            if(path.endsWith("challenges/bucklers.json")) return ContentAvailability.registered("zinc_buckler");
-            return !path.contains("/") || !path.endsWith(".json") || ContentAvailability.registered(path.substring(path.lastIndexOf('/')+1,path.length()-5));
-        }
         if(module.equals("tconstruct")) return TinkerData.accept(path);
         if(module.equals("thaumaturge")) return thaumaturge(path);
         return !module.equals("hephaestus") || HephaestusData.accept(path);
@@ -63,8 +33,6 @@ public final class DynamicPackData {
             case "recipe/arcane_workbench/recharge_pedestal.json"->it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeSwapRechargePedestal;
             case "recipe/arcane_workbench/bellows.json"->it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeSwapBellows;
             case "recipe/arcane_workbench/golem_fetter.json"->it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeSwapGolemFetter;
-            // Unified quicksilver: nine nuggets make Metallurgy's ingot, so Thaumaturge's nugget-to-gem recipe goes.
-            case "recipe/nugget_quicksilver_from_nuggets.json"->it.hurts.metallurgy_reforged.config.GeneralConfig.thaumaturgeUnifyMetals;
             default->true;
         };
     }

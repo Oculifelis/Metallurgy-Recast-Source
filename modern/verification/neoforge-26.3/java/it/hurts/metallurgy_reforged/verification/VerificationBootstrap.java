@@ -11,7 +11,6 @@ public final class VerificationBootstrap {
         event.register(Registries.TEST_FUNCTION,helper->{
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","nativecookingfuelconfiguration"),CoreGameTests::nativeCookingFuelConfiguration);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","materialstatsandregistrations"),CoreGameTests::materialStatsAndRegistrations);
-            helper.register(Identifier.fromNamespaceAndPath("metallurgy","oldcopperidsloadasvanilla"),CoreGameTests::oldCopperIdsLoadAsVanilla);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","chestpersistenceautomationandshiftclick"),CoreGameTests::chestPersistenceAutomationAndShiftClick);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","brokenchestdropsinventoryonce"),CoreGameTests::brokenChestDropsInventoryOnce);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","divinegraceownershipregression"),CoreGameTests::divineGraceOwnershipRegression);
@@ -42,6 +41,19 @@ public final class VerificationBootstrap {
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","sanguiniteoriginalmobrevivesonlyonce"),CoreGameTests::sanguiniteOriginalMobRevivesOnlyOnce);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","damascusknightidentitydamageandownercleanup"),CoreGameTests::damascusKnightIdentityDamageAndOwnerCleanup);
             helper.register(Identifier.fromNamespaceAndPath("metallurgy","statemachinesroundtrip"),CoreGameTests::stateMachinesRoundTrip);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","quicksilverownrecipeswithoutthaumaturge"),QuicksilverRecipeGameTests::quicksilverOwnRecipesWithoutThaumaturge);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","copperblockskeeptheirowningots"),CopperRecipeGameTests::copperBlocksKeepTheirOwnIngots);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","shadowsteelpairstops"),CrashDupeGameTests::shadowSteelPairStops);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","midasiumchangesonlyloot"),CrashDupeGameTests::midasiumChangesOnlyLoot);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","eximitechangesonlyloot"),CrashDupeGameTests::eximiteChangesOnlyLoot);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","killedplayerdropsstaythesame"),CrashDupeGameTests::killedPlayerDropsStayTheSame);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","desichalkoskillsarerealdeaths"),CrashDupeGameTests::desichalkosKillsAreRealDeaths);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","helditemsstaystackable"),CrashDupeGameTests::heldItemsStayStackable);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","krikdoesnotliftbelowzero"),CrashDupeGameTests::krikDoesNotLiftBelowZero);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","revivedmobsdropcargoonce"),CrashDupeGameTests::revivedMobsDropCargoOnce);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","disarmleavestradeoffersshown"),CrashDupeGameTests::disarmLeavesTradeOffersShown);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","bonuslootstaysinlegalstacks"),CrashDupeGameTests::bonusLootStaysInLegalStacks);
+            helper.register(Identifier.fromNamespaceAndPath("metallurgy","inolashiteforgetsdeathandoldarmor"),CrashDupeGameTests::inolashiteForgetsDeathAndOldArmor);
         });
     }
 }

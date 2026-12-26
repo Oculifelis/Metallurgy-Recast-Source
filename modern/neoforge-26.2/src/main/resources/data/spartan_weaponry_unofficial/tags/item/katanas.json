@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:katana_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:katana_damascus_steel",
       "required": false
     },

@@ -2,7 +2,7 @@
   "parent": "metallurgy:main/root",
   "display": {
     "icon": {
-      "id": "minecraft:copper_ingot"
+      "id": "metallurgy:copper_ingot"
     },
     "title": {
       "translate": "advancement.metallurgy.main.copper"

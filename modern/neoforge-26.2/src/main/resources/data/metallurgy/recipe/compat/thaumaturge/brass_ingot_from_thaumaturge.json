@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "thaumaturge:ingot_brass",
+  "result": {
+    "id": "metallurgy:brass_ingot"
+  },
+  "experience": 0,
+  "cookingtime": 200,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    },
+    {
+      "type": "metallurgy:integration_enabled",
+      "integration": "thaumaturge_unify"
+    },
+    {
+      "type": "metallurgy:content_enabled",
+      "content": "metallurgy:brass_ingot"
+    }
+  ]
+}

@@ -37,15 +37,16 @@ public final class VersionBridge {
         net.minecraft.world.item.enchantment.EnchantmentHelper.doPostAttackEffects(world,living,source);actor.setLastHurtMob(living);return true;
     }
     public static void reviveCorpse(LivingEntity entity) { ((it.hurts.metallurgy_reforged.mixin.LivingAccess)entity).metallurgy$dead(false); }
-    public static void corpseLoot(LivingEntity entity,DamageSource source) {
-        if(entity.level() instanceof ServerLevel level && level.getGameRules().get(net.minecraft.world.level.gamerules.GameRules.MOB_DROPS))
-            ((it.hurts.metallurgy_reforged.mixin.LivingAccess)entity).metallurgy$loot(level,source,true);
+    /** The game drops these on death without taking them off the mob. Worn equipment is already cleared by the game. */
+    public static void emptyCargo(LivingEntity entity) {
+        if(entity instanceof net.minecraft.world.entity.animal.equine.AbstractHorse horse) horse.getInventory().clearContent();
+        else if(entity instanceof net.minecraft.world.entity.monster.EnderMan enderman) enderman.setCarriedBlock(null);
     }
     public static void step(Player player,boolean active) {
         if(active) { attribute(player,"step_height","quicksilver_step",0.4,0);try(State state=entity(player)) { state.flag("quicksilver_step_owned",true); } }
         else { removeAttribute(player,"step_height","quicksilver_step");try(State state=entity(player)) { state.remove("quicksilver_step_owned"); } }
     }
-    public static State stack(ItemStack stack) { return new Bag(stack.getOrDefault(net.minecraft.core.component.DataComponents.CUSTOM_DATA,net.minecraft.world.item.component.CustomData.EMPTY).copyTag(),tag->stack.set(net.minecraft.core.component.DataComponents.CUSTOM_DATA,net.minecraft.world.item.component.CustomData.of(tag))); }
+    public static State stack(ItemStack stack) { return new Bag(stack.getOrDefault(net.minecraft.core.component.DataComponents.CUSTOM_DATA,net.minecraft.world.item.component.CustomData.EMPTY).copyTag(),tag->net.minecraft.world.item.component.CustomData.set(net.minecraft.core.component.DataComponents.CUSTOM_DATA,stack,tag)); }
     public static State entity(Entity entity) {
         CompoundTag root=entity.getPersistentData();
         CompoundTag value=root.getCompoundOrEmpty("metallurgy_effects");
@@ -87,7 +88,12 @@ public final class VersionBridge {
     public static float cooldown(Player player,ItemStack stack) { return player.getCooldowns().getCooldownPercent(stack,0); }
     public static void cooldown(Player player,ItemStack stack,int ticks) { player.getCooldowns().addCooldown(stack,ticks); }
     public static void damageHeld(LivingEntity entity,int damage) { entity.getMainHandItem().hurtAndBreak(damage,entity,EquipmentSlot.MAINHAND); }
-    public static void damageStack(LivingEntity entity,ItemStack stack,int damage) { stack.hurtAndBreak(damage,entity,EquipmentSlot.MAINHAND); }
+    /** True for a hit the game will ignore because the target was hurt a moment ago by as much or more. */
+    public static boolean ignoredHit(LivingEntity entity,DamageSource source,float amount) {
+        return entity.invulnerableTime>10 && !source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_COOLDOWN)
+            && amount<=((it.hurts.metallurgy_reforged.mixin.LivingAccess)entity).metallurgy$lastHurt();
+    }
+    public static void damageStack(LivingEntity entity,ItemStack stack,int damage) { stack.hurtAndBreak(damage,entity,EquipmentEffects.slotOf(entity,stack)); }
     public static int enchantmentCount(ItemStack stack) { return stack.getEnchantments().size(); }
     public static void unbreakable(ItemStack stack) { if(!stack.has(net.minecraft.core.component.DataComponents.UNBREAKABLE)) stack.set(net.minecraft.core.component.DataComponents.UNBREAKABLE,net.minecraft.util.Unit.INSTANCE); }
     public static int nutrition(ItemStack stack,LivingEntity entity) { var food=stack.get(net.minecraft.core.component.DataComponents.FOOD);return food==null?-1:food.nutrition(); }
@@ -157,6 +163,8 @@ public final class VersionBridge {
     }
     public static boolean itemTag(ItemStack stack,String path) { return stack.is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM,Identifier.fromNamespaceAndPath("c",path))); }
     public static boolean day(Entity entity) { return entity.level().isBrightOutside(); }
+    /** Krik armor holds its wearer in the air, which a server without flight would kick for. */
+    public static void hovering(net.minecraft.server.level.ServerPlayer player) { if(player.connection!=null) player.connection.resetFlyingTicks(); }
     public static void velocity(Entity entity) {
         entity.hurtMarked=true;
         if(entity instanceof ServerPlayer player && player.connection!=null) player.connection.send(new net.minecraft.network.protocol.game.ClientboundSetEntityMotionPacket(entity));
@@ -176,10 +184,17 @@ public final class VersionBridge {
             && !net.neoforged.neoforge.common.CommonHooks.fireBlockBreak(player.level(),server.gameMode.getGameModeForPlayer(),server,pos,player.level().getBlockState(pos)).isCanceled())
             player.level().destroyBlock(pos,true,player);
     }
-    public static void directDamage(LivingEntity target,DamageSource source,float amount) {
-        target.getCombatTracker().recordDamage(source,amount);
-        target.setHealth(target.getHealth()-amount);target.setAbsorptionAmount(Math.max(0,target.getAbsorptionAmount()-amount));
-        // The enclosing native hurt pipeline owns death dispatch after this hook.
+    /** Damage past armor and absorption, returned as what is left for the game to deal. Lowering health this early
+     * could kill the target without a death when the game then drops the hit, so ignoreProtection does it later. */
+    public static float trueDamage(LivingEntity target,DamageSource source,float amount) { return amount; }
+    /** Gives back what armor, enchantments and effects took off this hit, and takes it from health and absorption alike. */
+    public static void ignoreProtection(net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Pre event) {
+        var hit=event.getContainer();var target=event.getEntity();float amount=event.getNewDamage();
+        for(var part:net.neoforged.neoforge.common.damagesource.DamageContainer.Reduction.values())
+            if(part!=net.neoforged.neoforge.common.damagesource.DamageContainer.Reduction.INVULNERABILITY && part!=net.neoforged.neoforge.common.damagesource.DamageContainer.Reduction.ABSORPTION) amount+=hit.getReduction(part);
+        target.setAbsorptionAmount(Math.max(0,target.getAbsorptionAmount()-amount));
+        hit.addModifier(net.neoforged.neoforge.common.damagesource.DamageContainer.Reduction.ABSORPTION,(container,reduction)->0);
+        event.setNewDamage(amount);
     }
     public static int looting(LivingEntity entity) { return net.minecraft.world.item.enchantment.EnchantmentHelper.getEnchantmentLevel(entity.level().registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).getOrThrow(net.minecraft.world.item.enchantment.Enchantments.LOOTING),entity); }
     public static ItemStack smelt(ServerLevel level,ItemStack input) {
@@ -249,7 +264,8 @@ public final class VersionBridge {
         public void decimal(String key,float value) { tag.putFloat(key,value);dirty=true; }
         public void doubleValue(String key,double value) { tag.putDouble(key,value);dirty=true; }
         public void flag(String key,boolean value) { tag.putBoolean(key,value);dirty=true; }
-        public void remove(String key) { tag.remove(key);dirty=true; }
+        // Only a real change is saved. An empty tag counts as one so that a leftover empty tag is taken off the item.
+        public void remove(String key) { if(tag.contains(key) || tag.isEmpty()) { tag.remove(key);dirty=true; } }
         public void close() { if(dirty) save.accept(tag); }
     }
     private VersionBridge() {}

@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:pike_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:pike_damascus_steel",
       "required": false
     },

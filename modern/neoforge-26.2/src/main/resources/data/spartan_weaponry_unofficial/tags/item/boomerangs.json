@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:boomerang_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:boomerang_damascus_steel",
       "required": false
     },

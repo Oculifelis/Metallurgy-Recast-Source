@@ -1,18 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:orichalcum_buckler"
-    },
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:vulcanite_buckler"
-    },
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:zinc_buckler"
-    }
-  ],
   "parent": "metallurgy:challenges/root",
   "display": {
     "icon": {

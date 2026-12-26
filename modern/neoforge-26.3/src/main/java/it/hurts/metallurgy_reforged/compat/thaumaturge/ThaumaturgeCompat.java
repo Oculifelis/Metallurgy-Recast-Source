@@ -131,7 +131,7 @@ public final class ThaumaturgeCompat {
 
     /** Etherium Goggles count as Goggles of Revealing; their 5% discount comes from attributes below. */
     private static void components(ModifyDefaultComponentsEvent event) {
-        if (Content.ITEM_MAP.containsKey("etherium_goggles")) event.modify(Content.ITEM_MAP.get("etherium_goggles").get(), (builder,lookup,item) -> builder.set(TTDataComponents.GOGGLES_UPGRADE.get(), Unit.INSTANCE));
+        event.modify(Content.ITEM_MAP.get("etherium_goggles").get(), (builder,lookup,item) -> builder.set(TTDataComponents.GOGGLES_UPGRADE.get(), Unit.INSTANCE));
     }
 
     private static void attributes(ItemAttributeModifierEvent event) {
@@ -162,7 +162,7 @@ public final class ThaumaturgeCompat {
         var inventory = player.getInventory();
         for (int i = 0; i < inventory.getContainerSize(); i++) {
             ItemStack stack = inventory.getItem(i);
-            if (stack.isDamaged() && (it.hurts.metallurgy_reforged.gadget.GadgetLogic.is(stack,"void_gauntlet") || it.hurts.metallurgy_reforged.gadget.GadgetLogic.is(stack,"void_buckler")))
+            if (stack.isDamaged() && (stack.is(Content.ITEM_MAP.get("void_gauntlet").get()) || stack.is(Content.ITEM_MAP.get("void_buckler").get())))
                 stack.setDamageValue(stack.getDamageValue() - 1);
         }
     }

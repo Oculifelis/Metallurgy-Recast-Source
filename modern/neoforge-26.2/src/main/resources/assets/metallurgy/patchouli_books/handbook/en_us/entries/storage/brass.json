@@ -7,17 +7,14 @@
       "type": "patchouli:spotlight",
       "item": "metallurgy:brass_chest",
       "title": "Brass Chest",
-      "text": "This tier holds 54 slots. Its full inventory is available to normal chest interactions, hoppers, and compatible item pipes. Use the recipe below to build this storage tier.",
-      "flag": "metallurgy:metal_chests"
+      "text": "This tier holds 54 slots. Its full inventory is available to normal chest interactions, hoppers, and compatible item pipes. Use the recipe below to build this storage tier."
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "metallurgy:brass_chest",
-      "flag": "metallurgy:metal_chests"
+      "recipe": "metallurgy:brass_chest"
     }
   ],
   "extra_recipe_mappings": {
     "metallurgy:brass_chest": 1
-  },
-  "flag": "metallurgy:metal_chests"
+  }
 }

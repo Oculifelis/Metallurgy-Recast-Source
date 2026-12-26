@@ -5,16 +5,26 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "metallurgy:tar",
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 2
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "metallurgy:tar_ore",
+              "condition": "minecraft:tool/can_silk_touch"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "metallurgy:tar",
+              "modifier": {
+                "type": "minecraft:set_count",
+                "count": {
+                  "type": "minecraft:uniform",
+                  "min": 1,
+                  "max": 2
+                }
+              }
             }
-          }
+          ]
         }
       ],
       "condition": {
@@ -46,6 +56,10 @@
           {
             "type": "minecraft:random_chance",
             "chance": 0.5
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": "minecraft:tool/can_silk_touch"
           }
         ]
       }

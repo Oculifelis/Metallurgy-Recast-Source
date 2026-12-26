@@ -22,7 +22,7 @@ public final class JeiCrafting {
         return level.getRecipeManager().getAllRecipesFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING).stream().anyMatch(r->kind.equals("detector")?r instanceof DetectorRecipe:r instanceof ParagonRecipe);
     }
     public static void subtypes(ISubtypeRegistration registration) {
-        List<String> items=new ArrayList<>();if(it.hurts.metallurgy_reforged.config.ContentAvailability.registered("ore_detector")) items.add("ore_detector");for(String form:FORMS) items.add("tartarite_"+form);
+        List<String> items=new ArrayList<>();items.add("ore_detector");for(String form:FORMS) items.add("tartarite_"+form);
         for(String id:items) registration.registerSubtypeInterpreter(Content.ITEM_MAP.get(id).get(),new ISubtypeInterpreter<ItemStack>() {
             @Override public Object getSubtypeData(ItemStack stack,UidContext context) {String value=subtype(stack);return value.isEmpty()?null:value;}
             @Override public String getLegacyStringSubtypeInfo(ItemStack stack,UidContext context) {return subtype(stack);}
@@ -36,7 +36,7 @@ public final class JeiCrafting {
     public static void recipes(IRecipeRegistration registration) {
         List<CraftingRecipe> recipes=new ArrayList<>();
         var metals=Materials.ALL.stream().filter(m->m.oreLevel()>=0).toList();
-        if(it.hurts.metallurgy_reforged.config.ContentAvailability.registered("ore_detector") && rule("detector") && metals.size()>=3) {
+        if(rule("detector") && metals.size()>=3) {
             for(int count=1;count<=3;count++) for(int offset=0;offset<metals.size();offset++) {
                 var inputs=new ArrayList<ItemStack>();inputs.add(Content.stack("ore_detector"));
                 for(int n=0;n<count;n++) inputs.add(Content.stack(metals.get((offset+n)%metals.size()).name()+"_ingot"));

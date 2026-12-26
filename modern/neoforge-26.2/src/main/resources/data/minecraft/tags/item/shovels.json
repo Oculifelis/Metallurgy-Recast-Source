@@ -1,10 +1,7 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "metallurgy:rubracium_gauntlet",
-      "required": false
-    },
+    "metallurgy:rubracium_gauntlet",
     "metallurgy:adamantine_shovel",
     "metallurgy:amordrine_shovel",
     "metallurgy:angmallen_shovel",
@@ -16,6 +13,7 @@
     "metallurgy:carmot_shovel",
     "metallurgy:celenegil_shovel",
     "metallurgy:ceruclase_shovel",
+    "metallurgy:copper_shovel",
     "metallurgy:damascus_steel_shovel",
     "metallurgy:deep_iron_shovel",
     "metallurgy:desichalkos_shovel",

@@ -7,10 +7,6 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "thaumaturge"
-    },
-    {
-      "type": "metallurgy:content_enabled",
-      "content": "metallurgy:void_gauntlet"
     }
   ],
   "type": "thaumaturge:arcane_workbench_shaped",

@@ -7,6 +7,13 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "spartanweaponry"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:registered",
+        "value": "spartan_weaponry_unofficial:heavy_crossbow_steel_strengthened"
+      }
     }
   ],
   "type": "minecraft:crafting_shaped",

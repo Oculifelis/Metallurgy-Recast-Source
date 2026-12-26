@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:warhammer_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:warhammer_damascus_steel",
       "required": false
     },

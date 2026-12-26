@@ -389,39 +389,15 @@
     "metallurgy:vyroxeres_ore",
     "metallurgy:zinc_ore",
     "metallurgy:deepslate_zinc_ore",
-    {
-      "id": "metallurgy:brass_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:silver_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:electrum_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:rubracium_chest",
-      "required": false
-    },
-    {
-      "id": "metallurgy:platinum_chest",
-      "required": false
-    },
+    "metallurgy:brass_chest",
+    "metallurgy:silver_chest",
+    "metallurgy:electrum_chest",
+    "metallurgy:rubracium_chest",
+    "metallurgy:platinum_chest",
     "metallurgy:bimetal_structure_block",
-    {
-      "id": "metallurgy:crusher",
-      "required": false
-    },
-    {
-      "id": "metallurgy:alloyer",
-      "required": false
-    },
-    {
-      "id": "metallurgy:sublimation_chamber",
-      "required": false
-    },
+    "metallurgy:crusher",
+    "metallurgy:alloyer",
+    "metallurgy:sublimation_chamber",
     "metallurgy:sulfur_ore",
     "metallurgy:deepslate_sulfur_ore",
     "metallurgy:phosphorite_ore",
@@ -431,22 +407,10 @@
     "metallurgy:bitumen_block",
     "metallurgy:charcoal_block",
     "metallurgy:sulfur_block",
-    {
-      "id": "metallurgy:phosphorus_lamp",
-      "required": false
-    },
-    {
-      "id": "metallurgy:road_block",
-      "required": false
-    },
-    {
-      "id": "metallurgy:striped_road_block",
-      "required": false
-    },
-    {
-      "id": "metallurgy:vulcanite_tnt",
-      "required": false
-    },
+    "metallurgy:phosphorus_lamp",
+    "metallurgy:road_block",
+    "metallurgy:striped_road_block",
+    "metallurgy:vulcanite_tnt",
     "metallurgy:iron_engraved_block",
     "metallurgy:iron_large_bricks",
     "metallurgy:iron_bricks",

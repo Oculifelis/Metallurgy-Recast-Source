@@ -169,7 +169,7 @@ public final class EnchantGameTests {
         List<String> fails = new ArrayList<>();
 
         // Sharpness on a mob attack, and the weapon ability still firing with it.
-        for (String metal : List.of("bronze", "steel", "oureclase", "vyroxeres", "krik", "mithril", "tartarite+vyroxeres", "damascus_steel", "adamantine", "haderoth", "platinum")) {
+        for (String metal : List.of("copper", "bronze", "steel", "oureclase", "vyroxeres", "krik", "mithril", "tartarite+vyroxeres", "damascus_steel", "adamantine", "haderoth", "platinum")) {
             float[] loss = new float[2];
             LivingEntity[] hit = new LivingEntity[2];
             boolean poisonMetal = metal.endsWith("vyroxeres");
@@ -240,7 +240,7 @@ public final class EnchantGameTests {
         log("efficiency bad=" + effBad + effLine);
 
         // Protection IV on a full set.
-        for (String metal : List.of("bronze", "steel", "mithril", "kalendrite", "tartarite+vyroxeres")) {
+        for (String metal : List.of("copper", "bronze", "steel", "mithril", "kalendrite", "tartarite+vyroxeres")) {
             float[] loss = new float[2];
             for (int i = 0; i < 2; i++) {
                 Zombie wearer = target(level, helper);
@@ -260,7 +260,7 @@ public final class EnchantGameTests {
 
         // Unbreaking III on tools (platinum is unbreakable by its own ability).
         Player worker = player(level);
-        for (String id : List.of("bronze_pickaxe", "bronze_sword", "steel_axe", "adamantine_shovel", "vyroxeres_hoe")) {
+        for (String id : List.of("copper_pickaxe", "bronze_sword", "steel_axe", "adamantine_shovel", "vyroxeres_hoe")) {
             int[] worn = new int[2];
             for (int i = 0; i < 2; i++) {
                 ItemStack tool = Content.stack(id);

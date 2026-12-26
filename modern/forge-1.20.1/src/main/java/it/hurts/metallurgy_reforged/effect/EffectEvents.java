@@ -63,7 +63,6 @@ public final class EffectEvents {
     @SubscribeEvent public static void death(LivingDeathEvent event) {
         if(event.getEntity().level().isClientSide) return;
         if(ArmorEffects.preventDeath(event.getEntity())) { event.setCanceled(true);return; }
-        CorpseLifecycle.death(event.getEntity(),event.getSource());
         ArmorEffects.death(event.getEntity(),event.getSource());
         WeaponDamage.death(event.getEntity(),event.getSource());
         AllEquipmentEffects.death(event.getEntity(),event.getSource());
@@ -107,7 +106,7 @@ public final class EffectEvents {
         }
         if(!event.getEntity().level().isClientSide && EquipmentEffects.form(event.getItemStack()).equals("hoe")) AllEquipmentEffects.use(event.getEntity());
     }
-    @SubscribeEvent public static void speed(PlayerEvent.BreakSpeed event) { event.setNewSpeed(ToolEffects.speed(event.getEntity(),event.getState(),event.getPosition().orElse(null),event.getOriginalSpeed(),AllEquipmentEffects.speed(event.getEntity(),event.getOriginalSpeed()))); }
+    @SubscribeEvent public static void speed(PlayerEvent.BreakSpeed event) { event.setNewSpeed(ToolEffects.speed(event.getEntity(),event.getState(),event.getPosition().orElse(null),event.getOriginalSpeed(),AllEquipmentEffects.speed(event.getEntity(),event.getNewSpeed()))); }
     @SubscribeEvent(priority=net.minecraftforge.eventbus.api.EventPriority.HIGH)
     public static void soulbound(net.minecraftforge.event.entity.living.LivingDropsEvent event) {
         if(event.getEntity() instanceof net.minecraft.world.entity.player.Player player) AllEquipmentEffects.playerDrops(player,event.getDrops());

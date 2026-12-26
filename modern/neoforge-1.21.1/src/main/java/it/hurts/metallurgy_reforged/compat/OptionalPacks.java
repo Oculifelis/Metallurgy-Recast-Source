@@ -21,11 +21,9 @@ public final class OptionalPacks {
         pack(event,"core_tiers");
         if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("tconstruct")) pack(event,"tconstruct");
         if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("modernfoundry")) pack(event,"modernfoundry");
-        if(GeneralConfig.enderIOIntegration && ModList.get().isLoaded("enderio")) pack(event,"enderio");
-        if(it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("silentgear") && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
+        if(ModList.get().isLoaded("enderio")) pack(event,"enderio");
+        if(GeneralConfig.silentGemsIntegration && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
         if(GeneralConfig.projectEIntegration && ModList.get().isLoaded("projecte")) pack(event,"projecte");
-        if(GeneralConfig.throwingDiscIntegration && ModList.get().isLoaded("throwing_disc")) pack(event,"throwing_disc");
-        if(GeneralConfig.trulyModularIntegration && ModList.get().isLoaded("miapi")) pack(event,"trulymodular");
         // Above Thaumaturge's own data, so its recipe swaps win.
         if(GeneralConfig.thaumaturgeIntegration && ModList.get().isLoaded("thaumaturge")) pack(event,"thaumaturge",Pack.Position.TOP);
     }

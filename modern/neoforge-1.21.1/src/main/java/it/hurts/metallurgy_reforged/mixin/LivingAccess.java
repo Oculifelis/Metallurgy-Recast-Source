@@ -6,5 +6,6 @@ import org.spongepowered.asm.mixin.gen.*;
 @Mixin(LivingEntity.class)
 public interface LivingAccess {
     @Accessor("dead") void metallurgy$dead(boolean dead);
+    @Accessor("lastHurt") float metallurgy$lastHurt();
     @Invoker("dropFromLootTable") void metallurgy$loot(DamageSource source,boolean playerKilled);
 }

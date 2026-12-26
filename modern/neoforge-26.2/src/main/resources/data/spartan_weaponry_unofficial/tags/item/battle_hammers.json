@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:hammer_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:hammer_damascus_steel",
       "required": false
     },

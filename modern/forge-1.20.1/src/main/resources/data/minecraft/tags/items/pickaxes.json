@@ -1,9 +1,6 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "metallurgy:rubracium_gauntlet",
-      "required": false
-    }
+    "metallurgy:rubracium_gauntlet"
   ]
 }

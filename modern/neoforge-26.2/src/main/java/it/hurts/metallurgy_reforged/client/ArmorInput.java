@@ -17,9 +17,9 @@ public final class ArmorInput {
         Minecraft minecraft=Minecraft.getInstance();var player=minecraft.player;
         if(player==null || minecraft.gui.screen()!=null || minecraft.isPaused()) { held=false;grounded=true;return; }
         boolean jump=minecraft.options.keyJump.isDown();
-        if(jump && !held && !grounded && !player.onGround() && it.hurts.metallurgy_reforged.effect.EquipmentEffects.wornArmorLevel(player,"amordrine")>0) ArmorNetwork.send(0);
+        if(jump && !held && !grounded && !player.onGround() && it.hurts.metallurgy_reforged.effect.EquipmentEffects.armorLevel(player,"amordrine")>0) ArmorNetwork.send(0);
         held=jump;grounded=player.onGround();
-        if(it.hurts.metallurgy_reforged.effect.EquipmentEffects.wornArmorLevel(player,"krik")==4) {
+        if(it.hurts.metallurgy_reforged.effect.EquipmentEffects.armorLevel(player,"krik")==4) {
             if(ArmorKeys.UP.isDown()) ArmorNetwork.send(1);else if(ArmorKeys.DOWN.isDown()) ArmorNetwork.send(2);
         }
     }

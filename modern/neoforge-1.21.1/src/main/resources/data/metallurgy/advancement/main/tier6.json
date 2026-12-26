@@ -2,9 +2,7 @@
   "parent": "metallurgy:main/tier5",
   "display": {
     "icon": {
-      "components": {
-        "minecraft:custom_data": "{\"tier_showcase\": 0.3}"
-      },
+      "nbt": "{\"tier_showcase\": 0.3}",
       "id": "metallurgy:krik_pickaxe"
     },
     "frame": "goal",

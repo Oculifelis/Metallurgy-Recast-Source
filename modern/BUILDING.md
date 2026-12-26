@@ -27,18 +27,9 @@ For an offline build, an unmodified local file may be supplied with
 
 ## Newer NeoForge targets
 
-The 26.2 and 26.3 trees share common gameplay data with the other targets. Their native checks are a separate verification mod loaded only by runGameTestServer. The ordinary build excludes it. Run build and runGameTestServer through the shared job runner. Core validation passes on both targets: 32 required GameTests on 26.2, and the same suite plus a native cooking-fuel regression on 26.3 (33 tests). Both normal dedicated servers reach Ready and stop gracefully. The only named host diagnostic is an unavailable Windows Perflib counter catalogue; no game or data errors were accepted. Full source commits and SHA-256 values are written beside each accepted local artifact.
-
-No matching Hephaestus or Hephaestus Tools build is catalogued for either target, so those native adapters are omitted. The Thaumaturge adapter retains the pinned 1.1.0 compile API; no matching 26.2/26.3 Thaumaturge runtime is catalogued, so this optional integration is untested on the new targets. Core tests run without those optional mods.
+The 26.2 and 26.3 trees share common gameplay data with the other targets. Their
+GameTests are a separate verification mod loaded only by `runGameTestServer`, and
+the ordinary build leaves it out. The Thaumaturge adapter compiles against the
+pinned 1.1.0 API.
 
 The newer APIs are kept in target-local overlays; common source files and gameplay values are unchanged. The 26.3 worldgen registry uses native feature codecs and flattened feature data. Cooking fuels use native components and providers that read the same live server settings. Per-target EnderIO recipe configuration directories are independent; optional adapters still need matching dependencies for runtime coverage.
-
-## Minecraft copper on 26.x
-
-Minecraft 26.x has copper gear of its own, so the 26.x jars hold no Metallurgy copper except Copper Dust. `assets/metallurgy/vanilla_metals.json` names the metals Minecraft supplies, and `OldCopper` maps every removed id to its Minecraft counterpart so old worlds load. 1.20.1 and 1.21.1 keep all Metallurgy copper.
-
-The resource scripts still write copper for the older targets. Each script that touches a 26.x target imports `tools/vanilla_copper.py`, which takes copper back out when the script ends. Run `python tools/vanilla_copper.py --check` to list leftovers. `common/vanilla-copper.gradle` keeps the shared copper art and names out of the 26.x jars.
-
-The built-in pack `resourcepacks/vanilla_copper` puts the Metallurgy look on Minecraft copper tools and armor. Players can switch it off with `vanillaCopperTextures` in the general config.
-
-Feature switches live in `FeaturesConfig` (machines, metal chests, gadgets, mobs). A feature that is off registers nothing, so every data file that names one needs a condition. Run `python tools/feature_conditions.py` after any script that writes data files, and `--check` before a release. Each mod that Metallurgy works with has its own switch in the general config.

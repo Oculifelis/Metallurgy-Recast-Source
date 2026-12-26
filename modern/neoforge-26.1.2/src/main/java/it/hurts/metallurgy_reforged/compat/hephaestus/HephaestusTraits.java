@@ -131,12 +131,7 @@ public final class HephaestusTraits {
         if(!(target.level() instanceof ServerLevel level) || target instanceof Player) return;
         var tool=ToolCombat.tool(target,event.getSource());
         if(!traits(tool,true).contains("duplication") || level.getRandom().nextFloat()>=.5F) return;
-        var extra=new ArrayList<ItemEntity>();
-        for(var drop:event.getDrops()) {
-            var copy=new ItemEntity(level,drop.getX(),drop.getY(),drop.getZ(),drop.getItem().copy());
-            copy.setDefaultPickUpDelay();extra.add(copy);
-        }
-        event.getDrops().addAll(extra);
+        it.hurts.metallurgy_reforged.effect.ExtraLoot.copy(target,event.getDrops());
     }
     @SubscribeEvent(priority=EventPriority.LOWEST)
     public static void blocks(BlockDropsEvent event) {

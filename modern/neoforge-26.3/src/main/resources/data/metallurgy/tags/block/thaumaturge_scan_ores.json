@@ -37,6 +37,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:copper_ore",
+      "required": false
+    },
+    {
       "id": "metallurgy:deep_iron_ore",
       "required": false
     },

@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:throwing_axe_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:throwing_axe_damascus_steel",
       "required": false
     },

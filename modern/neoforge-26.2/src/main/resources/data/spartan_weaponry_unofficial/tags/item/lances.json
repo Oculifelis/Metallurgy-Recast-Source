@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "metallurgy:lance_copper",
+      "required": false
+    },
+    {
       "id": "metallurgy:lance_damascus_steel",
       "required": false
     },

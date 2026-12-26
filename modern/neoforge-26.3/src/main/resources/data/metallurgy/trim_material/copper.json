@@ -3,5 +3,5 @@
     "color": "#E5770A",
     "translate": "trim_material.metallurgy.copper"
   },
-  "palette_id": "minecraft:trim/copper"
+  "palette_id": "metallurgy:trim/copper"
 }

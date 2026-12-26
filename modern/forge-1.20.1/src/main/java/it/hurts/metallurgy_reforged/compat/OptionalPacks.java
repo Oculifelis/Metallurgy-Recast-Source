@@ -16,14 +16,11 @@ public final class OptionalPacks {
         }
         if(event.getPackType()!=PackType.SERVER_DATA) return;
         pack(event,"core_tiers");
-        pack(event,"features");
-        if(GeneralConfig.enderIOIntegration && ModList.get().isLoaded("enderio")) pack(event,"enderio");
+        if(ModList.get().isLoaded("enderio")) pack(event,"enderio");
         if(GeneralConfig.tiCIntegration && ModList.get().isLoaded("tconstruct")) pack(event,"tconstruct");
-        if(it.hurts.metallurgy_reforged.config.IntegrationFlags.enabled("silentgear") && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
+        if(GeneralConfig.silentGemsIntegration && ModList.get().isLoaded("silentgear")) pack(event,"silentgear");
         if(GeneralConfig.tetraIntegration && ModList.get().isLoaded("tetra")) pack(event,"tetra");
         if(GeneralConfig.projectEIntegration && ModList.get().isLoaded("projecte")) pack(event,"projecte");
-        if(GeneralConfig.throwingDiscIntegration && ModList.get().isLoaded("throwing_disc")) pack(event,"throwing_disc");
-        if(GeneralConfig.trulyModularIntegration && ModList.get().isLoaded("miapi")) pack(event,"trulymodular");
     }
     private static void pack(AddPackFindersEvent event,String dependency) {
         var folder=ModList.get().getModFileById("metallurgy").getFile().findResource("resourcepacks",dependency);

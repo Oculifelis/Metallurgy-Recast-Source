@@ -1,6 +1,5 @@
 package it.hurts.metallurgy_reforged.effect;
 
-import it.hurts.metallurgy_reforged.content.Content;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
@@ -11,7 +10,7 @@ import java.util.*;
 /** Actions carry intent only. Equipment, jump budgets and height bounds are
  * derived on the server, replacing trusted client-supplied1.12 limits. */
 public final class ArmorControls {
-    private record Recall(BlockPos pos,float health,int food,float saturation) {}
+    private record Recall(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension,BlockPos pos,float health,int food,float saturation) {}
     private static final Map<Player,Deque<Recall>> HISTORY=new WeakHashMap<>();
     private static final Map<Player,Recall> PENDING=new WeakHashMap<>();
     private static int level(Player player,String metal) { return EquipmentEffects.armorLevel(player,metal); }
@@ -48,12 +47,14 @@ public final class ArmorControls {
             if(level(player,"krik")==4) {
                 int height=Math.min(state.integer("krik_height"),krikMaximum(player));state.integer("krik_height",Math.max(0,height));
                 if(player instanceof ServerPlayer server) it.hurts.metallurgy_reforged.network.VisualNetwork.height(server,height);
-                if(player.getY()<height*9) { player.setDeltaMovement(player.getDeltaMovement().with(net.minecraft.core.Direction.Axis.Y,0.4));VersionBridge.velocity(player); }
-                else if(Math.round(player.getY())==(long)height*9) { player.setDeltaMovement(player.getDeltaMovement().with(net.minecraft.core.Direction.Axis.Y,0));VersionBridge.velocity(player); }
+                // Height 0 is no hover at all. Without this check it lifted the wearer everywhere below Y 0.
+                if(height>0 && player instanceof ServerPlayer server) VersionBridge.hovering(server);
+                if(height>0 && player.getY()<height*9) { player.setDeltaMovement(player.getDeltaMovement().with(net.minecraft.core.Direction.Axis.Y,0.4));VersionBridge.velocity(player); }
+                else if(height>0 && Math.round(player.getY())==(long)height*9) { player.setDeltaMovement(player.getDeltaMovement().with(net.minecraft.core.Direction.Axis.Y,0));VersionBridge.velocity(player); }
             } else if(player instanceof ServerPlayer server) it.hurts.metallurgy_reforged.network.VisualNetwork.height(server,0);
             if(state.has("inolashite_recall_at") && world.getGameTime()>=state.longValue("inolashite_recall_at")) {
                 state.remove("inolashite_recall_at");Recall recall=PENDING.remove(player);
-                if(recall!=null) {
+                if(recall!=null && player.isAlive() && recall.dimension==world.dimension()) {
                     player.teleportTo(recall.pos.getX(),recall.pos.getY()+0.1,recall.pos.getZ());player.setHealth(recall.health);
                     int delta=recall.food-player.getFoodData().getFoodLevel();float saturation=recall.saturation-player.getFoodData().getSaturationLevel();
                     // Retain addStats(foodDelta,saturationDelta) arithmetic,
@@ -63,10 +64,13 @@ public final class ArmorControls {
             }
         }
         int inolashite=level(player,"inolashite");
-        if(inolashite>0 && player.tickCount%5==0) {
+        // A dead player still ticks, and the respawned one is equal to it. Never remember the death spot or its zero health.
+        if(inolashite==0 || !player.isAlive()) HISTORY.remove(player);
+        else if(player.tickCount%5==0) {
             Deque<Recall> queue=HISTORY.computeIfAbsent(player,k->new ArrayDeque<>());
+            queue.removeIf(entry->entry.dimension!=world.dimension());
             while(!queue.isEmpty() && queue.size()>=inolashite*8) queue.removeFirst();
-            queue.addLast(new Recall(player.blockPosition(),player.getHealth(),player.getFoodData().getFoodLevel(),player.getFoodData().getSaturationLevel()));
+            queue.addLast(new Recall(world.dimension(),player.blockPosition(),player.getHealth(),player.getFoodData().getFoodLevel(),player.getFoodData().getSaturationLevel()));
         }
         if(inolashite>0 && player.isShiftKeyDown() && player.tickCount%2==0 && ready(player,"inolashite")) {
             for(int i=0;i<20;i++) it.hurts.metallurgy_reforged.visual.EffectParticles.point(world,player.position().add(Math.sin(i*Math.PI/10),2,Math.cos(i*Math.PI/10)),"inolashite",1,1,true,4,null);
@@ -82,12 +86,13 @@ public final class ArmorControls {
         int count=level(player,"inolashite");
         if(count==0 || !player.isShiftKeyDown() || !ready(player,"inolashite")) return;
         Deque<Recall> queue=HISTORY.get(player);
+        if(queue!=null) queue.removeIf(entry->entry.dimension!=player.level().dimension());
         if(queue!=null && !queue.isEmpty()) {
             PENDING.put(player,queue.getFirst());
             try(State state=VersionBridge.entity(player)) { state.longValue("inolashite_recall_at",player.level().getGameTime()+10); }
         }
         int ticks=(1<<7-count)*20;
-        for(String form:List.of("helmet","chestplate","leggings","boots")) VersionBridge.cooldown(player,Content.stack("inolashite_"+form),ticks);
+        EquipmentEffects.cooldownArmor(player,"inolashite",ticks);
     }
     public static void cleanup(Player player) {
         HISTORY.remove(player);PENDING.remove(player);

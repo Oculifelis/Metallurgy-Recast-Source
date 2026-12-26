@@ -30,6 +30,46 @@ public final class ArmorSetGameTests {
     private static final String[] FORMS={"helmet","chestplate","leggings","boots"};
     private static final EquipmentSlot[] SLOTS={EquipmentSlot.HEAD,EquipmentSlot.CHEST,EquipmentSlot.LEGS,EquipmentSlot.FEET};
 
+    /** A hit of Float.MAX_VALUE, as /kill deals, must not cost a roll per point on an Unbreaking item: best of five under one tick. */
+    @GameTest(template="empty",timeoutTicks=200)
+    public static void hugeHitOnBlackSteelWeaponIsQuick(GameTestHelper helper) {
+        Cow holder=cow(helper,2,2,2);ItemStack probe=unbreaking(helper,"black_steel_sword");
+        long start=System.nanoTime();probe.hurtAndBreak(20_000_000,holder,EquipmentSlot.MAINHAND);
+        System.out.println("METALLURGY huge hit: the game alone took "+(System.nanoTime()-start)/1_000_000+" ms for 20 million points");
+        long best=Long.MAX_VALUE;
+        for(int i=0;i<5;i++) {
+            holder.setItemSlot(EquipmentSlot.MAINHAND,unbreaking(helper,"black_steel_sword"));
+            start=System.nanoTime();float left=WeaponDamage.beforeArmor(holder,holder.damageSources().generic(),Float.MAX_VALUE);
+            best=Math.min(best,(System.nanoTime()-start)/1_000_000);
+            helper.assertTrue(left>0 && left<Float.MAX_VALUE,"Black steel still takes a part of the hit");
+        }
+        System.out.println("METALLURGY huge hit: weapon "+best+" ms");
+        helper.assertTrue(best<50,"A huge hit on a black steel weapon takes under one tick, took "+best+" ms");
+        holder.setItemSlot(EquipmentSlot.MAINHAND,Content.stack("black_steel_sword"));
+        WeaponDamage.beforeArmor(holder,holder.damageSources().generic(),Float.MAX_VALUE);
+        helper.assertTrue(holder.getMainHandItem().isEmpty(),"A huge hit still breaks a plain black steel sword");
+        helper.succeed();
+    }
+
+    @GameTest(template="empty",timeoutTicks=200)
+    public static void hugeHitOnShadowIronArmorIsQuick(GameTestHelper helper) {
+        int blocked=0;long best=Long.MAX_VALUE;
+        for(int i=0;i<40;i++) {
+            Cow worn=cow(helper,8,2,8);
+            for(int s=0;s<4;s++) worn.setItemSlot(SLOTS[s],unbreaking(helper,"shadow_iron_"+FORMS[s]));
+            long start=System.nanoTime();boolean stopped=ArmorEffects.incoming(worn,worn.damageSources().generic(),Float.MAX_VALUE);
+            long took=(System.nanoTime()-start)/1_000_000;worn.discard();
+            if(stopped) { blocked++;best=Math.min(best,took); }
+            helper.assertTrue(took<2000,"A huge hit on shadow iron armor held up the server for "+took+" ms");
+        }
+        System.out.println("METALLURGY huge hit: armor "+best+" ms, "+blocked+"/40 blocked");
+        helper.assertTrue(blocked>0,"Shadow iron blocked at least one huge hit");
+        helper.assertTrue(best<50,"A huge hit on shadow iron armor takes under one tick, took "+best+" ms");
+        helper.succeed();
+    }
+
+    private static ItemStack unbreaking(GameTestHelper helper,String item) { ItemStack stack=Content.stack(item);stack.enchant(helper.getLevel().registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).getOrThrow(net.minecraft.world.item.enchantment.Enchantments.UNBREAKING),3);return stack; }
+
     @GameTest(template="empty",timeoutTicks=110)
     public static void shadowIronCancelsAndWearsPiece(GameTestHelper helper) {
         Cow one=cow(helper,2,2,2);wear(one,"shadow_iron",1);

@@ -1,6 +1,5 @@
 package it.hurts.metallurgy_reforged.effect;
 
-import it.hurts.metallurgy_reforged.content.Content;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.damagesource.*;
 import net.minecraft.world.entity.*;
@@ -14,13 +13,17 @@ import java.util.*;
 
 /** Original timed armor callbacks, with server-owned state and owned cleanup. */
 public final class ArmorLifecycle {
+    /** Set while a Shadow Steel burst is hitting others, so two wearers cannot set each other off without end. */
+    private static final ThreadLocal<Boolean> SHADOW_BURST=ThreadLocal.withInitial(()->false);
+    /** Set while Vulcanite armor is detonating, for the same reason. */
+    private static final ThreadLocal<Boolean> DETONATING=ThreadLocal.withInitial(()->false);
     private static int level(LivingEntity entity,String metal) { return EquipmentEffects.armorLevel(entity,metal); }
     private static ItemStack piece(LivingEntity entity,String metal) {
         for(var slot:EquipmentEffects.ARMOR_SLOTS) { var stack=entity.getItemBySlot(slot);if(EquipmentEffects.material(stack).equals(metal)) return stack; }
         return ItemStack.EMPTY;
     }
     private static void cooldown(Player player,String metal,int ticks) {
-        for(String form:List.of("helmet","chestplate","leggings","boots")) VersionBridge.cooldown(player,Content.stack(metal+"_"+form),ticks);
+        EquipmentEffects.cooldownArmor(player,metal,ticks);
     }
     public static boolean attack(LivingEntity entity,DamageSource source,float amount) {
         if(ArmorMovement.attack(entity,source)) return true;
@@ -43,7 +46,7 @@ public final class ArmorLifecycle {
             boolean absorbed=false;int absorbDetail=0;
             try(State state=VersionBridge.entity(player)) {
                 int shields=state.integer("desichalkos_shields");
-                if(shields>0) {absorbDetail=Math.min(9,shields*2);state.integer("desichalkos_shields",shields-1);absorbed=true; }
+                if(shields>0 && level(player,"desichalkos")>0) {absorbDetail=Math.min(9,shields*2);state.integer("desichalkos_shields",shields-1);absorbed=true; }
                 state.integer("desichalkos_quiet",0);
             }
             if(absorbed) {
@@ -63,20 +66,30 @@ public final class ArmorLifecycle {
                     VersionBridge.attribute(entity,"movement_speed","shadow_steel_armor",0.20000000298023224*shadow,2);
                     try(State state=VersionBridge.entity(entity)) { state.longValue("shadow_armor_until",entity.level().getGameTime()+100); }
                 } else if(entity.getRandom().nextBoolean()) VersionBridge.buff(entity,"speed",60,shadow-1);
-            } else for(var other:entity.level().getEntitiesOfClass(LivingEntity.class,new AABB(entity.getX()-3,entity.getY()-1,entity.getZ()-3,entity.getX()+3,entity.getY()+1,entity.getZ()+3),other->other!=entity)) {
-                VersionBridge.hit(other,other.damageSources().inFire(),3*shadow);VersionBridge.buff(other,"blindness",20+10*shadow,0);
+            } else if(!SHADOW_BURST.get()) {
+                SHADOW_BURST.set(true);
+                try {
+                    for(var other:entity.level().getEntitiesOfClass(LivingEntity.class,new AABB(entity.getX()-3,entity.getY()-1,entity.getZ()-3,entity.getX()+3,entity.getY()+1,entity.getZ()+3),other->other!=entity && EquipmentEffects.mayHurt(entity,other))) {
+                        VersionBridge.hit(other,other.damageSources().inFire(),3*shadow);VersionBridge.buff(other,"blindness",20+10*shadow,0);
+                    }
+                } finally { SHADOW_BURST.set(false); }
             }
         }
         int vulcanite=level(entity,"vulcanite");
-        if(vulcanite>0 && entity instanceof Player player) {
+        if(vulcanite>0 && !DETONATING.get() && entity instanceof Player player) {
             boolean detonate=false;
             try(State state=VersionBridge.entity(entity)) {
                 int hits=state.integer("vulcanite_armor_hits");detonate=hits>4;state.integer("vulcanite_armor_hits",detonate?0:hits+1);
             }
-            if(detonate) for(Entity other:entity.level().getEntities(entity,new AABB(entity.getX()-5,entity.getY()-1,entity.getZ()-5,entity.getX()+5,entity.getY()+1,entity.getZ()+5))) {
-                VersionBridge.armorExplosion(player,other.position().add(0,1.1,0),0.7F+vulcanite*0.1F,vulcanite>2);
-                if(vulcanite>2) VersionBridge.buff(player,"fire_resistance",200,0);
-                it.hurts.metallurgy_reforged.visual.EffectParticles.entity(other,"vulcanite",10,2.5F,true,3);
+            if(detonate) {
+                DETONATING.set(true);
+                try {
+                    for(Entity other:entity.level().getEntities(entity,new AABB(entity.getX()-5,entity.getY()-1,entity.getZ()-5,entity.getX()+5,entity.getY()+1,entity.getZ()+5),other->other instanceof LivingEntity)) {
+                        VersionBridge.armorExplosion(player,other.position().add(0,1.1,0),0.7F+vulcanite*0.1F,vulcanite>2);
+                        if(vulcanite>2) VersionBridge.buff(player,"fire_resistance",200,0);
+                        it.hurts.metallurgy_reforged.visual.EffectParticles.entity(other,"vulcanite",10,2.5F,true,3);
+                    }
+                } finally { DETONATING.set(false); }
             }
         }
         return false;

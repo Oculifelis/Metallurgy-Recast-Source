@@ -7,6 +7,13 @@
     {
       "type": "metallurgy:integration_enabled",
       "integration": "spartanweaponry"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:item_exists",
+        "item": "spartan_weaponry_unofficial:tomahawk_bronze"
+      }
     }
   ],
   "type": "minecraft:crafting_shaped",

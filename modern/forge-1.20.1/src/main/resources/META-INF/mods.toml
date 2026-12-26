@@ -4,7 +4,7 @@ license="GPL-3.0-only"
 issueTrackerURL="https://github.com/Oculifelis/Metallurgy-Recast-Source/issues"
 [[mods]]
 modId="metallurgy"
-version="1.4.14"
+version="1.4.13.3"
 displayName="Metallurgy: Recast"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/metallurgy-recast"
 logoFile="metallurgy_logo.png"
@@ -27,18 +27,6 @@ side="BOTH"
 modId="tetra"
 mandatory=false
 versionRange="[6.12,7)"
-ordering="AFTER"
-side="BOTH"
-[[dependencies.metallurgy]]
-modId="throwing_disc"
-mandatory=false
-versionRange="[0.1.26,)"
-ordering="AFTER"
-side="BOTH"
-[[dependencies.metallurgy]]
-modId="miapi"
-mandatory=false
-versionRange="[1.1.49,2)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.metallurgy]]
@@ -77,12 +65,5 @@ side="CLIENT"
 modId="patchouli"
 mandatory=false
 versionRange="[0,)"
-ordering="AFTER"
-side="BOTH"
-
-[[dependencies.metallurgy]]
-modId="fundamentum"
-mandatory=true
-versionRange="[2.6.0,)"
 ordering="AFTER"
 side="BOTH"
